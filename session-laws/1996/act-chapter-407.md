@@ -1,0 +1,3 @@
+# 1996 Chapter 0407. An Act Validating The Proceedings Of The Annual Town Election In The Town Of Rochester.
+
+Chapter 407. AN ACT VALIDATING THE PROCEEDINGS OF THE ANNUAL TOWN ELECTION IN THE TOWN OF ROCHESTER. Be it enacted, etc., as follows: SECTION 1. Notwithstanding the provisions of any general or special law to the contrary, all acts and proceedings of the town of Rochester at its annual town election held on April tenth, nineteen hundred and ninety-six, and all actions taken pursuant thereto are hereby ratified, validated and confirmed notwithstanding any defect or omission in the calling of such election. SECTION 2. This act shall take effect upon its passage. Approved October 25, 1996.
