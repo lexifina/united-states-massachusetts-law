@@ -1,0 +1,3 @@
+# 1996 Chapter 0476. An Act Designating Certain Bridge In The City Of Lowell As The Louis Centore Memorial Bridge.
+
+Chapter 476. AN ACT DESIGNATING A CERTAIN BRIDGE IN THE CITY OF LOWELL AS THE LOUIS CENTORE MEMORIAL BRIDGE. Be it enacted, etc., as follows: The bridge on Hale street spanning the Boston and Maine railroad tracks in the city of Lowell shall be designated and known as the Louis Centore Memorial Bridge, in memory of Louis Centore. The department of highways shall erect suitable markers thereon bearing such designation in compliance with the standards of said department. Approved January 9, 1997.
