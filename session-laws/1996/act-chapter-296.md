@@ -1,0 +1,3 @@
+# 1996 Chapter 0296. An Act Relative To The Use Of Certain Firearms During The Hunting Season.
+
+Chapter 296. AN ACT RELATIVE TO THE USE OF CERTAIN FIREARMS DURING THE HUNTING SEASON. Be it enacted, etc., as follows: Chap. 296 Section 70 of chapter 131 of the General Laws, as appearing in the 1994 Official Edition, is hereby amended by striking out the second paragraph and inserting in place thereof the following paragraph:- Notwithstanding the provisions of this section, the director may authorize the use of primitive firearms or shotguns with a rifled bore for hunting during any period when deer may be hunted by means of a firearm under rules and regulations promulgated in accordance with section five. Approved August 9, 1996.
