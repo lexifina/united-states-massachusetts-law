@@ -1,0 +1,3 @@
+# 1996 Chapter 0279. An Act Further Regulating The Appointment Of Veterans' Graves Officers.
+
+Chapter 279. AN ACT FURTHER REGULATING THE APPOINTMENT OF VETERANS' GRAVES OFFICERS. Be it enacted, etc., as follows: Section 9 of chapter 115 of the General Laws, as appearing in the 1994 Official Edition, is hereby amended by striking out the first sentence and inserting in place thereof the following sentence:- The mayor of every city and the selectmen of every town shall appoint a resident of such city or town who shall be a veteran as defined in clause Forty-third of section seven of chapter four, as a veterans' graves officer, for a term to be determined by the appointing authority; provided, however, that said term shall not exceed five years. Approved August 8, 1996.
