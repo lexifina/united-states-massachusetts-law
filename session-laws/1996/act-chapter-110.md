@@ -1,0 +1,3 @@
+# 1996 Chapter 0110. An Act Designating Portion Of Thompson Road In The Town Of Webster As Stasia Czernicki Memorial Way.
+
+Chapter 110. AN ACT DESIGNATING A PORTION OF THOMPSON ROAD IN THE TOWN OF WEBSTER AS STASIA CZERNICKI MEMORIAL WAY. Be it enacted, etc., as follows: The portion of Thompson road in the town of Webster extending from the intersection of the southerly end of East Main street and the northerly end of Thompson road to the intersection of Hillside avenue and Thompson road shall be designated and known as Stasia Czernicki memorial way. The department of highways is hereby directed to erect suitable markers bearing said designation in accordance with the standards of said department. Approved June 4, 1996.
