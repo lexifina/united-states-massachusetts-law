@@ -1,0 +1,3 @@
+# 1996 Chapter 0214. An Act Providing For The Annual Observance Of Head Injury Awareness Month.
+
+Chapter 214. AN ACT PROVIDING FOR THE ANNUAL OBSERVANCE OF HEAD INJURY AWARENESS MONTH. Be it enacted, etc., as follows: Chapter 6 of the General Laws is hereby amended by inserting after section 15UUU, inserted by chapter 144 of the acts of 1995, the following section:- Section 15VVV. The governor shall annually issue a proclamation setting apart the month of October as Head Injury Awareness Month and recommending that said month be observed in an appropriate manner by the people. Approved August 1, 1996.
