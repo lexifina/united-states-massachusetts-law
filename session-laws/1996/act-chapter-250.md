@@ -1,0 +1,3 @@
+# 1996 Chapter 0250. An Act Relative To The Board Of Registration Of Barbers.
+
+Chapter 250. AN ACT RELATIVE TO THE BOARD OF REGISTRATION OF BARBERS. Be it enacted, etc., as follows: SECTION 1. Section 87H of chapter 112 of the General Laws, as appearing in the 1994 Official Edition, is hereby amended by striking out, in line 40, the words "one year" and inserting in place thereof the following words:- three years. SECTION 2. Said section 87H of said chapter 112, as so appearing, is hereby further amended by striking out, in line 43, the word "year" and inserting in place thereof the following words:- three years. Approved August 6, 1996.
