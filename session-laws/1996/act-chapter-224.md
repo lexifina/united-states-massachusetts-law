@@ -1,0 +1,3 @@
+# 1996 Chapter 0224. An Act Authorizing The Town Of Andover To Use Certain Conservation Land For Recreational Purposes.
+
+Chapter 224. AN ACT AUTHORIZING THE TOWN OF ANDOVER TO USE CERTAIN CONSERVATION LAND FOR RECREATIONAL PURPOSES. Be it enacted, etc., as follows: SECTION 1. The conservation commission of the town of Andover is hereby authorized to transfer care, custody and control of certain parcels of conservation land located in said town to the board of selectmen to be used for recreational purposes, including but not limited to, playing fields and necessary improvements to said playing fields. Said parcels are shown on Andover's Assessor's Map 117 as lots 15 and 22. SECTION 2. This act shall take effect upon its passage. Approved August 2, 1996.
