@@ -1,0 +1,3 @@
+# 1996 Chapter 0397. An Act Authorizing The Town Of Dedham To Reimburse Certain Sewer Fees Paid In Error.
+
+Chapter 397. AN ACT AUTHORIZING THE TOWN OF DEDHAM TO REIMBURSE CERTAIN SEWER FEES PAID IN ERROR. Be it enacted, etc., as follows: SECTION 1. Notwithstanding the provisions of any general or special law or by-law to the contrary, the town of Dedham is hereby authorized to reimburse Douglas DeNatale the sum of one thousand fifty-three dollars and sixty-seven cents for sewer fees erroneously paid to said town for the years nineteen hundred and eighty-nine to nineteen hundred and ninety-four, inclusive. SECTION 2. This act shall take effect upon its passage. Approved October 10, 1996.
