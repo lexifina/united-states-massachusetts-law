@@ -1,0 +1,3 @@
+# 1996 Chapter 0006. An Act Relative To The Administration Of The Hyannis Fire District.
+
+Chapter 6. AN ACT RELATIVE TO THE ADMINISTRATION OF THE HYANNIS FIRE DISTRICT. Be it enacted, etc., as follows: SECTION 1. Section 1 of chapter 313 of the acts of 1984, as amended by section 1 of chapter 419 of the acts of 1993, is hereby further amended by striking out the third paragraph. SECTION 2. This act shall take effect upon its acceptance by a regular or special meeting of the Hyannis Fire District. This chapter was passed by the General Court during the 1995 session and signed by the Governor in the 1996 session. Approved January 10, 1996.
