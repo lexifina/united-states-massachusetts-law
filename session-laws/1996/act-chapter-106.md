@@ -1,0 +1,3 @@
+# 1996 Chapter 0106. An Act Providing For The Retail Purchase Of Electricity In The Town Of Braintree.
+
+Chapter 106. AN ACT PROVIDING FOR THE RETAIL PURCHASE OF ELECTRICITY IN THE TOWN OF BRAINTREE. Be it enacted, etc., as follows: SECTION 1. Notwithstanding the provisions of any general or special law to the contrary, the town of Braintree is hereby authorized to permit the retail purchase of electricity within said town from an entity other than the Braintree electric light department by a vote of its town meeting. SECTION 2. This act shall take effect upon its passage. Approved May 30, 1996.
