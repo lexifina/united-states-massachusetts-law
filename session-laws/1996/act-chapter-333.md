@@ -1,0 +1,3 @@
+# 1996 Chapter 0333. An Act Relative To The Recycling Of Fluorescent Lamps.
+
+Chapter 333. AN ACT RELATIVE TO THE RECYCLING OF FLUORESCENT LAMPS. Be it enacted, etc., as follows: Notwithstanding the provisions of any general or special law to the contrary, the superintendent of state buildings and the commissioner of the division of capital planning and operations shall comply with the Green Light Program, so-called of the federal Department of Environmental Protection. Such compliance shall include, but not be limited to, the proper disposal of mercury containing lamps; provided, however, that recycling shall be used, whenever possible, as the preferred method of such disposal. Approved August 9,1996.
