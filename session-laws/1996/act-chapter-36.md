@@ -1,0 +1,3 @@
+# 1996 Chapter 0036. An Act Relative To Insurance And Retirement Benefits In The Town Of Abington.
+
+Chapter 36. AN ACT RELATIVE TO INSURANCE AND RETIREMENT BENEFITS IN THE TOWN OF ABINGTON. Be it enacted, etc., as follows: Notwithstanding the provisions of chapters thirty-two and thirty-two B of the General Laws or any other general or special law to the contrary, the town of Abington, at an annual or special town meeting by majority vote, is hereby authorized to exempt the publicly elected officials of said town, who receive a nominal stipend not in excess of one thousand dollars from said town, from receiving health and insurance benefits and retirement benefits pur- Chap. 36 suant to said chapters thirty-two and thirty-two B. Approved March 14,1996.
