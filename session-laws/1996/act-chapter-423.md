@@ -1,0 +1,3 @@
+# 1996 Chapter 0423. An Act Validating The Acts And Proceedings Taken At Special Town Meeting Of The Town Of Williamsburg.
+
+Chapter 423. AN ACT VALIDATING THE ACTS AND PROCEEDINGS TAKEN AT A SPECIAL TOWN MEETING OF THE TOWN OF WILLIAMSBURG Be it enacted, etc., as follows: SECTION 1. Notwithstanding the provisions of any general or special law to the contrary, all acts and proceedings of the town of Williamsburg at the special town meeting held on March twenty-first, nineteen hundred and ninety-six and all actions taken pursuant thereto are hereby ratified, validated and confirmed to the same extent as if the warrant thereof had been properly posted and published. SECTION 2. This act shall take effect upon its passage. Approved November 27, 1996.
