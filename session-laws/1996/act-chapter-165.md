@@ -1,0 +1,3 @@
+# 1996 Chapter 0165. An Act Relative To The Charter Of The City Of Chelsea.
+
+Chapter 165. AN ACT RELATIVE TO THE CHARTER OF THE CITY OF CHELSEA. Be it enacted, etc., as follows: Paragraph (a) of section 2-7 of the charter of the city of Chelsea, as appearing in section 1 of chapter 103 of the acts of 1994, is hereby amended by striking out the first sentence and inserting in place thereof the following sentence:- No ordinance, appropriation order or loan authorization shall be passed finally on the date on which it is introduced, except in cases of emergency measures involving the health or safety of the people or their property. Approved July 12, 1996.
