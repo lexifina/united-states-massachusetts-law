@@ -1,0 +1,3 @@
+# 1996 Chapter 0226. An Act Relative To The Membership Of The Armory Commission.
+
+Chapter 226. AN ACT RELATIVE TO THE MEMBERSHIP OF THE ARMORY COMMISSION. Be it enacted, etc., as follows: SECTION 1. Section 18 of chapter 6 of the General Laws, as appearing in the 1994 Official Edition, is hereby amended by striking out, in lines 3 and 4, the words "major general commanding the twenty-sixth division" and inserting in place thereof the following words:- air guard commander. SECTION 2. Said section 18 of said chapter 6, as so appearing, is hereby further amended by striking out, in lines 7,10, 13 and 18 the words "major general", each time they appear, and inserting in place thereof, in each instance, the following words:- air guard commander. Approved August 2, 1996.
