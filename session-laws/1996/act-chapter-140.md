@@ -1,0 +1,3 @@
+# 1996 Chapter 0140. An Act Relative To The Budgets Of Regional School Districts.
+
+Chapter 140. AN ACT RELATIVE TO THE BUDGETS OF REGIONAL SCHOOL DISTRICTS. Be it enacted, etc., as follows: Section 16 of chapter 71 of the General Laws, as appearing in the 1994 Official Edition, is hereby amended by inserting after the word "first", in line 100, the following words:- ; provided, further, that a superintendent may, with the approval of a majority of the member communities, submit said budget for approval following the notification of the annual local aid distribution, so-called. Approved June 28, 1996.
