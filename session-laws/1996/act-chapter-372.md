@@ -1,0 +1,3 @@
+# 1996 Chapter 0372. An Act Exempting The Positions Of Police Chief And Deputy Police Chief In The City Of New Bedford From The Provisions Of The Civil Service Law.
+
+Chapter 372. AN ACT EXEMPTING THE POSITIONS OF POLICE CHIEF AND DEPUTY POLICE CHIEF IN THE CITY OF NEW BEDFORD FROM THE PROVISIONS OF THE CIVIL SERVICE LAW. Be it enacted, etc., as follows: SECTION 1. The positions of chief of police and deputy police chief in the city of New Bedford shall be exempt from the provisions of chapter thirty-one of the General Laws. SECTION 2. The provisions of section one shall not impair the civil service status of the person holding the positions of chief of police or deputy police chief in the city of New Bedford on the effective date of this act. Approved August 15, 1996.
