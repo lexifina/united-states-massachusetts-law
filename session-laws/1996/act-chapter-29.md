@@ -1,0 +1,3 @@
+# 1996 Chapter 0029. An Act Providing For The Extension Of The Term Of An Acting Town Administrator In The Town Of Easthampton.
+
+Chapter 29. AN ACT PROVIDING FOR THE EXTENSION OF THE TERM OF AN ACTING TOWN ADMINISTRATOR IN THE TOWN OF EASTHAMPTON. Be it enacted, etc., as follows: SECTION 1. Section 4-3 (b) of the charter of the town of Easthampton, which is on file in the office of the archivist of the commonwealth, as required by section twelve of chapter forty-three B of the General Laws, is hereby amended by adding the following sentence:- The term of acting town administrator may be extended through subsequent three-month extensions by a unanimous vote of the board of selectmen. SECTION 2. This act shall take effect upon its passage. Approved February 26, 1996.
