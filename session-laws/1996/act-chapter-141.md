@@ -1,0 +1,3 @@
+# 1996 Chapter 0141. An Act Relative To Tenant Members Of Housing Authorities.
+
+Chapter 141. AN ACT RELATIVE TO TENANT MEMBERS OF HOUSING AUTHORITIES. Be it enacted, etc., as follows: The second paragraph of section 6 of chapter 121B of the General Laws, as appearing in the 1994 Official Edition, is hereby amended by inserting after the first sentence the following sentence:- A member of a housing authority appointed as a tenant, in accordance with the provisions of section five, who ceases to be a tenant in a building owned and operated by or on behalf of the local housing authority shall be removed upon the date of such change by operation of law. Approved June 28, 1996.
