@@ -1,0 +1,3 @@
+# 1996 Chapter 0091. An Act Relative To The Town Administration Of The Town Of Stoneham.
+
+Chapter 91. AN ACT RELATIVE TO THE TOWN ADMINISTRATION OF THE TOWN OF STONEHAM. Be it enacted, etc., as follows: Section 10 of chapter 26 of the acts of 1981 is hereby amended by striking out subsection (a), as amended by chapter 16 of the acts of 1983, and inserting in place thereof the following subsection:- (a) The town administrator shall supervise and direct all departments, commissions, Chap. 91 boards and offices, excluding elected officials, departments and staff under elected officials, election officers, registrars of voters, boards appointed by the board of selectmen, the finance and advisory board, the town counsel and the town accountant. Approved May 20, 1996.
