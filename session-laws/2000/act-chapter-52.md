@@ -1,0 +1,43 @@
+### AN ACT RELATIVE TO THE MONTAGUE CENTER FIRE DISTRICT IN THE TOWN OF MONTAGUE.
+
+Be it enacted by the Senate and House of Representatives in General Court assembled, and by the authority of the same, as follows:
+
+SECTION 1. Chapter 431 of the acts of 1941 is hereby amended by striking out section 1 and inserting in place thereof the following section:-
+
+Section 1. The inhabitants of the town of Montague, liable to taxation in said town and residing within the territory enclosed by the following boundary lines, to wit:
+
+Beginning at a point in the Connecticut River, being the intersection of the Sunderland and Montague town lines; thence proceeding in a northerly direction along the Connecticut River to the northwest corner of Lot #44 on Montague Assessors Map #26; thence proceeding in an easterly direction along the northerly boundary of said Lot #44 to a point at the intersection of Greenfield Road; thence proceeding southerly along Greenfield Road to the intersection of Randall Road; thence proceeding southerly and crossing Greenfield Road to the intersection of Randall Road; thence continuing along the southerly side of Randall Road to the northeast corner of Lot #2 on said Map #26, excluding Lots #42, #43 and #3; thence continuing southerly along the easterly boundary of said Lot #2 to the northwest corner of Lot #20 on said Map; thence continuing in an easterly direction along the northerly boundary of said Lot #20 to the intersection of Turners Falls Road; thence continuing southerly along the west side of Turners Falls Road to the intersection of Bartlett Road; thence crossing Turners Falls Road to Bartlett Road and continuing easterly along the southerly side of Bartlett Road to the northwest corner of Lot #14 on said Map; thence continuing southerly along the westerly side of said Lot #14 to the intersection of Plains Road; thence crossing Plains Road to Lot #38 on Montague Assessors Map #27; thence continuing easterly on Plains Road to Lot #38 on said Map; thence proceeding southerly along the easterly side of said Lot #38 to a point where it intersects with Lot #2 on Montague Assessors Map #33; thence including all of Montague Assessors Map #33, except Lots 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 22, 23, and 24; thence continuing said description at a point where the easterly line of Lot #20 on Montague Assessors Map #33 meets the easterly side of Lake Pleasant; thence continuing southerly along the easterly side of Lake Pleasant, and including all of Montague Assessors Maps #36 and #37 to a point on the southwesterly corner of Lot #57 on Montague Assessors Map #34 to where it intersects with the Boston and Maine Railroad; thence crossing the Boston and Maine Railroad to a point on the westerly side of Lot #53 on Montague Assessors Map #40; thence continuing northeasterly on the westerly side of Lot #53 to the intersection of Lot #52 on Montague Assessors Map #34; thence continuing southeasterly along the southerly side of Lot #52 to the intersection of Federal Street, excluding Lot #58 on said Map #34; thence crossing Federal Street to a point on Lot #51 on said map and proceeding southerly along the easterly side of Federal Street, excluding Lot #51 on said Map, to the intersection of Lot #67; thence proceeding easterly along the northerly side of Lot #67 to the Vermont Central Railroad; thence proceeding southwesterly along the westerly side of the Vermont Central Railroad to the northwesterly intersection of Lot #6 on Montague Assessors Map #45 and including all of Montague Assessors Map #45, except Lots #6, #7, and #8, to a point on Montague Assessors Map #46 at the northeasterly corner of Lot #4; thence proceeding southeasterly along the northerly boundary of Lot #4 on Montague Assessors Map #46 to the intersection of Lot #3; thence proceeding northerly along the westerly line of Lot #3 to the intersection of Lots #1, #2, and #3 on said Map #46; thence continuing in an easterly direction along the northerly boundary of said Lot #3 to a point; thence continuing southerly along the easterly side of said Lot #3 to the intersection of Lot #6; thence continuing easterly along the northerly line of Lot #6 to the intersection of Lot #8; thence continuing southerly along the westerly side of Lot #8 to the intersection of Lot #6; thence continuing easterly along the northerly line of said Lot #6 to the intersection of Lot #10 on said Map; thence northerly along the westerly side of Lot #10 to the intersection of Lot #9; thence easterly on the northerly side of Lot #10 and Lot #11 to a point on the westerly side of Lot #13; thence continuing northerly along the westerly side of Lot #13 to a point on the easterly side of Lot #9; thence continuing easterly on the northerly line of Lot #13 and Lot #14 to the intersection of Dry Hill Road; thence crossing Dry Hill Road to the northwesterly corner of Lot #78 on said Map #46; thence continuing southerly on Dry Hill Road along Lot #78 to Lot #30, excluding Lot #78 on said Map #46; thence northeasterly on the northerly line of Lot #30 to the intersection of Lot #31; thence southeasterly along the easterly side of Lot #30 to the southwesterly corner of Lot #68; thence easterly on the northerly line of Lot #68 to Wendell Road; thence southerly on the westerly side of Wendell Road to the Wendell town line, excluding Lots #36 and #74; thence southerly along the Montague/Wendell town line to the intersection of the Wendell, Montague and Leverett town lines; thence westerly along the Montague/Leverett town line to the intersection of Leverett, Montague and Sunderland town lines; thence westerly along the Sunderland/Montague town line to the place of beginning. Included in this description is all of Montague Assessors Maps #32, #38, #39, #40 and #53, shall constitute a fire district and are hereby made a body corporate by the name of the Montague Center Fire District, hereinafter called the district, for the purpose of supplying themselves with water and facilities for the extinguishment of fires and for no other purpose, with power to establish fountains and hydrants and to relocate and discontinue the same, and for the purposes of assessing and raising taxes as provided herein for the payment of such services, and for defraying the necessary expenses of carrying on the business of the district, subject to all laws now or hereafter in force relating to such districts, except as otherwise provided herein. The district shall have power to prosecute and defend all actions relating to its property and affairs.
+
+SECTION 2. Upon the effective date of this act, ownership, possession and control of such personal property of the Lake Pleasant Water District that constitutes firefighting apparatus and equipment, shall pass to and be vested in the Montague Center Fire District without consideration or further evidence of transfer and shall thereafter be in the ownership, possession and control of the Montague Center Fire District. Specifically excluded from this personal property transfer are any hydrants and the water works system and any other personal property of the Lake Pleasant Water District not considered firefighting apparatus and equipment.
+
+#### Go Directly to a Session Law
+
+Chapter
+
+Type Act Resolve
+
+Year 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997
+
+### Most Popular Session Laws
+
+Year | Chapter | Chapter Name
+
+2026 | Ch. 101 | AN ACT AUTHORIZING THE TOWN OF SCITUATE TO ISSUE 4 ADDITIONAL LICENSES FOR THE SALE OF ALL ALCOHOLIC BEVERAGES TO BE DRUNK ON THE PREMISES
+
+2026 | Ch. 101 | AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2026 TO PROVIDE FOR SUPPLEMENTING CERTAIN EXISTING APPROPRIATIONS AND FOR CERTAIN OTHER ACTIVITIES AND PROJECTS
+
+2024 | Ch. 343 | AN ACT ENHANCING THE MARKET REVIEW PROCESS
+
+2026 | Ch. 137 | AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2027 FOR THE MAINTENANCE OF THE DEPARTMENTS, BOARDS, COMMISSIONS, INSTITUTIONS, AND CERTAIN ACTIVITIES OF THE COMMONWEALTH, FOR INTEREST, SINKING FUND, AND SERIAL BOND REQUIREMENTS, AND FOR CERTAIN PERMANENT IMPROVEMENTS
+
+2026 | Ch. 163 | AN ACT PROMOTING RULE OF LAW, OVERSIGHT, TRUST AND EQUAL CONSTITUTIONAL TREATMENT
+
+2024 | Ch. 135 | AN ACT MODERNIZING FIREARM LAWS
+
+2026 | Ch. 188 | AN ACT PRIORITIZING PATIENT ACCESS TO CARE
+
+2026 | Ch. 180 | AN ACT TO IMPROVE MASSACHUSETTS HOME CARE
+
+2024 | Ch. 150 | AN ACT RELATIVE TO THE AFFORDABLE HOMES ACT
+
+2024 | Ch. 238 | AN ACT RELATIVE TO STRENGTHENING MASSACHUSETTS’ ECONOMIC LEADERSHIP
