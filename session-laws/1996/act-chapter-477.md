@@ -1,0 +1,3 @@
+# 1996 Chapter 0477. An Act Designating Certain Interchange In The City Of Marlborough As The Harry P. Loftus Interchange.
+
+Chapter 477. AN ACT DESIGNATING A CERTAIN INTERCHANGE IN THE CITY OF MARLBOROUGH AS THE HARRY P. LOFTUS INTERCHANGE. Be it enacted, etc., as follows: The interchange on interstate highway route 495 in the city of Marlborough, to be constructed between the exits numbered 23 and 24 of said interstate highway route 495, shall be designated and known as the Harry P. Loftus interchange, in honor of Harry P. Loftus, in recognition of his service to his community and country. The department of highways shall erect suitable markers bearing said designation in compliance with the standards of said department. Approved January 9, 1997.
