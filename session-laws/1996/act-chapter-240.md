@@ -1,0 +1,3 @@
+# 1996 Chapter 0240. An Act Relative To The Calendar Of Prisoners In Jails And Houses Of Correction.
+
+Chapter 240. AN ACT RELATIVE TO THE CALENDAR OF PRISONERS IN JAILS AND HOUSES OF CORRECTION. Be it enacted, etc., as follows: Chap. 240 SECTION 1. Section 5 of chapter 127 of the General Laws, as appearing in the 1994 Official Edition, is hereby amended by inserting after the word "book", in line 2, the following words:- or an electrionic computer database. SECTION 2. Said section 5 of said chapter 127, as so appearing, is hereby further amended by inserting after the word "book", in line 7, the following words:- or electronic computer database. Approved August 5, 1996.
