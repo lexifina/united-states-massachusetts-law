@@ -1,7388 +1,3369 @@
-# Massachusetts Register (1985-12-05; Supplemental Issue no. 497)
+# Massachusetts Register (1985-12-06; no. 497)
 
-o
 MICHAEL J. CONNOLLY
 Secretary of State
-»,
-The Massachusetts Register is the state publication mandated by the 
+The M assachusetts Register is the state publication m andated by the 
 state administrative procedure act, M.G.L. C.30A. All state regulatory 
-agencies are required to publish new regulations or amendments thereto, 
-and except for emergency regulations which are effective on filing with 
+agencies are required to publish new regulations or am endm ents thereto, 
+and except for em ergency regulations which are effective on filing with 
 the Secretary, the regulations are effective upon publication. Also 
 included in the, Register are public hearing notices, Executive Orders and 
 Opinions of the Attorney General. The text of regulations as published is 
-recognized as a true copy of the original document and shall be judicially 
-noticed. A cumulative table for the current year is printed at the end of 
-each month. The Massachusetts Register is published weekly, 
+recognized as a true copy of the original docum ent and shall be judicially  
+noticed. A cum ulative table for the current year is printed at the end of 
+each m onth. The M assachusetts Register is published weekly, 
 subscription is $125 per year.
-Michael J. Connolly,
-Secretary of State
+Michael J .  Connolly,
+Secretary of S tate
 Publication of this Document Approved by Daniel D. Carter,
 30M-12-84-801241 State Purchasing Agent Estimated Cost Per Copy $.07
-M a s s a c h u s e ffs  R e g is t e r
+Massachusetts Realster
 Published by MICHAEL JOSEPH CONNOLLY, Secretary of State
-SUPPLEMENTAL ISSUE NO. 497 DATE: 12/5/85
-Page
-PUBLIC WELFARE, DEPARTMENT OF
-301.000 AFDC: General Policies ....................
-302.000 AFDC: The Eligibility Precess .........
-303.000 AFDC: Categorical Requirements
-304.000 AFDC: Financial Reauirements ......
-310.000 General Relief : General Information ............
-311.000 Gênerai Relief : Applications . : .............
-312.000 General Relief: Eligibility Requirements .......
-313.000 General Relief: Standards of Assistance ...'.....
-316.000 ■General Relief: Eligibility ....................
-361.000 Food Stamp Program: The Application Process .......... 100
-362.000, Food Stamp Program: Nonfinancial Eligibility Standards 107
-363.000 Food Stamp Program: Financial Eligibility Standards ... 117
-364.000 Food Stamp Program: Determining Household Eligibility
-and Benefit Level ... 1 /. ̂
-365.000 Food Stamp Program: Special Situation Households ...... 146
-366.000 Food Stamp Program: Additional Certification Functions 151
-501.000 MA: General Policies ............ 156
-502.000 MA: The Eligibility Process ..................... 160
-503.000 MA: Basic Eligibility Requirements ........... 175
-504.000 MA: Categorical Requirements ................... 180
-505.000 MA: Financial Requirements ............... 192
--LÌZ2
-—  K Ü Ï1 2 - p " * - u l  J L l. u l 1
-I > C_ i
-I ¡ O
-^ c r z z i r r r j  HI ^ i ± ' 'CA‘~ ‘c//¡'~ f~*' " V  ”'■, 
-\ it ; / I - ^
-i \ “\ rl-  * MICHAEL JOSEPH CONNOLL' SECRETARY OF STATE
-DATE ; CLERK <r
-REGULATION FILING AND. PUBLICATION
-L  REGULATION CHAPTER NUMBER AND HEADING: 106 CMR: 301.4 !0  and 301.«40_ 
-Aid to Families^ith Dependent Children - General Policies (S.L. 750V
-2. name OF AGENCY: ________PflpartTTtsnt, of PutVh'c Welfare--------------------------------------
-:> READABLE LANGUAGE SUMMARY: State the general purposes and requirements of this regulation
-as well as the persons, organizations and businesses affected.
-This State Letter changes the Aid to Families With Dependent Children 
-Verification' Process. *.
-4. A G E N C Y  C O N T A C T  F O R  A D D I T I O N A L  INFORMATION: _ Policv and Procedure Unit
-Address. 180 Trenont St.. Boston, MA 02111___________  Telephone 574-0403
-5. S T A T U A T O R Y  A U T H O R I T Y :  _____ Hon°ra1 Law5 .S— LB-2— IQ------
-The Regulations Division will complete the following 6. and 7.
-6. PU BLICATION: Massachusetts Roister N u m b «  Supplemental 497 D ate L2/5/85-------------
-Code of Massachusetts Regulation Volume_4________ Page ------- 2-------------------
-7. E F F E C T I V E  D A T E :  _______ 12/f/.8J----------- ------------------------
-8. FISCAL EFF-C T STATEMENT SectionS: Estimate the fiscal effect of this regulation including that
-on the public and private sector, for the first and second year, and a projection over the firs.. :ve-yea, 
-period, or a statement of no fiscal effect:
-See attached
-o
-i- -i j u „ o  result in an estimated expenditure
-n T I  »‘i l S r .  primarily due to verification
-e x te n s io n s . More detail is provided below.
-I . Verification Extensions
-If a case is closed or denied due to failure to submit required 
-verifications or failure to attend a redetermination interview an 
-eligibility is established when the individual provides the necessary 
-S S S a t i S  i i t h S  30 days, benefits »ill be provided retroactive to 
-S e  Tate cf terminLion or application. Current Department policy 
-provides benefits retroactive to the date of submission of the 
-information.
-This revision would result in additional annual expenditures of an 
-estimated So.9 t0 $1.5 million. An estimated 260 cases close each 
-month due to failure to comply with a redetermination and then reope 
-"n 2.e next »=“ th. Onder the proposed «vision these cases •would 
-become eligible for an additional payment of $200 to SHOO. In  
-addition, an estimated 50 additional applicants per year wou 
-eligible for AFDC, and receive an average grant of S400. Thus tne 
-total estimated cost is between $ 0 .9  million and $1 .5  millio .
-2. Clarification of Asset and Income Verification Requirements
-This policy clarifies existing policy regarding asset and income 
-verification requirements. These changes are not anticipated to 
-a significant fiscal impact.
-1 mh55----• 1-5
-106 CMR: 301.410 is amended by striking and inserting the following in its 
-pi ace.
-301.410: Responsibility for Providing Verifications
-To establish eligibility for AFDC, the applicant/recipient must 
-meet categorical and financial eligibility factors. (S)he must submit 
-verifications required by AFDC policy to demonstrate that these eligi­
-bility factors have been satisfied.
-The applicant/recipient has the primary responsibility for pro­
-viding the verifications required to establish eligibility for AFDC. 
-The worker is responsible for explaining the verification process to 
-the applicant/recipient, identifying the specific verifications that 
-must-be submitted and all alternative verifications which establish 
-the’eligibility factor, and assisting in obtaining required 
-verification(s) when the worker is aware that the applicant/recipient 
-is unable to obtain the verification. (See Section 302.310: 
-Responsibility for Verification.)
-If the required verification is dependent on a third party and if 
-the applicant/recj.pient or the worker are unable to obtain it, the 
-worker shall inform the applicant/recipient- of the option to verify 
-the eligibility factor by a self-declaration or third party statement 
-in accordance with subsection 302.34diB).
-If the required documentation is not submitted and the worker is 
-unable to obtain such verification or to determine if the AFDC eligi­
-bility factors have been-met, assistance for the affected household 
-member(s) must be denied/terminated/reduced.
-4
-, , hv ctrikinq the second paragraph through the end 
-106 CMR: S k i S M  foilowing in its place.
-. the recipient of other famly ISi
-. the recipient J“  ¡ ¡ ^ ^ e d ^ i t ^ t h e  recipient's working hours;
-' t S  recipient*1 was°having6difficulties .ith chilo care arrange-
-. other*circumstances PeyonO the control of the recipient prevented 
-him/her from keeping the appointment. _
-response to the redetenmnation notice. If ' (30) ca1endar days 
-completes the redetermi nation proc ** * * \ h eligibility based
-date.
-ve to* the date ̂/termination if the verifications 
-S S t T S a S S  S l i S l f l S . J r  Pr oa ct iv e to the date on which 
-^ e l i g i b i l i t y  factors were met, whichever is later.
-Regulatory Authority: General Laws C. 18, s.10
-1523
-r e g u latio n  f il in g  a n d  p u b l ic a t io n
-_ TM-  106 CMR- 3 0 2 .1 3 5 , 30 2 .1 4 0 , 3 0 2 .1 5 0 ,_
-............................ A' J +" Cami ie c  1 PDe ( S . L . 7 5 0 )
-2. NAME OF AGENCY: --------- np^ r^ ' ^  Qf Pi|h1]" — " ”
-,  READABLE LANGUAGE SUMMARY: S û t ,  th. p « r p ° «  and . y - - « «  ° f thi, mulancr
-as well as the persons, organizations and businesses-^«?e£C py ATTE3 Ï
-i -
-0
-See attached ■ MICHAEL JOSEPH CONNOLL' 
-" ‘ SECRETARY OF STATE
-4. . A G E N C Y  C O N T A C T  F O R  A D D I T I O N A L  INFORMATION: Policv and Procedure Unit------
-Address; ISO Tremnnt St. ■ Boston, MA 02111----------- . Telephone ---- 574-0403----------
-5. STATUATORY AUTHORITY: ------- Conor-?l \ ^ r  iR * , IQ ------------------------------------------
-The Regulations Division will complete the following 6, and 7.
-, „  n M..^,K=r Supplemental 497 Date 12 / 5/85_____________
-6. PUBLICATION: Massachusetts Register N u m h e ------------ — ----------
-Code of Massachusetts Regulation Volume---- -̂-----  ^age ------ ■---------------
-7. EFFECTIVE DATE: ________ 12/? /8 -̂---- - --------------- -----------------
-8. FISCAL EFFECT S T A T E M E N T  Section s:
-on the public and private sector, for the first and second year, ana a p j 
-period, or a statement of no fiscal effect:
-See attached
-f 1,311 Ml«
-G
-These policy changes would have a result in an estimated expenditure 
-increase of SO.9 million to SI.5 million, primarily due to verification 
-extensions. More detail is provided below.
-1 . Verification Extensions
-If a case is closed or denied due to failure to submit required 
-verifications or failure to attend a redetermination interview and 
-eligibility is established when the individual provides the necessary 
-information within 30 days, benefits will be provided retroactive to 
-the date of termination or application. Current Department policy 
-provides benefits retroactive to the date of submission of the 
-inf ormation.
-This revision would result in additional annual expenditures of an 
-estimated SO.9 to SI.5 million. An estimated 260 cases close each 
-month due to failure to comply with a redetermination and then reopen 
-in the next month. Under the proposed revision, these cases would 
-become eligible for an additional payment of S200 to S400. In 
-addition, an estimated 50 additional applicants per year would became 
-eligible for AFDC, and receive. an average grant of S400. Thus the 
-total estimated cost is between SO.9 million'and SI.5'million.
-2. Clarification of Asset and Income Verification Requirements
-This policy- clarifies existing policy regarding asset and income 
-verification requirements. These changes are not anticipated to have 
-a significant fiscal impact.
-1 mh55----•
-s
-106 CMR: 302.135 is amended by adding a new Section: Section 302.135 which 
-reads as follows.
-Individuals and families shall make application at the local office 
-serving the community in which they curren y
-“ Ill assist"the ao^lcaht ^en^ecessary. If the appljcant^s deter
-determination to the new office.
-8
-106 CMR: 302.140 is amended by striking the entire Section and replacing it 
-with the following.
-302.140: Concluding the Application Process
-The application process shall be cohcluded by an approval or denial 
-of assistance unless the applicant voluntarily withdraws his or her 
-application.
-The approval or denial must be fully•supported by the facts 
-recorded in the case record.
-Immediately upon the determination, adeguate notice (see 302.500: 
-Notification of Prooosed Action) shall be sent to the applicant, or 
-next ot kin, it appropriate.
-(A)~ Eligibility -
-If the applicant is determined to be eligible, (s)he shall be 
-notified in writing of the approval. The notice to the applicant 
-shall include the effective date of eligibility; the amount of 
-assistance authorized; the calculations used in the income deter­
-mination; and' an explanation of the right to appeal.
-9
-106 CMR: DEPARTMENT OF PUBLIC W E L F A R E __________________
-Trans, by S.L. ~5u" 
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-THE ELIGIBILITY PROCESS Chapter 302
-Rev. 11/85________ (2 of 2 ) Pane 302.1*0
-(B) Ineligibility
-If the applicant or any other family member(s) for whom 
-assistance is requested, is determined to be ineligible, the 
-applicant shall be notified in writing of the denial.
-If the worker is unable to complete the application process 
-solely because of the lack of verification(s) required to make a 
-determination of eligibility, assistance shall also be denied.
-If the applicant subsequently submits the required 
-verification(s) within thirty (30) calendar days of the date of 
-the denial notice, the worker shall make a second determination 
-of eligibility. The determination shall be based on information 
-submitted during the period beginning with the date of applica­
-tion and extending up to thirty (30) calendar days following the 
-— date of the denial notice. If the verification(s) demonstrate 
-that the applicant was eligible for all or any part of this time 
-pefiod, the date assistance begins shall be established in accor­
-dance with Section 302.150: Date Assistance Begins.
-The written notice of denial shall include the reason(s) for the 
-denial; the specific regulations supporting the denial; and an 
-explanation of the right to appeal. If eligibility is denied 
-because the assistance unit's income exceeds financial eligibil­
-ity standards, the notice shall also include the calculations 
-used in the income determination. If the adverse action is the 
-result of the lack of verifications required to make a deter­
-mination of eligibility, the written notice shall contain a state 
-ment informing the applicant that a second eligibility ^
-determination will be made based on the date of application, ii 
-all required verifications are submitted within thirty (30) 
-calendar days of the date of the denial notice.
-If the applicant appeals a denial in which the sole issue is the 
-lack of verification and_ if the applicant subsequently provides 
-the required verifications during the appeal process, an adjust­
-ment may be made in accordance with Subsection 343.350(B)(1) of 
-the Fair Hearing Regulations.
-(C) Voluntary Withdrawal
-The applicant may voluntarily withdraw his/her application at 
-any time. The request must be made in writing and must be con­
-firmed by a notice sent to the applicant and recoraed in the case 
-record.
-(D) Death
-If the worker is advised of the death of the applicant, assistance 
-is denied. Verification of the death consists of contact with 
-the funeral director or an appropriate third person, or a 
-newspaper obituary or other media communication.
-n o
-106 CMR: 302.150 is amended by striking the entire Section and replacing it with 
-the following.
-302.150: Date Assistance Begins
-Assistance to eligible applicants begins on the date of application 
-provided the submitted verifications demonstrate that the applicable 
-categorical and financial eligibility factors have been met as of that 
-date. The date of application is the date on which the full applica­
-tion form was signed and dated, or the date on which the first part of 
-the application form was signed and.dated and the case was logged in 
-Department records, whichever is earlier.
-If the verifications submitted during the application process, as 
-well as those submitted within the time frames of subsection 
-302;140(B), do not establish eligibility on the date of application, 
-assistance begins on the date on which the verifications demonstrated 
-that the eligibility requirements in Chapters 303 and 304 have been 
-met by the applicant, provided this date does not precede the date of 
-application.
-1 1
-106 CMR: 302.160 is amended by striking the entire Section and replacing it 
-with the following.
-302.160: Time Standards for Applications
-(A) Completed Verifications
-For those applicants who provide all required verifications 
-within twenty-two (22) calendar days of the date of application, 
-the determination of eligibility shall be completed so that the 
-first check or notice of denial is mailed within thirty (30) 
-calendar days of the date of application.
-(B) Extensions
-Applicants who have not submitted verifications by the 22nd 
-calendar day from the date of application shall receive an eight 
-(8) calendar day extension to. obtain and submit the required 
-it verifications. At the time the eight (8) day extension i_s. 
-granted, the worker shall send the applicant a list of all 
-outstanding eligibility fictors to be verified and the alter­
-native verifications allowed for those eligibility factors. The 
-worker shall advise the applicant that assistance is available to 
-obtain such verification. An additional fifteen (15) calendar 
-day extension may be granted to applicants who make a written 
-request for such an extension and who have a reasonable explana­
-tion for not having submitted all verifications. The applicant's 
-written request for an extension must be received by the office 
-by the 30th day following the date of application. Reasonable 
-explanations for granting an extension include but are not 
-limited to the following:
-(1) the verification is dependent on a third party and the
-- applicant has taken all necessary steps on his or her part 
-to obtain it;
-(2) demonstrated serious illness or incapacity of the applicant 
-or other family member has delayed provision of the required 
-verifications.
-The worker shall make a determination of eligibility so that a 
-check or notice of denial is mailed within eight (8) calenoar 
-days of the receipt of all verifications.
-If by the last day of the initial eight (8) day extension period 
-the applicant fails to either submit all verifications or reauest 
-an additional extension, the worker shall deny the application 
-for lack of verification(s> required to make a determination of 
-eligibility.
-If an additional extension is requested and granted and by the 
-final day of the fifteen (15) day extension period the applicant 
-fails to submit all verifications, the worker shall deny the 
-application for lack'of verification(s) required to make a deter- 
-mination of eligibility.
-If the applicant subsequently submits all required verifications 
-within thirty (30) calendar days of the date of the denial notice 
-and if the sole reason for the denial was the lack of 
-verification(s) required to make a determination of eligibility, 
-the worker shall make a second eligibility determination Paseo on 
-the date of application so that a check or notice of denial is 
-ms-iiori within oi nht f 81 calendar davs of the receiot of all veri -
-1 2
-106 CMR: 302.170 is amended by striking the entire Section and replacing it 
-with the following.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Frans. Dy S.L. AID TO FAMILIES WITH DEPENDENT CHILDREN 
-THE ELIGIBILITY PROCESS Chapter 302 
-Paae 302■170
-Rev. 11/85
-302.170: Reapplication
-An individual whose application for AFDC has been denied has the 
-right, and must be afforded the opportunity, to reapply tor AFDC 
-without delay in accordance with "Sections 302.100 through 302.160.
-If the worker was unable to make a determination of eligibility 
-solely because required verifications were not provided, and if the 
-applicant subsequently submits all required verifications within 
-thirty (30) calendar days of the date of the denial notice, the app 
-cant shall not be required to submit another application. The worker 
-shall make a second determination of eligibility based on the ‘" V e ­
-rnation submitted during the initial application process and during the 
-thirty (30) calendar days subsequent to the denial notice, li tne 
-verifications demonstrate that the applicant was eligible for all or 
-any part of this time period, the date assistance begins shall be 
-determined in accordance with Section 302.150: Date Assistance 
-Begins.
-’if a reapplication is submitted, it shall- be associated with the 
-original application and the applicant shall not be required t0 ^ sub' 
-mit any verifications that are in the case record and that are not 
-subject to change.
-1 3
-106 CMR: 302.180 is amended by striking the entire Section and replacing it 
-with the following.
-302.180: Meeting Application Time Standards
-(A) If an applicant submits all required verifications, and an ini­
-tial check or notice of denial is mailed within thirty (30) 
-calendar days of the date of application, the Department shall be 
-considered to have met its application time standards.
-(B) If an applicant was informed orally within 24 hours of the date 
-of application of general verification requirements and in 
-writing within seven (7) calendar days of the date of application 
-of specific verification requirements (see Subsections 302.110(D) 
-and 302.130(G)) the Department shall be considered to have met 
-its application time standards if:
-14
-106 CMR: DEPARTMENT OF PUBLIC WELFARE ________________ _ __
-Trans, by S . L . 750
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-THE ELIGIBILITY PROCESS Chapter 302
-Rev. 11/85_______ _____________ (1 of 3) Pace 302.180
-(1 ) The applicant submits all required verifications within 
-twenty-two (22) calendar days of the date of application and 
-an initial check or notice of denial is mailed within thirty 
-(30) calendar days of the date of application; or
-(2) The applicant is granted an extension under Section 302.150 
-and an initial check or notice of denial is mailed within 
-eight (8) calendar days of the receipt of all verifications.
-(C) If an applicant was informed orally within twenty-four (24) hours 
-of the- date of application of general verification requirements 
-(see Subsection 302.110(D)), but due to the applicant's failure 
-to keep a scheduled appointment (see Subsection 302.110(D)(4)) 
-was not informed in writing within seven (7) calendar days of >-he 
-date of application of specific verification requirements (see
-— Subsection 302.130(G)) the Department shall be consiaered to have 
-met its time standards if:
-(1) The applicant is provided with a written notice of the 
-specific verification requirements at the time of the intake 
-interview; and
-(2) An initial check or notice of denial is mailed within eight 
-(8) calendar days of receipt of all verifications.
-a
-(D) If an applicant submits all required verifications within thirty 
-(30) calendar days of the date of the-notice of denial for lack 
-of verification(s) required to make a determination of eligibil­
-ity, (see Subsection 302.160(B)), the Department shall be 
-considered to have met its application time standaras if an ini­
-tial check or notice of denial is sent within eight (8) caienaar 
-days of the receipt of all verifications.
-(E) If an applicant was informed orally within twenty-four (24) hours 
-of the date of application of general verification requirements 
-and in writing within seven (7) calendar aays of the date of 
-application of specific verification requirements (see Subsections 
-302.110(D) and 302.130(G)) the Department shall be consioered not 
-to have met its time standards and shall pay the applicant deter­
-mined to be eligible all amounts for which (s)he would have been 
-eligible and an additional payment of S100 if:
-(1) The applicant submits all required verifications within 
-twenty-two (22) calendar days of the date of application 
-and an initial check or notice of aenial is not mailed 
-within thirty (30) calendar days of the date of application; 
-or
-(2) The applicant is granted an extension under Section 302.150 
-and an initial check or notice of aenial is not mailed 
-within eight (8) calendar days of the receipt of all verifi­
-cations.
-1 5
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. by b.L. 's 'v
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-THE ELIGIBILITY PROCESS Chapter 302
-(2 of 3) Paae 302.180
-Rev. 11/85
-(F) If an.applicant was not informed ora lly within twenty-four (24) 
-hours of the date of application of general verification require- 
-ments, and/or was not informed in wr iting within seven (7) calen- 
-dar days of the date of application of specific verification 
-requirements and the Department fail s to mail an initial check or 
-notice of denial within thirty (30) calendar days of the date of 
-application, the Department shall be considered not to have met 
-its time standards and shall pay an applicant determined to be 
-eligible all amounts for which (s)he would have been eligible and
-an additional payment of $100.
-(S) If an applicant was informed orally within twenty-four (24) hours 
-of the date of application of general verification requirements 
-and within seven (7) calendar days of the date of application 
-received incomplete written notice of specific verification 
-requirements, the Department shall be considered not to have met 
--^its time standards and shall ^pay The applicant determined to e 
-eligible all amounts for which (s)he would have been eligible and 
-an additional payment of $100 if:
-(1) The applicant is unable to provide all verifications within 
-twenty-two (-22) calendar days of the date of application 
-because the Department provided incomplete written notice; 
-and
-(2 ) The Department is therefore unable to mail an initial check 
-or notice of denial within thirty (30) calendar days of the 
-date of application.
-(H) If an applicant appeals the denial of his or her application ana 
-the fair hearing decision is in favor of the applicant, the 
-Department shall pay the applicant all amounts for which (s)he 
-would have been eligible and an additional payment of $100 it:
-(1) The applicant was informed orally within twenty-four (24) 
-hours of the date of application of general verification 
-requirements and in writing within seven (7) calendar oays 
-of the date of application of specific verification require­
-ments; and
-(a) The applicant submitted all required verifications 
-within twenty-two (22) calenoar days of the date of 
-application 'and the notice of denial was not mailed 
-within thirty (30) calenaar days of the date of appli­
-cation; or
-(b) The applicant was granted an extension under Section 
-302.160 and the notice of denial was not mailed within 
-eight (8) calendar days of the receipt of all verifica­
-tions; or
-16
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. )S(J
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-THE ELIGIBILITY PROCESS Chapter 302
-_________________ (3 of 3) Paoe 302.180
-Rev. 11/85
-2 The applicant was not informed orally within 24 hours of the ( ) date of application of general verification requirements, 
-and/or was not informed in writing within seven (7) calendar 
-days of the date of application of specific verification 
-requirements and the denial was based on lack of verifica­
-tions.
-(I) If an applicant submits all required verifications within Thirty (30) calendar days of the date of the notice of denial for lack 
-of verifications necessary to make a determination of eligibility 
-(see Section 302.160(B)) the Department shall pay the applicant 
-determined to be eligible all amounts for which (s)he would have 
-been eligible. If the verifications demonstrate that the appli­
-cant was eligible for all or any part of this time period, the 
-date assistance begins is established in accordance with Section 
-302.150: Date Assistance Begins.
-(J) In the situations described in Sections (E), (F),(G) and (H), the additional payment shall be $100 if the initial check or notice 
-of denial was mailed within thirty (30) calendar days of the date 
-it should have been mailed as specified in Section 302.160. An 
-additional $100 shall be paid for each additional sixty (50) 
-calendar days thereafter.
-The »additional payment shall be paid within sixty (60) calendar 
-~ days of the mailing of the initial check.
-106 CMR: 302.220 is amended by replacing WSO or CSACL with local, office, at the 
-end of the first paragraph.
-106 CMR: 302.230 is amended by striking the entire Section and replacing it 
-with the following.
-302.230: Redetermination Activities
-(A) Form
-A Department-prescribed form must be completed for the
-redetermination of eligibility for Aid to Families with Dependent
-Children.
-(BjT: Verification
-Verification of eligibility factors not previously verified, or 
-reverification of factors subject to change, shall be required. 
-Factors subject to change include, but are not limited to, 
-income, assets, ET exemption status,- school attendance, health 
-insurance coverage; incapacity and the continued nature of a 
-parent's absence.
-(C) AFDC-Related Benefits; Development of Other Benefits
-The worker shall make any necessary referrals or arrangements for 
-AFDC-related services or benefits, and inquire about any non-AFDC 
-benefits.which may have become available to the recipient.
-I S
-106 CMR: 302.240 is amended by striking the entire Section and replacing it 
-with the following.
-302.240: Concluding the Redetermination Process
-Each redetermination of eligibility shall be concluded by a finding 
-of continued eligibility and of the proper amount of the grant, or by 
-a finding of ineligibility. If the worker is unable to complete the 
-redetermination because the recipient has died or cannot be located, 
-assistance shall be terminated upon notification of death or after 
-allowing reasonable time for recipient response to worker notifica­
-tion. (See Section 302.140: Concluding the Application Process.)
-Assistance shall be terminated upon proper notification where the 
-worker is unable to complete the redetermination due to 1) lack of 
-verif-ication(s) required to determine eligibility, or 2) lack of. 
-response to the redetermination notice. Where termination has 
-occurred solely as the result of 1) or 2), and the recipient sub­
-sequently submits the required verification(s) or completes the rede- 
-termination within thirty (30) calendar days of the termination bate, 
-the worker shall determine eligibility based upon information sub­
-mitted during the redetermination process and within the.thirty.130) 
-calendar day period following the termination date.
-If the recipient is determined to be eligible, assistance shall be 
-authorized retroactive to the date of termination if the verifications 
-demonstrate continuous eligibility, or retroactive to the date on 
-which all eligibility factors were met, whichever is later.
-The recipient shall be notified of any proposed action that results 
-from the redetermination in accordance with Section 302.500: 
-Notification of Proposed Action.
-If the recipient requests an appeal of a reduction/termination of 
-benefits in which the sole issue is the lack of verifications and_ if 
-the recipient subsequently provides the required verifications ouring 
-the appeal process, the Department shall take action in accordance 
-with subsection 343.350(B) of the Fair Hearing Regulations.
-The redetermination of eligibility must be fully supported by the 
-facts recorded in the case record.
-ID
-106 CMR: 302.300, 302.310, 302.311,302.320, and 303.330 are amended by striking 
-the entire Sections and replacing them with the following.
-302.300: Verification
-Verification is the validation of oral or written statements by 
-•means of documentation, third party contacts, and self-declarations by 
-the applicant/recipient 1n accordance with Section 302.340. 
-Verification must be provided during the eligibility or redeter- 
-mination process or at the time of changes affecting eligibility (see 
-Section 302.330: Frequency of Verification). All documentation, as 
-well as information obtained through third party contacts, shall be 
-made part of the case record.
-The following eligibility factors must always be verified in 
-accordance with the frequency required by Section 302.330. 
-Verifications that exist in another case record shall be used to 
-verify those factors that are not subject to reverification.
-(A) age;
-(B) relationship;
-(C) death; . . .
-(D) continued absence;
-(E) Incapacity;
-(F) ET registration or exemption;
-(G) alienage;
-(H) application for a social security number;
-(I) income ; and
-(J) assets.
-The Department shall require verification of factors not listed 
-above when the information available to the Department is contradic­
-tory, inconsistent or incomplete, or the Department determines that 
-verification is necessary to ensure efficient administration of the 
-AFDC Program.
-When verification is required, only the documentation specified in 
-the relevant sections of this manual is acceptable unless unavailable 
-in accordance with Section 302.311. Alternative methods of 
-verification for unavailable documents shall be accepted in accordance 
--with Section 302.340. If none of the verifications listed in these 
-regulations adequately resolves an eligibility issue, the worker may 
-require verification from other sources.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy L.L. /su
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-THE ELIGIBILITY PROCESS Chapter 302 
-Rev. 11/85 Paae 302.310
-302.310: Responsibility for Verification
-To establish eligibility for AFDC, the applicant/recipient must 
-meet categorical and financial eligibility requirements. The appli­
-cant/ recipient must submit the verifications required by AFDC policy 
-to demonstrate that (s)he meets these eligibility factors.
-(A) The applicant or recipient 1s responsible for the following:
-. obtaining the required verification(s) ;
-. contacting the worker if there is a delay or difficulty in 
-obtaining the verification(s) ;
-. cooperating with the worker to obtain the verification(s) when 
-worker assistance is requested*, and
-. signing collateral consent forms, if necessary.
-(B) The worker is responsible for,the following:
-. Identifying the eligibility factors that must be verified;.
-. identifying and providing written notice of the specific 
-documents and the alternative documents, if applicable, that 
-must be submitted to verify the eligibility factors;
-. advising the applicant/recipient of the consequence of failure 
-to provide verification(s);
-. explaining the reason verifications are needed when requested 
-and offering suggestions of where and how to obtain the veri- 
-fication(s); and
-. assisting in obtaining required verification(s) when the 
-worker is aware that the applicant/recipient is unable to 
-obtain the verification(s) for reasons beyond his or her 
-control.
-If the required documentation is not submitted and the worker is 
-unable to obtain such verification or to determine if the AFDC eligi- 
-bility factors have been met, assistance for the affected housenold
-member(s) must be denied/terminated/reduced.
-21
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. by 5.L. 7b6
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-THE ELIGIBILITY PROCESS Chapter 302 
-Paae 302.311
-Rev. 11/85
-302.311: Responsibility for Verifying Continued Eligibility
-The recipient is responsible for providing verification of those 
-eligibility factors that have not previously been verified as well as 
-those that are subject to change in accordance with Section 302.330.
-The recipient is responsible for cooperating with the worker in 
-obtaining verification(s) of continued AFDC eligibility, or, for pro­
-viding an acceptable reason for the unavailability of the 
-verification(s) within ten (10) calendar days of the workers request.
-The following are acceptable reasons for unavailability:
-(A) the verification is dependent on a third party and the recipient 
-has taken all necessary steps on his/her part to obtain it;
-(B) -.Illness or incapacity of the j-ecipient or other family member has 
-“'delayed provision of the required verification(s);
-(C) the recipient was not adequately informed of his/her respon­
-sibility to prov.ide the required veri fi cation (s);
-(D) the recipient was not informed of the specific documents, 
-.Including alternative verification(s), required to verify the 
-eligibility factor; or
-(E) other circumstances beyond the control of the recipient prevented 
-him/her from obtaining the verification(s).
-If one of the above situations applies, the recipient shall be 
-informed of alternative verification methods, including 
-self-declaration, in accordance with Section 302.340 and allowed an 
-additional ten (10) calendar days to meet his/her verification 
-responsibility. The worker shall also offer assistance in obtaining 
-any requested documents and/or shall use collateral contact as a means 
-of verification in accordance with Subsection 302.340(C).
-If the benefits of any member of the assistance unit are terminated 
-or reduced due to the lack of verification(s) needed to make a deter­
-mination of eligibility, the recipient must be sent a written notice 
-of adverse action. (See Section 302.500: Notification of Proposed 
-Action.) The written notice must contain a statement inrorming tne 
-TicTpTent that a second eligibility determination will be maae if the 
-absent verifications and any verifications required by changes in cir­
-cumstances that have occurred in the interim are submitted in the 
-thirty (30) calendar days following the termination/reduction date.
-If the recipient is subsequently determined eligible, assistance is 
-authorized retroactive to the date of termination/reduction provided 
-the verification(s) demonstrate continuous eligibility or retroactive 
-to the date all eligibility factors are met, whichever is later.
-o p
-302.320: Information from Government Sources and Banks
-The applicant/recipient must be informed that the Department may 
-use information from other sources for purposes of verifying eligibil­
-ity These include banks and financial institutions, the Division of 
-Employment Security, the Registry of Motor Vehicles, the Bureau of 
-Vital Statistics, Veterans' Services, the Department of Revenue, the 
-Bureau of Special Investigations and other divisions within the 
-Department of Public Welfare.
-The Department need not obtain the prior approval of the applicant/ 
-recipient to acquire and use information from banks or government 
-sources to verify eligibility.
-302.330: Frequency of Verification
-Some information, because it i«r not subject to change need only be 
-verified once unless at a later date questions are raised ab°ub Jhe 
-current validity of the verification or unless the Depa ‘̂t^ twJ ^ h 
-reason to believe that a change has or may have occurred for which 
-reverification is required. Such information includes, but is not
-limited to, the following: age; alienage; application for potentia
-benef.its; application for an SSN; cooperation with CSEU for each . 
-dependent child unless good cause has been determined, death, iaen- 
-tity; paternity; pregnancy; principal earner status and work 
-history; relationship; and windfall/lump sum payments.
-Information that is subject to frequent change must be reverified 
-at redetermination, at times of reported changes, or wnenever the 
-Department receives information that a change has or may have occurred 
-that affects continued eligibility. Such factors include but are not 
-limited to bank deposits; cash on hand; the continued na.ure o. a 
-parent's absence; ET exemption status; health insurance coverage; 
-incapacity; income; IRA's, Keogh's and pension plans; school au.enaance, 
-securities; unemployment and underemployment; and work-rela.ed expenses, 
-i.e., dependent care.
-Other factors are subject only to occasional change and therefore 
-need only be reverified at the time of a reported change or whenever 
-the Department has reason to believe that a change has or ^ay have 
-occurred for which verification is required. Such information includes, 
-but is not limited to, the fair market and equity value of real 
-estate and vehicles; living arrangement; the reason ,or a paren. s 
-continued absence; temporary absence; resioence; joint ownersmp of 
-assets; and inaccessibility of assets.
-Chapters 303, 304,and 307 contain information regarding specific 
-eliaibility factors (including those not mentioned in this section); 
-the acceptable verification of those eligibility factors; and tne fre­
-quency with which they must be verified.
-TI hne pruoviiisiiuoinisb ou«f  tuhuius section -s-h-al-l n-o-t a—op- ly- whenever ver
-i-f i ca-
-tion of an eliaibility factor is required because the originally sub­
-mitted documentation is missing or has been destroyed.
-O 3
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Frans, by S.L. 75C"
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-THE ELIGIBILITY PROCESS Chapter 302 
-Rev. 11/85 Paae 302.340
-302.340: Methods of Verification
-The acceptable sources of verification are detailed in the sections 
-of these regulations where the eligibility requirement is stated. The 
-method of verification differs depending upon the nature of the 
-information.
-If one method of verification is preferred to another, the pre­
-ferred method is stated.
-Methods of verification include original documents, collateral con­
-tacts, self-declarations, and worker observation.
-(A) Original Documents
-= When the verification, is an original document, a photocopy of the 
-document must be made, if possible.
-If circumstances prevent the photocopying of a document and a 
-copy is not available, the worker shall record in the case record 
-the date and source of the document, a summary of its contents 
-and the date the summary was made. The applicant or recipient 
--shall be permitted to keep the original document.
-(B) Collateral Contact'
-Collateral contact is verbal or written confirmation of a house­
-hold's circumstances by a third party, and it may be used to 
-verify certain types of information. The worker shall obtain 
-written consent from the applicant or recipient for each contact, 
-except as specified in Section 3C2.320: Information from 
-Government Sources and Banks. If the applicant or recipient 
-refuses to allow tne Department to verify information by con­
-tacting a third party, assistance shall be denied, terminated, or 
-reduced unless the applicant/recipient provides alternative veri­
-fication.
-Statements from third parties may be accepted in person, through 
-the mail, and over the phone.
-The worker shall evaluate the acceptability of the statement as 
-verification of the particular information.
-The worker shall record the date on which the statement was made, 
-the relevant information, the identification and position of the 
-person making the statement, and a means of contacting that per­
-son in the future should it become necessary to support the 
-applicant's or recipient's right of rebuttal at a hearing, if 
-requested.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by 5.L. 7¿U
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-CATEGORICAL REQUIREMENTS Chapter 303
-Pa ae 302.400
-Rev. 11/85
-(C) Self-Declarations
-A self-declaration is a written statement of fact that may be 
-given by the appl icant/recipient or by a. third party who has 
-first-hand knowledge of the circumstances of the 
-applicant/recipient.
-A self-declaration may be accepted as verification of the 
-following eligibility factors when the applicant/recipient and 
-the worker have taken all necessary steps to obtain through 
-collateral contact the documentary evidence required by Chapters 
-303 and 30A and the original document 1s not available: the con- 
--'tinued nature of and reason for a parent's absence, cash on hand, 
-ownership of bank deposits, Inaccessibility of joint bank 
-accounts and securities, unemployment of the principal earner, 
-age, relationship, alien status, Canadian-born Indian status, 
-good cause for failure to cooperate with the Child Support 
-Enforcement Unit, good cause for refusing a bona fide offer of 
-employment or training for employment, paternity (signature on 
-the A-35 form), temporary absence, and health insurance coverage.
-The self-declaration shall be filed in the case record.
-(D) Worker Observation
-Some information may be verified by worker observation in the 
-home of the applicant or recipient.
-Regulatory Authority: General Laws C. 18, s.10
-< \ j 1524
-5 2  U i r E 2 3 s r r _ r 2 Z £ i r  t n /Ul" i i*» • ’— w »
-i j5fc= //jr.^ ~ n D E = T U f
-r 0
-iMlCHA.PL JOSEPH CONNOLLY' ' 
-1 SECRETARY OF STATE
-jjATE/jy'.sic CLERK . ^  . ___
-REGULATION FILING AND PUBLICATION
-n__T.T ,TTnM rH^PTER NUMBER AND HEADING: _
-L  303. 520, 303.600-,-303.610 - Families With Dependent Children - C a t e a o Hca^Reauir^ e n t s
-the Aid to Families With Dependent
-This State Letter transmits changes in 
-Children Verification process.
-,  ■ a C E N C Y C O N T A C T  F O R  A D D I T I O N A L  INFORMATION: P n U c v  an.
-: Bn T rpnnnt. St.. Boston. HA 02111----------- ™ * F h° ne
-Address: ■<
-5. STATUTORY AUTHORITY: GmsolU  » «  r VS_s
-Th. Regulations Division will complete the following 6. and T.
-- • M n m h f  Supplemental 497 D ate 17/5/.S5---- ------
-6. PUBLICATION: Massachusetts Register N u m b e  -
-Code of Massachusetts Regulation Volume----------- * 2g
-7. EFFECTIVE DATE: -------- 12/2/85---------------- "
-_ . the fiscal effect of this regulation including that
-S- ™ S £ E S  S S  fertït fi» »  -  ■ -  » —  ^
-period, or a statement of no fiscal effec*.
-See attached
-tUi liai
-2 i ]
-, ,  h_^e a resu lt in an estimated expenditure 
-These policy changes would have a res n  due to v e r if ic a t io n
-increase o f $0.9 i s p r o i i d e f
-extensions• More d e ta il is  p
-l # Verification Extensions,
-, . . j _ failure to submit required
-If a case is closed or denie redetermination interview and
-verifications or failure to atte^ d dividuai provides the necessary 
-eligibility is established retroactive to
-information within 30 days.^enefi current Department policy
-the date of termination o PP submission of the
-provides benefits retroactive to the date
-information.
-This revis ion  would resu lt in e a S
-estimated $0.9 to $1.5 ' redetermination and then reopen
-month due to fa ilu re  “  “  S  revS ion , these cases would
-in the next month. Under the P P pnt Qf  S200 to S400. In
-become e l i g i b l e  fo r  an additional P ^ i became
-addition, an estimated 50 o f $400. Thus the
-=  S . 9 r S S ^  S1.5 m illion .
-2 . o f Asset end Income V ,H H  ration Reouire.ents
-This po licy  c la r i^ “ ntesX iS" ^ ie Plh i.gesreaŜ 1 intS a S c ip a te d  to have 
-v e r if ic a t io n  requirements, inese cueu b
-a significant fiscal impact.
-mh55 ■. l o1
-o  ̂/  
-106 CMR: 303.320 is amended by striking the second and third paragraphs of
-(A) (3) and inserting the following in its place.
-Tf the parent who is absent due to active duty in the
-unformed services was living with t*6 p ^ £ eit 6 
-current absence, it shall be assumed that the current 
-absence is due solely to active duty in the ^
-services If the absent parent has served in a successio 
-^geographic locations with no interruption in service the 
-living arrangement that existed prior to the start of the 
-absence will be used to determine 
-solely to active duty in the uniformed services.
-The applicant or recipient may rebut this Resumption by 
-nresentinq verification that divorce, annulment or separa 
-tion proceedings have been started or documentation from the 
-appropriate branch of the uniformed services of abandonment 
-of the chid(ren). A parent either Absent Without Leave 
-(AWOL) from or incarcerated by the uniformed services is not 
-considered to be absent due solely to active duty in une
-«.  *_  »i ■■ i_n  n  n, • _____ a  mu« ho mn c i ripfpd sn sbS6Dt
-a
-106 CMR: 303.320 is further amended by striking d. through g. of the second 
-paragraph of (B) (5) and inserting the following.
-d. orders for separate support or other court documents 
-which evidence separation;
-e. complaint for divorce or separate support;
-f. uniformed service records that verify the absent 
-parent's incarceration or AWOL status; or
-g documentation of abandonment of the child(ren) from the 
-appropriate branch of the uniformed services.
-\ 28
-106 CMR: 303.340 is amended by striking the first paragraph of this Section 
-and inserting the following.
-303.340: Unemployment
-A dependent child is considered deprived of care or suPp° ^ J t  
-natural or adoptive parent who is the principal earner i “
-In order for the principal earner to be considered unemploy "
-nihility purposes, (s)he shall: be unemployed or unde^ lo^ f  ln^ e 
-a work history: have applied for unemployment compensation if appli­
-cable* have not refused a bona fide offer of employment or training
-for employment without good cause within thirty (30)t^U-ticioate® 
-registered for, unless exempt, and not have refused to participate 
-without good cause in the Employment and Training (ET) P 9
-106 CMR: 303.340 is amended by striking (A) (2) and inserting the following.
-(2> Verification . a
-Principal earner-status shall be verified at application or 
-when necessary to establish unemployment as a deprivation 
-factor. The twenty-four (24) months of employment preceding 
-application shall be verified by wage stubs; written state­
-ments from a former employer(s); or a copy of feaerai income 
-tax returns. Both parents must submit this verification, 
-regardless of when their relationship began. In instances 
-wnere the parents cannot obtain the above verifications, the 
-Department may designate the principal earner on the basis 
-of the evidence that is available.
-"  29
-106 CMR; 303.340 is amended by striking (B) (2) and inserting the following.
-(2) 'Verification
-Verification of unemployment is ^ ^ ^ ^ “ depn’va-
-redetermination, or when necessary to establish the aep
-tion factor.
-The applicant's pr recipient's PecUratiPn cnntaining the^^ 
-necessary information about employment stat 
-ficient verification of unemployment.
-Verification of underemployment is mandatory ^  applica­
-tion at ^determination, when necessary to establish the 
-pepri vati on factor, pr .hen subject to the requirements ^  
-monthly reporting.
-Verification of underemployment indicating the number of 
-hours emDloved is mandatory and shall be by pay stubs o y 
-^written1 statement*?™» .the employer or former employer.
-106 CMR: 303.340 is-'amended by striking (C) (2) and inserting the foil
-(2) Verification
-Work Jjistory must be verified at application or when 
-necessary to establish the deprivation factor.
-Work history shall be verified by pay stubs, a written 
-statement from a former employer(s), W-2 forms, documents 
-from an employment agency or business records from self- 
-employment.
-The Department shall verify participation in Conmunity Work 
-Experience Program or ET.
-t ;0
-106 CMR: 303.340 is further amended by striking (D) (2) and inserting the following
-(2) Verification
-Application for Unemployment Compensation shall be verified 
-at application or when establishing unemployment as the 
-deprivation factor. Verification shall be by documents of 
-the Division of Employment Security (DES obtained by the 
-applicant/recipient or through collateral contact by the 
-worker.
-106 CMR; 303.340 iS'amended by striking (E) ancf inserting the following
-(£) Bona Fide Offer and Good Cause ^
-(1) Requirements
-A principal earner may not have refused a bona fide o> 1er of 
-employment or training for employment without good cause, 
-as defined by subsection 307.180(A) within the thirty (30) 
-day period prior to the date of AFDC el i gi bi 1 i ¡.y.
-(2) Verifi cation
-Good cause shall be verified at application or when 
-necessary to establish unemployment as the deprivation 
-factor in accordance with the provisions of subsection 
-307.180(B).
-r > i
-106 CMR: 303.520 is amended by striking the entire Section and inserting the 
-following as 303.520 
-303.520: Aliens
-(A) Requirements
-An Individual who is not a citizen may be eligible for assistance
-if (s)he:
-(1) Has been lawfully admitted for permanent resident; or
-(2) Is permanently residing in the United States under color of 
-1 aw.
-Aliens lawfully aamitted for a temporary purpose, such as 
-students, visitors and diplomats, are not eligible.
-(B) Verification of Aliens
-The status of an alien must be verified.
-(1) The status of a person lawfully admitted for permanent resi­
-dence is verified by:
-a. An "Alien Registration Receipt Card" (INS-I-151), com­
-monly referred to as a "Green Card" or INS Farm I-551 
-(Blue printing superimposed over a white background);
-b. A "Re-entry Permit" used for-travel* purposes by persons
-• who have been" issued the INS4-151'-or the INS—I —551;
-c. Official documentation (including a receipt showing
-a request for replacement) from INS verifying that the 
-alien has applied for a replacement 1-151 or 1-551 in 
-the event of loss or theft; or
-d. Any other official documentation from INS that indicates 
-permanent residence status.
-(2) Verification of the status of a person permanently residing 
-under color of'law can be made by producing an Arrival 
-Departure'Record (INS Form 1-94) with one of the following 
-notations:
-a. "Refuaee-Conditional Entry" (pursuant to Section 203(a)
-(7) of the INA);
-b. "Refugee-Paroled" (pursuant to Section 207 (c) of the 
-INA, in effect after March 31, 1980);
-c. "Paroled-For Indefinite Period“ (pursuant to Section 
-212(d) (5) of the INA (A Form 1-94 endorsed to show 
-parole for a specified period is not acceptable with the 
-sole exception of those individuals indicated in e., f., .
-g., and (3)d. below);
-d. “Political Asylum Granted" (pursuant to Section 208 of 
-the INA);
-e. "Cuban/Haitian Entrant (status pending) or the initials 
-"00E" or the words "Outstanding Oraer of Exclusion";
-f. “Citizen of Cuba" either entered in USA or paroled after
-o r\ OCA.
-r> 2
-106 CMR: DFPARTMENT OF PUBLIC WELFARE,
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-CATEGORICAL REQUIREMENTS Chapter 303 
-(2 of 2) Paae 303.520
-n. "Citizen of Haiti" granted "Voluntary Departure _statu 
-9 or paroled“ (ThTs person must have been in INS pro­
-ceedings as of June 19, 1980.)
-Additional verifications of the status of a person per­
-(3) manently residing under color of law includes but is not 
-limited to the following:
-a Documentation from INS (including a receipt showing 
-' a request for replacement) verifying that the alien has 
-Applied for a replacement 1-94 in the event of lots or
-theft;
-b. Documentation from INS verifying a grant ^ f i n i t e  
-voluntary departure or an indefinite s.ay of deportation,
-c. Documentation of continuous residence since June 30,
-1948 such as rent receipts, 1ibrary cards, ba 
-accounts, insurance policies, church membersh p, 
-affidavit of a third person; or
-d. Documentation that there has been contact with' and  ̂
-INS has indicated it is not currently contemplating 
-enforcement of deportation proceedings against the per­
-sons listed below:
-• An alien whose non-immigrant visa has expired;
-• An undocumented alien who has notified INS of his/her 
-presence;
-° An alien who has a pending request with INS for inoeT 
-inite voluntary departure, deferred action status 
-stay of deportation;
-• A non-Cuban/Haitian entrant whose 1-94 is endorsed to 
-show parole for a specified period;
-° A Cuban/Haitian who entered the USA prior to 
-10/10/80; or
-. • An individual who has filed an application for polit­
-ical asylum which is currently pending with INS 
-an Immioration Judge.
-* n
-< >«>
-the followi
-303.600 is amended by striking the entire Section and inse g 
-106 CMR:
-as 303.600
-303.600: Social Security Number (SSN)
-(A) Requirements
-As a condition of eligibility, each applicant or recipientmust 
-furnish a Social Security number for each person for whom assistance 
-isTequesteS or received. If a number has not been issued 
-the applicant or recipient must apply for one, show proof of
-M iry 'iis js  « ¿ - s ’ j
-tion of its existence is received.
-or rreipient has complied with the requirements for obtaining 
-number.
-m  r.ss’.r.sr-Ti■sr- « 1
-M ' & U ,  number 
-has been furnished or an application initiated.
-(B) • Verifications
-The worker or applicant/recipient must verify the SSN of each 
-member of the assistance unit by providing one (1) of the 'Oliowi g..
-1. any document issued by the SSA including Bendex and State Data 
-Exchange Information, that verifies the -SN,
-2. a copy of the Accretion Report verifying the automatic accre­
-tion of the SSN;
-3. the Social Security card issued by the Social Security 
-Administration (SSA);
-a anv official correspondence (e.g., from a government agency 
-' such as the Division of Employment Security (DES) Veterans 
-Administration (VA), etc.) or any correspondence from Lhe SSA 
-that contains the individual's SSN;
-5 any check issued by the SSA (with suffix A) VA DES or other 
-governmental agency that contains the individual's SSN,
-An SSN verified for another Department program shall be considered 
-verified for the AFDC Program.
-106 CMR: 303.610 is amended by striking the entire Section and inserting the 
-following as 303.610.
-303.610: Application for a'Social Security Number (SSN)
-(A) Requirements
-If the applicant or recipient cannot provide the necessary Social 
-Security number(s) because it has never been assigned; because 
-the applicant or recipient no longer has any memory or record of 
-the Social Security card(s); or because it is necessary ^ v a l i ­
-date a correct SSN when two or more numbers are submitted for a 
-person, the worker must refer the applicant or recipient to the 
-nearest Social Security Office. The worker must inform the 
-applicant or recipient that the Social Security Office may 
-require verification of age, identity, and citizenship or alien 
-status, and if such documents exist in the AFDC file, shall p 
-;vide the applicant or recipient with copies., if requested.
-(B) Verifications
-Application for a Social Security number must be verified at 
-application or when there is a question as to the validity of the 
-number.
-•The signature of an SSA employee on the ENUM-2 form is the pre­
-ferred verification of the application for an SSN or of the 
-existence of a previously issued number'. In. the absence of the 
-ENUM-2 form, one of the following shall be sufficient:
-(1) form 5028 from SSA; or
-(2) any other written communication from an SSA office, signed 
-by an SSA employee, verifying that an application has been 
-made.
-When the SSN is received, the number must be documented in the 
-case record.
-Regulatory Authority: General Laws C. 18, s. 10
-REGULATION FILING AND PUBLICATION
-•READABLE L A N G U A G E  S U M M A R Y :  Sute the een«al purposee end repnnemente of thie regubtion 
-as well as the persons, organizations and businesses atfected, -r
-This State Letter transmits changes to the Aid to Families With Dependent 
-Children Verification process.
-4. A G E N C Y  C O N T A C T  F O R  A D D I T I O N A L  INFORMATION: Policy and Procedure Unit.
-Address. 180 Trenont St.. Boston. MA 02111____________ Telephone _ 574-0403
-5. S T A T U A T O R Y  A U T H O R I T Y  : ----- f— 1 1 C ---------
-The Regulations Division will complete the following 6. 2nd 7.
-6. PUBLICATION: Massachusetts Register Number Supplemental 497 „Date--- 12/5/81.
-Code of Massachusetts Regulation Volume----A------ Page ----------
-EFFECTIVE DATE: _________
-Estimate the fiscal effect of this regulation including thac 
-S. FISCAL E FFECT S T A T E M E N T  Section 5: 
-on the public and private sector, for the first and second year, and a projection over the first five-year
-period, or a statement of no fiscal effect:
-See attached
-n g
-increase o f y$0. ̂ m T llion 0 to s i 's  m ilieSUlt ln “  estlmeted expenditure 
-extensions, „ore d e S i i ^ i d e d due t0 v e r if ic a t io n
-1‘ V erifica tion  Extensinnc
-evliirgiibfiilciStoy ni?s  oers^tafbillisuhSe d A t  t e n+-d “ V■ ° r edPe?te1r“®”in atti0 ons uibn"“te rv«iqeuw ira«ndi k k
-information within 30 days benefits1 w i lT t e ^  PrOV? d®S the necessary 
-the date o f termination or 11 b provided retroactive  to
-provides benefits r e t r o a c t i v e ^  t h ^ d  Current DePai*tinent po licy  
-information. re^ o a c t iv e  to the date o f  submission o f  the
-o f an
-month due Co fa ilu re  to comply with a redetera in «r° Cl° Se each
-in the next month. Under the nrornwH rnu.nato.on and then reopen 
-become e l i g i b l e  fo r  an arirH ed rev is lon ' these cases would
-addition, an estimated S  a d S t io n a f  ° f  S2° °  t0 S4°°-  In
-e l ig ib le  fo r  AFDC and receive an SPP 1Cants per Vear w°uld became
-to ta l estimated cost“ ss  Dbeetrwweeeenn  $SO^.d9  m illion  and S I . 5 Mm0il°l-i on^.
-2 . Clarification of Asset and Income Verin cation Refl,n>Pmonte
-verification r e q S i e m e n t T ^ ^ s ^ c h S  regarding asset and income 
-a significant fiscal impact. ^  nDt “ ^cipate«! to have
-1 mh55------.125
-< > t
-106 CMR:
-f t ° m l g Sa“ oo! Strtk1nS th£ e"t1re SeCti°" and insert1"3'the
-304.100: Assets
-Assets are objects of value, other than Income as defined in 
-Section 304.240, such as personal property, real estate, vehicles, the 
-cash surrender value of life insurance, cash, bank deposits, and nego­
-tiable securities. Countable assets are all assets that are con­
-sidered for eligibility determination. Noncountable assets are all 
-assets that are exempt from consideration. All assets are considered 
-countable unless inaccessible in accordance with Section 304.125 or 
-noncountable in accordance with Section 304.140.
-106 CMR: 304.120 is amended by striking the enti 
-following as 304.120. re Section and inserting the
-304.120: Countable Assets
-Assets that shall be counted in determining financial eligibility 
-include but are not limited to: a
-(A) Cash
-(1) Requirement
-Currency, checks, or bank drafts in the possession of, or 
-available to, the assistance unit, are countable assets.
-(2) Verification
-The amount of cash shall be counted at application, redeter­
-mination and when a change is reported.
-The applicant's/recipient's declaration on the apolication/ 
-redetermination form stating the amount of cash available to 
-the assistance unit shall be sufficient evidence.
-106 CMR; DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L.750
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-Rev. 11/85 FINANCIAL ELIGIBILITY Chanter 304
--------- -------------- -----------  -_______(1 of 9)______ Pane 304.120
-(B) Bank Deposits
-(1) Requirement
-Bank deposits are deposits in a bank, savings and loan 
-institution, credit union, or other financial instituti on.
-Bank deposits may be in the form of savings, checking trust
-accounts, term certificates, or other types of accounts
-Funds in a bank account shall be considered to be available
-h « yKWJ r e 3nd 1° the extent that the applicant or recipient 
-has both ownership of and access to such funds. The deter­
-mination of ownership of and access to funds in a bank 
-account shall be made in conformity to Massachusetts State 
-law, including common law.
-(2) Joint Accounts
-If an applicant or recipient is a co-holder of a joint bank 
-account the entire amount on deposit shall be considered 
-available as an asset unless the applicant or recipient
-demonstrates otherwise.
-An applicant or recipient who states that (s)he is not the 
-owner, or is only partial owner, of the funds shall be 
-required to demonstrate the ownership of the funds. An 
-applicant or recipient who states that (s)he has no access 
-or only partial access to the funds, shall be required to ’ 
-demonstrate such lack of access.
-^  Verification of Access to and Ownership of Bank Deposits
-If lack of either access to or ownership of the funds in the 
-account is verified, the funds shall not be consiaered 
-available as an asset.
-Verification that an applicant or recipient lacks access to 
-and ownership of the funds may be demonstrated by the appli­
-cant or recipient having his or her name removed from the 
-account. If the applicant or recipient cannot remove or 
-chooses not to remove his or her name from the account then 
-lack ot either access or ownership must be verified.
-a. Prior to determining lack of ownership, there shall be a 
-determination of whether the applicant or recipient has 
-access to the account (See 304.125: Inaccessible 
-Assets)- lack of access is aemonsiratea, zne runes 
-are not available.
-' " 9
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, oy j .L.
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-FINANCIAL ELIGIBILITY Chapter 304
-Rev. 11/85
---------------- ----------------------- (2 of 9)______ Page 304.120
-if a!rOcfrin f ati0? Subl"i^ ed does not demonstrate lack
-ownership* W0 pr°Ceed t0 dete™ " e
-b. Verification that the applicant or recipient lacks
-ownership of, or has only partial ownership of, the
-Ky «  least
-1. Documents showing the origin of the funds, who 
-opened the account, or whose money was used to open 
-the account;- p
-2. Documentation through federal or state tax records 
-as to which of the joint account holders declares
-the tax on the Interest credited to the account as 
-income;
-3. Records of who makes deposits and withdrawals and 
-if appropriate, of how withdrawn funds are spent;
-4. Any reasonable evidence of written or oral 
-agreements made between the parties listed on the 
-account or by someone who established or contributed
-account, with respect to the ownership of the 
-funds 1n the account.
-5. When the applicant or recipient states that (s)he 
-does not own the account but is listed as a co­
-holder solely as a convenience to the other co- 
-holder to conduct bank transactions on his or her 
-behalf, evidence of the age, relationship, physical 
-or Rental condition, or place of residence of the 
-co-holder shall be provided;
-6. Evidence as to why the applicant or recipient is 
-listed on the account;
-7. A signed, notarized statement from the applicant or
-•dduuaaliss 11?i?Su^ed^ -in^ t^he  3tj oiln6ta Sta cc0o0u6n t°,f  ora ) b)o tha erp erisnodn1v1- 
-who established or contributed to the account
-stating that the applicant or recipient had no
-knowledge of the existence of the account; or
-8‘ S06- ^ ° f.the above is available and if the
-e«;tJhTchTaUa S llsted on the account or who had 
-established or contributed to the account, is
-unavailable or is unable or unwilling to provide a 
-statement,.the second proof may be a signed 
-Suatement from the applicant or recipient attestinq 
-under penalties of perjury as to the ownership of ' 
-funds in the account.
-4 0
-_________ 106 CMR: DEPARTMENT OF PUBLIC WELFARE_________________________________
-Trans, oy S.L. /bU
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-FINANCIAL ELIGIBILITY Chapter 304
-Rev. 11/85 _________________________________  (3 of 9)_______Paae 304.120
-A document or piece of evidence submitted to verify a 
-particular fact shall not count as more than one 
-verification under the above subsections. However, a 
-document, piece of evidence or a statement may address 
-more than one fact needed for verification.
-If an applicant or recipient would be required to pay to obtain 
-documents or other verification and no other method of verifica­
-tion is available, the Department, if it determines the document 
-is necessary, shall obtain the documents.
-(4) Verification of Account Balances
-Verification of the current balance of each account is man­
-datory at application, at redetermination, and at times of 
-reported change.
-The amount on deposit shall be verified by bank books or 
-bank statements that show the bank balance within forty-five 
-• (45) days of the date of the application or redetermination
-interview.
-If at ̂ determination the recipient declares a balance of' 
-.twenty-five dollars (S25) or less in an account, other than 
-4  checking account, verification shall not be required 
-provided a balance of twenty-five dollars (S25) or less was' 
-verified for the same account at the last eligibility 
-determination and the account balance, in combination with 
-other assets, would not affect continued eligibility. The 
-recipient's declaration shall be recorded in the case 
-record.
-(C) Individual Retirement Accounts, Keooh Plans and Pensions 
-(1) Requirement
-An Individual Retirement Account (IRA) is a tax deductible 
-savings program that sets aside money for retirement. Funds 
-in an IRA are counted as an asset in. their entirety less the 
-amount of penalty for early withdrawal.
-A Keogh Plan is a retirement plan established by a self- 
-employed individual. A Keogh Plan may be established for 
-the self-employed individual alone or for the self-employed 
-individual and his or her employees. If the Keogh Plan was 
-established for the self-employed individual alone, the 
-funds in the Plan are counted as an asset in their entirety 
-less the amount of penalty for early withdrawal. If the 
-Keogh Plan was established for employees who are not members 
-of the assistance unit as well as for the self-employed 
-individual, the funds are not counted as an asset.
-41
-_________ 106 CMR: DEPARTMENT OF PUBLIC WELFARE____________________
-Trans, by S . L . 7513 ' " ----------------------------
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-FINANCIAL ELIGIBILITY Chapter 304
-Rev. 11/85____________ ______________________  (4 of 9)_______Paoe 304.120
-Pensions funds are retirement plans established by employers 
-to provide benefit payments to their employees upon retire­
-ment or disability. Pension funds that are being set aside 
-by an individual's current employer shall not be countable 
-as an asset. Pension funds from an individual's former 
-employer shall be countable in their entirety less any 
-penalties for withdrawal, provided that such funds are 
-accessible. (See Section 304.125 Inaccessible Assets.)
-(2) Verification
-Verification of the current value of the IRA, Keogh Plan or 
-pension is mandatory at application, redetermination and 
-when a change is reported.
-The amount of the funds available to the applicant/recipient 
-shall be verified by a written statement from the financial 
-institution or employer, dated within forty-five (45) days 
-of the date of the application or redetermination interview.
-(D) Securities
-(1) Requirement
-Stocks, bonds, options, futures contracts, debentures, 
-mutual and money market fund shares, government, bank, cor­
-porate or promissory notes, and other financial instruments 
-. are countable assets. Tradeable securities are valued at the 
-most recent closing bid price, and non-tradeable securities 
-are valued at current equity value. A security for which 
-there is no market or which is inaccessible in accordance 
-with Section 304.125 shall be noncountable.
-(2) Verification
-Verification of the current value of each security is man­
-datory at application, redetermination, and when a change is 
-reported. The number of securities owned shall be substan­
-tiated by the written statement of the applicant/recipient.
-Any one (1) of the following shall be sufficient verifica­
-tion of the value of a security:
-a. a statement from the individual, corporation, licensed 
-stockbroker, bank or government aaency that issued the 
-security.
-b. a clipping from a current daily newspaper showing the 
-date and closing bid price.
-42
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. by S.l . /t»U 
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-FINANCIAL ELIGIBILITY Chapter 304 
-Rev. n/85 (5 of 9) Page 304.120
-c. a statement from any bank or other financial services 
-institution able to verify the current value of a par­
-ticular security.
-d. documentation from a current financial publication.
-A claim that a particular security has no market value shall 
-be verified by one of the above.
-A claim that a particular security is inaccessible shall be 
-verified in accordance with Section 304.125: Inaccessible 
-Assets.
-(E) Cash Surrender Value of Life Insurance Policies 
-. (1) Requirement
-The total cash surrender value of all life insurance poli- • 
-cies is a countable asset. The cash surrender value of a 
-life insurance policy is the amount the issuing company has 
-agreed to pay the* owner of the policy upon its cancellation.
-(2) Verification
-The verification of the cash surrender value (CSV) of all 
-life insurance policies, is mandatory at application and at 
-times of reported change. Cash surrender value shall also 
-be reverified at least once a year.
-Cash surrender value shall be verified by the Table of Loan 
-and Cash Surrender Value amounts located on the actual 
-policy, or by a written statement from the issuing company 
-or its representative. If the total cash surrenaer value of 
-all policies owned by the assistance unit, combined with the 
-value of all other countable assets, is within one hunared 
-fifty (S150) dollars of the asset limit, or if the policy is 
-paid up or has been in effect longer than the number of 
-years covered by the table, verification of the CSV must be 
-obtained from the issuing company or agent.
-(F) Burial Insurance
-(1) Requirement
-The cash surrender value of a burial insurance policy is a 
-countable asset.
-(2) Verification
-The'verification of the cash surrender value of burial 
-insurance is manaatory at application and at times of 
-reported change and shall be by the table of cash surrenaer 
-values in the policy itself, or by a signed statement from 
-the seller.
-" 1 3
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 750
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-FINANCIAL ELIGIBILITY Chapter 304
-Rev. 11/85 ________________________________(6 of 9) Pane 304.120
-(G) Vehicles
-(1) Requirement
-The first fifteen hundred dollars (51500) of the equity 
-value of a vehicle is noncountable. Any equity value in 
-excess of fifteen hundred dollars (51500) is a countable 
-asset.
-The full equity value of all other vehicles owned by the 
-assistance unit (including vehicles that are used primarily 
-for recreational purposes such as snowmobiles, boats, 
-trailers, jeeps, vans and motorcycles) shall be countable. 
-When the assistance unit owns more than one (1) vehicle, the 
-fifteen hundred dollar (51500) equity limit shall be applied 
-to the vehicle having the greatest equity-value, provided it 
-is used primarily for the transportation of the assistance 
-unit.
-(2) Verification
-The equity value and fair market value of all countable 
-vehicles shall be verified at application and when another 
-vehicle is acquired. Equity value and fair market value 
-shall also be verified at redetermination if the Department 
-has reason to believe that the value has increased or 
-changed so that., combined with other assets, the value 
-affects or may affect continued eligibility.
-a. Equity Value
-Equity value is determined by subtracting the balance of 
-any loans, liens, or legal encumbrances from the fair 
-market value.
-The balance of an outstanding loan shall be verified by 
-the payment book or a statement from the bank, finance 
-company, or lender showing the payment schedule and the 
-outstanding balance.
-b. Fair Market Value
-Fair market value is the price for which the vehicle 
-will sell on the open market.
-The fair market value shall be verified by one (1) of 
-the following and in the following order of preference.
-1. . the wholesale value (for cars and trucks) and
-finance value (for recreational vehicles) tables in 
-the most recent vehicle valuation book used by the 
-Department; or
-2. the low value in an older car valuation book (for 
-cars and trucks); if the car or truck is too old to 
-be listed in an older car valuation book, it shall 
-be assigned a value of 5250; or
-4 4
-_________ 106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy S.L. 750
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-FINANCIAL ELIGIBILITY Chapter 304 
-Rev. 11/35__________________________________________ (7 of 9) Paae 304.120
-3. the written appraisal of a licensed automobile 
-dealer who deals with classic, custom-made or an­
-tique vehicles, if the vehicle is considered a 
-classic, custom-made, or antique; or
-4. for recreational vehicles, the projected loan value 
-as quoted by a bank or other lending institution; or 
-documents showing the value of the vehicle for 
-insurance purposes; or a written estimate of the 
-cash value of the vehicle from a licensed 
-recreational vehicle dealer.
-If a vehicle is specially equipped with apparatus for the 
-handicapped, has low mileage, or has other optional equip­
-ment, these factors shall not increase the value of the 
-vehicle.
-If the fair market value, as determined in items 1 through 4 
-above, in combination with other assets, exceeds the AFDC 
-asset limitation, the Department shall notify the household 
-of the method by which the.value was determined"and the pro­
-cedures to rebut'the valuation.
-The applicant/recipient may rebut the valuation assigned by 
-• the Department by submitting evidence such, as the written 
-estimate of a licensed automobile dealer; at least two 
-current newspaper advertisements showing the amount for 
-which similar vehicles are being sold; or a more recent 
-and/or different vehicle valuation book.
-c. Ownership
-When joint ownership by two or more persons is claimed, 
-verification of ownership of the vehicle shall be mandatory 
-at application and when a change regarding joint ownersnip 
-of vehicles is reported. Ownership and distribution of 
-ownership shall be determined and verified in accordance 
-with Section 304.130 unless all of the owners are memoers of 
-the assistance unit or the countable value of the asset, in 
-combination with other assets, is within the AFDC asset 
-1 imitation.
-(H) Real Estate (Other Than the Home)
-(1) Requirement
-The equity value of all real property owned by a member(s) 
-of the assistance unit other than the principal place of 
-residence and the land on which it rests, shall be a count­
-able asset except as specified in Subsection 304.140(0).
-4 5
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE
-Trans. by S.L. 750
-AID TO FAMILIES WITH DEPENDENT CHILDREN 
-FINANCIAL ELIGIBILITY Chapter 304 
-Rev. 11/85 ____________ ___________________ (8 of 9) Paae 304.120
-Equity value is the fair market value less encumbrances.
-Fair market value is the price for which the real property 
-will sell on the open market in the geographic area 
-involved, taking into consideration the size, location, con­
-dition and other factors affecting the property's value!
-(2) Verification
-The fair market value and equity value of all countable real 
-estate owned by the assistance unit shall be verified at 
-application, and at times of reported change when it affects 
-or may affect eligibility.
-Fair market value shall be verified by a copy of the most 
-• recent tax bill or the property tax assessment that was most 
-recently issued by the taxing jurisdiction provided that 
-this assessment is not:
-. a special purpose assessment;
-. based on a fixed rate per acre method; or
-. based on an assessment ratio or providing only a
-range
-If the lender(s) is- an organization, the verification of 
-encumbrances or legally enforceable obligations on the prop­
-erty snail De a copy of loan instruments or other binding 
-documents which evidence the outstanding balance of the loan. 
-If the lenaer is an individual, the amount of the encumpran- 
-ces or obligations shall be verified by either a copy of the 
-loan instrument and a sighed statement from the lenaer 
-setting forth the payment schedule and outstanding- balance 
-of the loan, or other aocument which evidences the 
-outstanding balance of the loan.
-In the event that a current property tax assessment is not 
-available or the applicant/recipient wishes to rebut the 
-fair market value aetermined by the Department, a comparable 
-market analysis or a written appraisal of the value of the 
-property from a knowledgeable source shall establish the 
-fair market value. A knowledgeable source shall be a 
-licensed real estate agent or broker; a real estate 
-appraiser; bank, savings and loan association or similar 
-lending organization; or an official of the local real pro­
-perty tax jurisdiction. The applicant/recipient shall be 
-informed in writing of procedures to rebut the Department's 
-fair market value determination. The applicant/recipient 
-can rebut the fair market value determined by the Department 
-at any time by presenting a new appraisal that reflects 
-changes in the property and/or the market for the property.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 750
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-FINANCIAL ELIGIBILITY Chapter 304
-Rev. 11/85 (9 of 9)_______Page 304.120
-(I) Windfall Payments
-(1) Requi rements
-Windfall payments are countable assets. A windfall payment
-is any one time, lump sura payment that is not treated as
-income under 304.210 or 304.240. Such payments include, but
-are not limited to, the following:
-(a) inheritances/legacies/gifts;
-(b) income tax refunds, except for the portion, if any, that 
-is received as an Earned Income Credit as provided in 
-Section 304.210;
-(c) property damage, personal injury, or death settlements 
-or awards, except that any portion of the settlement or 
-award that 1s used for the purpose for which it was orig­
-inally earmarked is excluded as an asset as provided in 
-Subsection 304.140 (P);
-(d) proceeds from the sale of real estate or any resource, 
-whether countable or noncountable;
-' (e) prizes^ -lottery winnings, or bonuses; and
-(f) benefits received under the Compensation to Victims of 
-Violent Crimes Act, except compensation for lost wages.
-(2) Veri fi cation
-A windfall payment shall be verified at times of receipt or 
-change by one of the following:
-a. a copy of the benefit or award letter;
-b. a copy of the check or payment document; or
-c. a written statement from the agency or person making the 
-payment.
-47
-106 CMR: 304:12s!11'2 Ch3Pter 13 3mended by adding the followin9 Section as
-304.125: Inaccessible Assets 
-(A) Requirements
-An inaccessible asset is an asset to which the individual has no 
-ready access and which cannot be readily converted into cash. An 
-inaccessible asset is not counted when determining eligibility
-Inaccessible assets include, but are not limited to, security de- 
-P^ 1kS -°n rental property or utilities, assets the ownership of 
-which is the subject of legal proceedings or inaccessible until 
-legal proceedings are instituted, assets for which there is no 
-market value (as defined in Subsection 304.120 (H)) and irrevo­
-cable trust funds.
--Any funds in a trust or transferred to a trust, and the income 
-produced by that trust to the extent it is not available to the 
-assistance unit, shall be considered inaccessible to the 
-assistance unit if all of the conditions listed below are met by 
-the trust arrangement. ,
-(1) No assistance unit member has the power'to revoke the trust 
-arrangement or change the name of the beneficiary.
-(2) The trustee administering the trust is either (1) a court or 
-an institution, corporation, or organization that is not 
-under the direction or ownership of any assistance unit 
-member, or (2) an individual appointed by the court who has 
-court imposed limitations placed on his or her use of tne 
-funds; or (3) an-.indiviaual whose responsibilities are 
-governed by the terms >of the irrevocable trust and who is 
-not under the direction or control of any assistance unit 
-member(s).
-(3) Trust investments made on behalf of the trust do not 
-directly involve or assist any business or corporation under 
-the control, direction, or influence of an assistance unit 
-member.
-(B) Verifications
-Verification of the inaccessibility of an asset is mandatory at 
-application or whenever circumstances regarding the accessibility 
-0 the asset have changed. The following documents may be used 
-as appropriate, to verify inaccessibility:
-( 1 ) A copy of the original leaal instrument that established the
-inaccessibility of the asset
-(2) Relevant legal or financial statements that document the 
-inaccessibility of the asset, if the original leaal instru­
-ment is not available;
-' 48
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. by 3.L. /bU
-AID TO FAMILIES WITH DEPENDENT CHILDREN
-FINANCIAL ELIGIBILITY Chapter 304
-Rev. 11/85 ' (2 of 2) Paoe 304.125
-(3) Documents that demonstrate that the applicant or recipient 
-has unsuccessfully attempted to.convert the assets into 
-cash.
-(4) Any other documents that show inaccessibility.
-(5) Documents showing how the holder's name(s) appears on a bank 
-account or security.
-a. If the account is titled A or B , both individuals have 
-full access to the account;
-b. If the account is titled A and B, neither individual has 
-access to the account without the consent of the co­
-holder. The applicant or recipient must submit a writ­
-ten statement from the co-holder denying such consent.
-If the applicant or recipient is unable to obtain the 
-written statement of the co-holder, (s)he may.submit an 
-affidavit stating that (s)he does not have the co­
-holder's consent.
-c. If the account is titled A in trust for B, or A for B, A 
-has full access to the account and B has no access to 
-the account;
-d. If the account title contains only one (1) name, the 
-individual has full access to. the account.
-(6) Lack of access to a joint or individual account may also be 
-demonstrated by .proof that the applicant or recipient ooes 
-not possess the bank book (or term certificate) and cannot 
-obtain it and that bank policy prohibits withdrawal of the 
-funds without the passbook.
-If an applicant or recipient demonstrates lack of ownership, 
-inaccessibility to the asset, or both, the asset is not considered 
-in the determination of eligibility.
-4 9
-106 CMR: 304.130 is amended by striking the entire Section and inserting the 
-following as 304.130.
-304.130: Joint Ownership of Assets
-(A) Definition
-Any asset, other than a bank account, jointly owned by two (2) or 
-more persons 1s considered to be owned in equal shares unless a 
-different distribution of ownership is verified. If joint 
-ownership exists, only that portion of the asset owned by persons 
-included 1n the assistance unit is countable. See subsection 
-304.120(B) for treatment of joint bank accounts.
-(B) _ Verification
-Documents that verify other than equal ownership include, but are 
-not limited to, titles, purchase contracts, or other certificates 
-of ownership.
-5 0
-106 CMR: 304.235 is amended by striking (B) (1) and inserting the following in 
-its place.
-(B) Veri fication
-(1) Earned and Unearned Income
-The stepparent's monthly earned and unearned income shall be 
-verified in accordance with Section 304.290 with the excep­
-tion that a stepparent, not subject to monthly reporting, 
-shall also be required to verify earned income from wages 
-and unearned income at redetermination. Earned Income 
-Credit that the stepparent receives shall be treated 
-accordance with Section 304.290. Changes in ^ne step- 
-parent's earned and unearned income shall be reported -o the 
-Department within ten (10) days.
-106 CMR: 304.290 is amended by striking the first paragraph of (A) and (A) (1) 
-and inserting the following in its place.
-304.290: Verification and Determination of Earned Income
-(A) Verification and Determination of Monthly Mages
-Earned Income from wages shall be verified at application, during 
-monthly reporting (see Section 302.900 et seq.) and at any time a 
-recipient reports (s)he has commenced employment. Earned income 
-shall be verified by pay stubs, pay envelopes, or a written 
-statement signed by an employer. The verification mus. show uhe 
-gross wages (including lips, if applicable) and the number of 
-hours worked when necessary to verify underemployment or child 
-care expenses.
-(1) If the employee is paid weekly, the average of the four (4) 
-consecutive weeks' pay received prior to the application 
-date will be multiplied by 4 1/3 or 4.333 to obtain an 
-average monthly wage. If the applleant/recipient has worked 
-less than four (4) weeks, any wage information that is 
-available will be used initially, and the figure will be 
-revised 1f necessary when four (4) consecutive weeks of wage 
-information is available.
-REGULATORY AUTHORITY
-106 CMR 304.000 M.G.L. c. 18., s. 10
-5 1
-•;— : z z r N H i  iZ ^ Z Z £ B Z Z ~ 5 Z ~ = Z ^ = - :zi52&
-I -W \  ! .ì ) C- ; ' • : ■ ■••->-
-i! ~ l A  ' £
-:\ s# /I <5>«» -  a  S t r i
-xm  J f •MICHAEL JOSEPH CONN-SEu»iLiMi» / Gr w>i I r.
-P A T E ^ _ r LE.H':X
-REGULATION FILING AND PUBLICATION
-1. R E G U L A T I O N  C H A P T E R  N U M B E R  A N D  HEADING: --- 106 cl̂ — 310.030. 310.040. 310. Q5£.
-General Relief - General Information_____ (S.L. 748) ______________________ __________
-2. name OF AGENCY:______ Department of piih1ic Welfare------------------------ ----------
-:i. R E A D A B L E  L A N G U A G E  S U M M A R Y :  State the general purposes and requirements of this regulation 
-’ • as well as the persons, organizations and businesses affected.
-This State Letter transmits changes in the General Relief Verification process.
-• a
-4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Policy and Procedure Unit
-Address: 180 Trenont St., Boston, MA 02111____________ Telephone 574-0403____
-5. S T A T U A T O R Y  A U T H O R I T Y :  _____ laws!— 1P. S.. JLQ-----------------------------------
-The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: M  a A »*»»«•* Register Number Supplemental 497 .Date---- 12/5/85-
-4
-Code of Massachusetts Regulation Volume. Page
-7. EFFECTIVE DATE: December 1. 1985------------
-8- FISCAL EFFECT S T A T E M E N T  Section 5: Estimate the fiscal effect of this regulation including that 
-on the public and private sector, for the first and second year, and a projection over the first .ive-year 
-period, or a statement of no fiscal effect:
-See-attached
-52
-8. FISCAL EFFECT STATEMENT
-State Letter 748 - General Relief
-These policy changes would revise the verification requirements for General 
-Relief to make the program consistent with AFDC. The changes include:
-A) Restoration of benefits denied or terminated due to lack of required 
-verifications.
-If a case is closed or denied due to failure to submit required verifications 
-or failure to attend a redetermiantion interview and eligibility is established 
-when the individual provides the necessary information within 30 days, benefits wi 
-be provided retroactive to the date of termination or application. Current 
-Department policy provides benefits retroactive to the date of submission of 
-the information.
-This revision would have an annualized fiscal effect of $0.8 - 1.5 Mill ion 
-of which $0.4 - 0.8 Mi 11ion are FY86 costs.
-B) Clarification and revision of verification requirements for earned 
-income and assets.
-As these revisions primarily clarify existing policy the fiscal effects ' 
-will be negligible.
-06 CMR: 310.030, 310.040, and 310.050 are amended by striking and
-inserting the following in their place.
-310.030: Verification of Age
-The age of the dependent child(ren) and the age of the applicant or 
-recipient (and spouse) living with the applicant or recipient must be 
-verified when there is a question whether the person meets a relevant 
-age criterion.
-Age shall be verified by one of the following documents provided 
-the document contains evidence of the individual's age.
-. birth certificate;
-. hospital birth record;
-court records (e.g., adoption, separate support, .adjudication of
-paternity); . „ . ...
-. Notification of Birth (NOB-1) signed by appropriate hospital
-offici al;
-. Social Security (RSDI) benefit records;
-• - . Imnigratioh and Naturalization records;
-. baptismal certificate;
-. school records;
-. church records or a family bible;
-. insurance policies;
-. employment records;
-. newspaper records and'local histories;
-. Indian agency records;
-. child welfare service records;
-. voluntary social service records;
-. day care center records;
-. Head Start Program records;
-. passport;
-. United States Census records;
-. driver's license;
-• . other governmental records; or
-an affidavit of a knowledgeable third person, if the applicant 
-or recipient has demonstrated that he has tried unsuccessfully 
-to obtain appropriate documents.
-The applicant or recipient has the primary responsibility tor 
-obtaining verification. If the applicant or recipient is unable to 
-provide the verifications, the worker shall assist the applicant/reci- 
-pient in obtaining needed information.
-106 CMR : DEPARTMENT 0F PUBLIC WELFARE
-Trans, by S.L. 748 
-GENERAL RELIEF  
-GENERAL INFORMATION Chapter 310 
-Rev. 11/85 Paae 310.040
-310.040: Verification of Relationship
-Relationship of the child(ren) to the applicant or recipient must 
-be verified by a birth record showing the name(s) of the parent(s) or, 
-if this cannot be secured, by other documents such as those listed in 
-Section 310.030 showing the name(s) of the parent(s). Documentation 
-of legal adoption meets this requirement.
-Marital relationship is verified by a license or certificate of 
-marriage. When the parents of a dependent child are not married, the 
-paternity of the alleged father of the child is established in accor­
-dance with the guidelines in Section 312.050: Dependent Child.
-The applicant or recipient has the primary responsibility for pro­
-viding verification. If the applicant or recipient advises the worker 
-that he is unable to provide the verifications for reasons beyond his 
-control, the worker shall assist the appiicant/recipient in obtaining 
-the needed information.
-310.050: Verification of Earned Income
-Earned income (including tips if applicable) must be verified "at 
-application, redetermination and when a change-in income is reported. 
-Earned income is verified by pay stubs, pay envelopes, or a written 
-statement signed by an employer. The verification must show the gross 
-wages and. the number of hours worked. Verification shall include 
-income information from the four (4) consecutive weeks prior to the 
-application or redetermination date. For employment of less than four
-(4) weeks, the verification of the pay(s) received will be the basis 
-for computation of income. When verification of four (4) weeks' pay 
-is received, the grant will be adjusted as necessary.
-It is the responsibility of the applicant or recipient to proviae 
-the information to the worker who will record the information in the 
-case record. If the applicant/recipient advises the worker that he is 
-unable to provide the verifications for reasons beyond his control, 
-the worker shall assist the applicant/recipient in obtaining the 
-needed information.
-Regulatory Authority: General Laws C. 18, s. 10
-O D 1527
-\ ü i i 2  m e X—X X—«  1 —Li . — ur jih22=s±ns2iì=
-i- ä  » • • ' .u c  w w r  v j-, : ; . .ic  i
-:tj rrf S h ±
-*’ ^  - V- ' _
-MICHAEL JOSEPH CCMNOLL'- 
-SECRETARY GF STATE
-pATE/ ^ r CLE^X
-REGULATION FILING AND
-1. REGULATION CHAPTER NUMBER A N D  HEADING: ___106 C^ J — 311. Q4Q, 331 .1 OH . 3 U  .,1.10-
-311.120, 311.130, 311.140, and 311.150 General Relief - Applications (S.L. 748)
-2. n a m e  of a g e n c y : ________Department of Publ i.,c. Wei fana----------------------------------- -
-READABLE LANGUAGE SUMMARY: State the general purposes and requirements at' this regulation 
-as well as the persons, organizations and businesses affected.
-This State Letter transmits changes to the General Relief Verification process.
-4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: P o l i c y  and Pr oce dure  Uni t  
-Address- 180 T rgnont S t . ,  B o sto n , MA 02111________ _ Telephone ____ 57&-04Q3
-5. S T A T U A T O R Y  A U T H O R I T Y :  _____ firner?. 1„-Laws._£— LB_S— LL
-The Regulations Division will complete the following 6. and T.
-6. PUBLICATION: Vl^carhiisetts Register Number Supplemental 497 D ate___ 12J5/85,
-Code of Massachusetts Regulation Volume 4_____ Page _______
-7. EFFECTIVE DATE: December *1. 1985 __________________________________
-s- FISCAL E FFECT S T A T E M E N T  Section 5: Estimate the fiscal effect of this regulation including that 
-on the public and private sector, for the first and second year, and a projection over the first five-year 
-period, or a statement of no fiscal effect:
-S e e ' a t t a c h e d
-FISCAL EFFECT STATEMENT
-State Letter 748 - General Relief
-These policy changes would revise the verification requirements for General 
-Relief to make the program consistent with AFDC. The changes include:
-A) Restoration of benefits denied or terminated due to lack of reauired 
-verifications.
-If a case is closed or denied due to failure to submit required verifications 
-or failure to attend a redetermianti on interview and eligibility is established 
-when the individual provides the necessary information within 30 days, benefits 
-be provided retroactive to the date of termination or application. Current 
-Department policy provides benefits retroactive to the date of submission of 
-the information.
-This revision would have an annualized fiscal effect of $0.8 - 1.5 Mi 11ion 
-of which $0.4 - 0.8 Million are FY86 costs.
-B) Clarification and revision of verification requirements for earned 
-income and assets.
-As these revisions primarily clarify existing policy the fiscal effects ' 
-will be negligible.
-<1 /
-106 CMR: 311.040 is amended by striking (F) and inserting the following 
-in its place.
-(F) Verification of Information
-The worker shall request all verifications required to establish 
-the individual's/family's categorical and financial eligibility 
-and shall also inform the applicant of the required verifications 
-by a written notice, on a form prescribed by the Department.
-This form should be given to the applicant immediately, but in 
-any case must be received by him/her wrthin four (4) calendar 
-days of the date of application.
-The applicant has the primary responsibility for providing the 
-verifications required to establish eligibility for GR. L
-applicant advises the worker that (s)he is unable to provide the 
-required verifications for reasons beyond his or her control .he 
-worker shall assist the applicant in obtaining the needed infor- 
-mation. If the required verification is dependent on a third 
-party and the applicant/recipient has taken all necessary steps 
-on his/her part to obtain it, the applicant/recipient shall be 
-informed by the worker of the options to verify the eligibility 
-factor by a self-declaration or third party statement in accordance
-with Section 312.550.
-If.the required documentation is not submitted, and the worker is 
-unable to determine-if the GR eligibility factors have been met, 
-a denial notice must be sent to the applicant or any other 
-individual for whom assistance has been requested.
-5 8
-106 CMR: 311.100, 311.110, 311.120, 311.130, 3 1 1 .140,_and 311.150 are amended by striking and inserting the following in their 
-pi ace.
-7 1 1, inn: Responsibility for Eligibility Determination
-Individuals and families shall make application at the local office 
-serving the community in which they currently reside.
-If the applicant subsequently «  tj ;» area^o.ereP ^ a n o t h e r  
-office before a determination of e . the application 
-office shall retain responsibi i y . . the original office and
-process. The new office shall "can? is deter-
-shall assist the applleant »-hen n.ecessa y. I thePoriginal office
-^ r t e ^ l V c a S r ’ ^  »  the edibility 
-determination to the new office.
-311 110' Concluding the Application Process
-s = "
-kin, if appropriate.
-(A) Eligibility
-If the applicant is determined to be eligible, assistance is 
-authorized. The applicant shall be notified in writing that 
-assistance has been authorized and that (s)he has a right o 
-revest a hearing „„ the amount of assistance authorized.
-(B) Ineligibility
-If the applicant or any other person for whom assistance is
-tionsPrequired"t^mak^a^etermination of as^ stance
-required ^ i l ^ c a t ^ n f ^ ^ r o f  the 
-H ? e  of the denial notice, the worker shall ma e a teconddeter-
-during the initial application process and during the thi .y ( )
-Assistance Begins.
-The individual shall be notified in writing ^ “ e denial the
-^ s ^ ^ n ^ t i c e ^ , ; " ^  f s ? s :  s » ! . « « .  -
-used in the income determination.
-59
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. by S.l. 748 
-GENERAL RELIEF 
-APPLICATIONS Chapter 311 
-Paae 311.120
-Rev. 11/85
-If the adverse action is the result of the lack of verifications 
-required to make a determination of eligibility, the written 
-notice shall contain a statement informing the applicant of the 
-missing verifications and that a second eligibility determination 
-will be made based on the date of application, if all required 
-verifications are submitted within thirty (30) calendar days o 
-the date of the denial notice.
-If the applicant appeals a denial in which the sole issue is the 
-lack of verifications, and if the applicant subsequently provioes 
-the required verifications during the appeal process, an adjust­
-ment may be made in accordance with subsection 343.-50(8)(1) of 
-the Fair Hearing Regulations.
-(C) Voluntary Withdrawal
-The applicant may voluntarily withdraw his or her application at 
-any time. The request must be made in writing and must be con­
-firmed by a notice sent to the applicant and recorded in the case
-record.
-(D) Death
-If the worker is advised of the death of the applicant, 
-assistance is denied. Verification of the death consists of con­
-tact with the funeral director or an appropriate third person, or 
-a newspaper obituary or other media communication.
-In cases of death, the worker shall send a letter to the persona, 
-representative of the estate advising that assistance is being 
-denied, and stating the reason. The worker shall also send a 
-letter to the next of kin, if known, advising that an application 
-for public assistance on behalf of the child(ren) had been mace 
-and is being denied.
-(E) Unable to Locate
-If the worker is unable to locate the applicant after reasonable 
-attempts, assistance must be denied. The worker shall notify the 
-applicant by mail at the given address of these efforts and allow 
-a reasonable time for response. If no response is received or i, 
-mail is returned by the Postal Service as undeliverable with no 
-forwarding address, assistance is denied.
-311.120: Date Assistance Begins
-Assistance to eligible applicants begins on the date of application 
-provided the submitted verifications demonstrate that all categorical 
-and financial eligibility factors have been met as of that date. The 
-date of application is the date on which thefull application .orm was 
-sianed and dated, or the date on which the first part of the applica­
-tion form was signed and dated and the case was logged in Department 
-records, whichever is earlier.
-If the verifications submitted during the application process, as 
-well as those submitted within the time frames of subsection 
-311.110(B) do not establish eligibility on the date of application,
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE
-Trans, by S.L. 748 
-GENERAL RELIEF 
-APPLICATIONS Chapter 311 
-Paae 311.130
-Rev. 11/85
-assistance begins on the date the verifications demonstrate that the 
-eligibility requirements have been met by the applicant, provided *. 
-date does not precede the date of application.
-111,130: Time Standards for Applications
-(A) Completed Verifications
-For those applicants who provide the required verifications 
-within fourteen (14) calendar days of the date of application 
-the determination of eligibility shall be completed so that the 
-first'check or notice of denial is mailed within twenty-two (22) 
-calendar days of the date of application.
-(B) Extensions
-Applicants who have not submitted verifications by the 14th 
-calendar day from the date of application shall receive an eight 
-(8) calendar day extension to obtain and submit the required 
-verifications. At the time the eight (8) day extension is 
-granted, the worker shall send the applicant a list of all 
-outstanding eligibility factors to be verified and the alter­
-native verifications allowed for those eligibility factors. The 
-worker shall advise the applicant that assistance is available to 
-obtain such verification. An additional fifteen (15) calendar 
-day extension may be granted to applicants who make a wri.-en 
-request for such an extension .and who have a reasonable explana­
-tion for not having submitted all verifications. The applicant s 
-written request for an extension must be received by -he Oiiice 
-by the 22nd day following the date of application. Reasonatie 
-explanations for granting an extension include, but are not 
-limited to the following:
-(1) the verification is dependent on a third party and tne 
-applicant has taken all necessary steps on his or her part 
-to obtain it; and
-(2) demonstrated serious illness or incapacity of the applicant 
-or other family member has delayed provision of the required 
-verifications.
-The worker shall make a determination of eligibi 1 ity so that a 
-check or notice of denial is mailed within eignt (8) calencar 
-days of the receipt of all verifications.
-If by the last day of the initial eight (8) day extension period^ 
-the applicant fails to either submit all verifications or request 
-an additional extension, the worker shall deny the appncati-on 
-for lack of verification(s) needed to make a determination ot 
-el i gi bi1i ty.
-If an additional extension is requested and granted and by the 
-final day of the fifteen (15) day extension period the applicant 
-fails to submit all verifications, the worker shall deny tne 
-application for lack of verification(s) needed to make a oeter- 
-mination of eligibility.
-' 6 1
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 748
-GENERAL RELIEF 
-APPLICATIONS Chapter 311 
-Paae 311.140
-If the applicant subsequently submits all required verifications 
-within thirty (30) calendar days of the date of the denial notice 
-and if the sole reason for the denial was the lack of verifica­
-tions required to make a determination of eligibility, the worker 
-shall make a determination of eligibility based on the original 
-date of application so that a check or-denial notice is mailed 
-within eight (8) calendar days of the receipt of all verifica­
-tions.
-311.140: Reapplication
-An individual or family whose application for GR has been denied 
-has the right, and must be afforded the opportunity, to reapply for GR 
-without delay in accordance with Sections 311.010 through 311.130.
-If the worker was unable to make a determination of eligibility 
-solely because required verifications were not provided, and if the 
-applicant subsequently submits all required verifications within 
-thirty (30) calendar days of the date of the denial notice, the appli­
-cant shall .not be required to submit another application. The worker 
-shall make a second determination of eligibility based on the infor­
-mation submitted during the initial application process and during the 
-thirty (30) days subsequent to the denial notice. If the verifi­
-cations demonstrate that the applicant is eligible, the date 
-assistance begins is determined in accordance with Section 311.120: 
-Date Assistance Begins.
-If a reapplication is submitted, it shall be incorporated with the 
-original application and the applicant shall not be required to resub­
-mit any verifications that are in the case record and that are not 
-subject to change.
-'  62
-____ _________________106 CMR: DEPARTMENT OF PUBLIC WELFARE 
-Trans. r>y S.L~I 748 (ILNLRAL RLLTTF 
-APPLICATIONS Chapter 311 
-(1 of 3) Paae 311.150Rev. 11 /PF ______________
-3H . 150: Meeting Application Time Standards
-(A) If an applicant submits all required verifications, and an ini- 
-tial check or notice of denial is mailed within twenty-two (22) 
-calendar days of the date of application, the Department shall be 
-considered to have met its application time standards.
-(B) If an applicant was informed orally within twenty-four (24) hours 
-of the date of application of general verification requirements 
-and in writing within four (4) calendar days of the date of 
-application of specific verification requirements (see subsec­
-tions 311.030(C) and 311.040(F)) the Department shall be con­
-sidered to have met its application time standards if:
-(1 ) the applicant submits all required verifications within 
-fourteen (14) calendar days of the date of application and 
-an initial check or notice of denial is mailed within 
-twenty-two (2 2) calendar days of the date of application; 
-or
-(2) the applicant is granted an extension under Section 311.130 
-and an initial check or notice of denial is mailed within 
-eight (8) calendar days of the receipt of all'verifications.
-<C) If an applicant was informed orally within twenty-four (24) hours 
-of the date of application of general verification requirements 
-(see subsection 311.030(C)) but due to the applicant's failure to 
-keep a scheduled appointment (see subsection 311.030(C)(4)) was 
-not informed in writing within four (4) calendar days of the date 
-of application of specific verification requirements (see subsec­
-tion 311.040(F)) the Department shall be considered to have met 
-its time standards if:
-(1 ) ' the applicant is provided with written notice of specific
-verification requirements at the time of the intake inter­
-view; and
-(2) an initial check or notice of denial is mailed within eight 
-(8) calendar days of the receipt of all verifications.
-(D) If an applicant submits all required verifications within thirty 
-(30) calendar days of the date of the denial notice for lack 
-of verifications required to make a determination of eligibility 
-(see Section 311.130), the Department shall be considered to have 
-met its application time standards if an initial check or notice 
-of denial is mailed within eight (8) calendar days of the receipt 
-of all verifications.
-* r > 3 ‘
-IDfi DMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by i>«L. ------------- GENERAL RELTtF
-APPLICATIONS Chapter 311
-Rev. il/RF (2 of 3) Page 311.150
-(E) If an applicant was informed orally within twenty-four (24) hours 
-of the date of application of general verification requirements 
-and in writing within four (4) calendar days of the date of 
-application of specific verification requirements (see subsec­
-tions 311.030(C) and 311.040(F)) the Department shall be con­
-sidered not to have met its time standards and shall pay the 
-applicant determined to be eligible all amounts for which (s)he 
-would have been eligible and an additional payment of one hundred 
-dollars (S100) if:
-(1 ) the applicant submits all required verifications within 
-fourteen (14) calendar days of the date of application and 
-an initial check or notice of denial is not mailed within 
-twenty-two (22) calendar days of the date of application; or
-(2) the applicant is granted an extension under Section 311.130 
-and an initial check or notice of denial is not mailed 
-within eight (8) calendar days of the receipt of all verifi­
-cations.
-(F) If an applicant was not informed orally within twenty-four (24) 
-hours of the date of application of general verification require­
-ments, and/or was not informed in writing within four (4) calen­
-dar days of the date of application of specific verification 
-requirements and the Department fails to mail an initial check or 
-notice of denial within twenty-two (22) calendar days .of the date 
-of application, the Department shall be considered not to have 
-met its time standard^ and shall pay an applicant determined to 
-be eligible all amounts for which (s)he would have been eligible 
-and an additional payment of one hundred dollars (S100).
-(G) If an applicant was informed orally within twenty-four (24) hours 
-of the date of application of general verification requirements 
-and within four (4) calendar days of the date of application 
-received incomplete written notice of specific verification 
-requirements, the Department shall be considered not to have met 
-its time standards and shall pay the applicant determined to be 
-eligible all amounts for which (s)he would have been eligible and 
-an additional payment of one hundred dollars (S100) if:
-(1 ) the applicant is unable to provide all verifications within 
-fourteen (14) calendar days of the date of application 
-because the Department provided incomplete written notice; 
-and
-(2) the Department is therefore unable to mail an initial check 
-or notice of denial within twenty-two (22) calendar days of 
-the date of application.
-64
-106 CMR: DEPARTMENT OF PUBLIC WELFARE______________________
-Trans, by S.L. 743 GENERAL RELIEF1"
-APPLICATIONS Chapter 311
-■________________________ (3 of 3) Page 311.150
-Rev. 11/85
-.
-If an applicant appeals the denial of his or her application and 
-. (H) the fair hearing decision is in favor of the applicant, the 
-Department shall pay the applicant all amounts for which (s)he 
-would have been eligible and an additional payment of one hundred 
-dollars (S100) if:
-(1) The applicant was informed orally within twenty-four (24) 
-hours of the date of application of general verification 
-requirements and in writing within four (4) calendar days of 
-the date of application of specific verification require­
-ments; and
-a. the applicant submitted all required verifications 
-within fourteen (14) calendar days of the date of appli­
-cation and the notice of denial was not mailed within 
-twenty-two (22) calendar days of the date of applica­
-tions; or
-b. the applicant was granted an extension under Section 
-311.130 and the notice of denial was not mailed within 
-eight (8) calendar days of the receipt of all verifica­
-tions; or
-(2) The’applleant was not informed orally within twenty-four 
-(24f hours of the date of application of general verifica­
-tion requirements, and/or was not informed in writing within 
-four (4 ) calendar days of the date of application of speci­
-fic verification requirements and the denial was based on 
-lack of verifications.
-( I ) If an applicant submits all required verifications within thirty 
-(30) calendar days of the date of the denial notice for lack of 
-verifications required to make a determination of eligibility 
-(see Section 311.130) the Department shall pay the applicant 
-determined to be eligible all amounts for which (s)he would have 
-been eligible. If the verifications demonstrate continuous eli­
-gibility, assistance shall be authorized retroactive to the ori­
-ginal date of application or the date on which all eligibility 
-factors are met, whichever is later.
-In the situations described in subsections (E), (E), (G), and (H), 
-( J )
-the additional payment shall be one hundred dollars (S100) if 
-the initial check or notice of denial was mailed within thirty 
-(30) calendar days of the date it should have been mailed as spe­
-cified in Section 311.130. An additional one hundred dollars 
-(S100) shall be paid for each additional sixty (60) calendar days 
-thereafter.
-The additional payment shall be paid within sixty (60) calendar 
-days of the mailing of the initial check.
-Regulatory Authority: General Laws C. 18, s. 10
-1528
-<51«
-<r~- rj
-.V'!CHA~! JQ~cr;vj rt""!*.! 
-SECRETARY CF STATE
-!:  --¡»I'-/. •I TCr
-REGULATION FILING AND FUBLieAT.
-, D F r \TTn v CHAPTER NUMBER AND HEADING: 106 CMR: 312 n?n n??, U?. 022----—
-l' 3 « . » .  312.040, 312.100, 312.160.J12 170, 312.180, 312 505, 312.510, 312.515,
-e;?n ?19 87T J17 ^n. FI? w  8i? 6A0, PI ?. F.5Q— U ?  v ?  i7IL— '?  Sfili---- b---- —
-Relief - Eligibility Requirements (S.L. 748)
-2. NAME OF AGENCY: ----------P f̂Ttment of puh1 ic Welfare------------------------- ------------- '
-READABLE LANGUAGE SUMMARY: State the general purposes and requirements o£ this regulation 
-as well as the persons, organizations and businesses affected.
-This State Letter transmits changes to the General Relief Verification process.
-A G E N C Y  C O N T A C T  F O R  A D D I T I O N A L  INFORMATION: Policy and P r o c e d u r e
-4.
-Address: 180 Tremont St.. Boston, MA 02111___________ Telephone -----D74-°40„f—
-5. S T A T U A T O R Y  AUTHORITY: ----- r-oyl°^1 ! riw* P 18 f-.-lH
-The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: Massachusetts Register Number Supplemental 4 9 7---Date-----12/5./8.i
-Code of Massachusetts Regulation Volume----- 4---  Page ----- L---
-7. EFFECTIVE DATE: December^, 1985--------------- -------------------------- -
-8 . HSCAL EFFECT STATEMENT SectionS: Estimate the fiscal effect of this regulation including that 
-on the public and private sector, for the first and second year, and a projection over the firs: five-year
-period, or a statement of no fiscal effect.
-See attached
-GG
-8. FISCAL EFFECT STATEMENT
-State Letter 748 - General Relief
-These policy changes would revise the verification requirements for General 
-Relief to make the program consistent with AFDC. The changes include:
-A) Restoration of benefits denied or terminated due to lack of required 
-verifi cati ons.
-If a case is closed or denied due to failure to submit required verifications 
-or failure to attend a redetermiantion interview and eligibility is established 
-when the individual provides the necessary information within 30 days, benefits will 
-be provided retroactive to the date of termination or application. Current 
-Department policy provides benefits retroactive to the date of submission of 
-the information.
-This revision would have an annualized fiscal effect of $0.8 - 1.5 Mi 11 ion 
-of which $0.4 - 0.8 Mill ion are FY85 costs.
-B) Clarification and revision of verification requirements for earned 
-income and assets.
-As these revisions primarily clarify existing policy the fiscal effects' 
-will be negligible'.
-106 CMR: 312.020 is amended by striking Chapter 312 from the 4th line.
-106 CMR: Chapter 312 if further amended by adding the following Sections 
-to the Chapter: 312.022, 312.023, and 312.024. These Sections 
-read as follows.
-312.022: Social Security Number (SSN)
-(A) Requirements
-As a condition of eligibility, each applicant or recipient must 
-furnish a social security number for each person for whom assistance 
-is requested or received. If a number has not been issued, or is not 
-known, the applicant or recipient must apply for one, show’proof of 
-the application, and furnish the number to the Department when it is 
-recei ved.
-Assistance may not be denied, delayed, or decreased pending the 
-issuance or verification of a social security number if the applicant 
-or recipient has complied with the requirements for obtaining the 
-number.
-If the applicant or recipient does not furnish a social security 
-number or apply for a number, (s)he must be excluded from the 
-assistance unit. The applicant or recipient may, however, be the 
-grantee-relative for those children for whom a social security number 
-has been furnished or an application initiated.
-(3) Verifications
-The worker or applicant/recipient must verify the SSN of each 
-member of the assistance unit by providing one (1) of the following:
-1. any document issued by the SSA, including Sendex and State Data 
-Exchange Information, that verifies the SSN;
-2. a copy of the Accretion Report verifying the automatic accretion 
-of the SSN;
-3. the Social Security card issued by the Social Security Administra­
-tion (SSA);
-4. any official correspondence (e.g. from a government agency such as 
-the Division of Employment Security (DES), Verterans Administra­
-tion (VA), etc.) or any correspondence from the SSA that contains 
-the individual ‘s SSN;
-5. any check issued by the SSA (with Suffix A), VA, DES or other 
-governmental agency that contains the individual's SSN;
-An SSN verified for another Department proaram shall be considered 
-verified for the General Relief Program.
-r>S ■
-31 p_023: Appl icat ion fo r  a Soc ia l  Secur i ty  Number (SSN)
-(A)’ Requirements
-If the applicant or recipient cannot provide the necessary social 
-security number(s) because it lias never been assigned; because 
-the applicant or recipient no longer has any Memory or recoru of 
-the social security number; or because it is necessary to vali­
-date a correct SSN when two or more numbers are submitted for a 
-person the worker must refer the applicant or recipient to i.ne 
-nearest Social Security Office. The worker must inform the 
-applicant or recipient that the Social Security Office may 
-require verification of age, identity, and citizenship or alien 
-status, and if such documents exist in the GR file, sha.l provide 
-the applicant or recipient with copies if requested.
-Assistance may not be denied, delayed or decreased if the aopli- 
-cant/recipient is unable to comply with this requirement because 
-(s )he lacks the documentation required by the Social 5ecuri.y 
-Administration and is unable to obtain this documentation within 
-the time standards in Sections 311.130 and 312.540. The worker 
-shall inform the applicant or recipient of his obligation to 
-apply for an SSN when the documentation becomes available and to 
-furnish the number to the Department upon receipt.
-(B) Verifications
-The signature of an SSA employee on the ENUM-2 form is the pre- 
-ferred verification of application for an SSN or the existence o. 
-a previously issued number.
-In the absence of the ENUM-2 form, one of the following shall be 
-sufficient:
-(17 form 5028 from SSA; or
-(2) any other written communication from an SSA office, signed 
-by an SSA employee, verifying that an application has been 
-made; or
-(3 ) in the case of an individual lacking the documentation re­
-quired by the Social Security Administration, a self­
-declaration indicating the applicant's or recipient s 
-efforts to obtain the documentation and an estimate o> wnen 
-it will become available.
-When the SSN is received, the number must be documented in uhe
-case record.
-69
-312.024 Right to Know Uses of Social Security Numbers
-The applicant or recipient has the right to know how the Department 
-may use his or her social security number and the numbers of all mem­
-bers of the assistance unit. At the time the applicant is given the 
-application form, (s)he will also be given written notice on a form 
-prescribed by the Department explaining the following:
-(A) the purposes for which the numbers are sought;
-*(B) that the SSN(s) may be computer cross-checked with social 
-security numbers appearing in other personal data tiles,
-(C) what those files are, whether within the Department, in other 
-governmental agencies or elsewhere; and
-(D) that failure to meet Department verification requirements fo r  
-social security numbers will resu.lt in denial or termination o 
-benefits.
-70
-106 CMR: 312.030 and 312.040 are amended by striking these Sections 
-and inserting the following in their place.
-312.030: Age
-An applicant must not have reached his or her sixty-fifth (65th)
-birthday.
-In cases where there is a question whether an applicant or recip- 
-ient meets a relevant age, criterion, age may be verified by use or y 
-document listed in Section 310.030.
-312.040: Aae Exceptions: Sixty-Five (65) Years of Aoe or Over
-Persons sixty-five (65) years of age or over who have applied or 
-will apply for Supplemental Security Income (SSI and are awaiting SSI 
-payments are subject to the procedures.outlined m  Section 312.600: 
-Required Procedures Pending SSI Eligibility Determination.
-106 CMR: 312.100 is amended by striking the entire Section.
-CMR: 312.160 is amended by striking (D) through (H) and inserting 
-the following it place of (D) through (H).
-(D) a person or family who is determined to be eligible for Aid to 
-Families with Dependent Children (AFDC);
-(E) a family that will be eligible for AFDC when it has completed the 
-waiting period of thirty (30) days of unemployment or 
-underemployment;
-(F) a person or family who is receiving Veterans Services benefits 
-(VSB) administered under Chapter 115 of the Massachusetts General 
-Laws;
-(G) a person or family who appears to meet the AFDC, VSB, or SSI eli­
-gibility requirements and refuses to file an application .or tne 
-appropriate program;
-(H) a person or family who already has been denied or had benefits 
-terminated for AFDC, VSB oc SSI because of the lack of 
-verification(s), Including medical verification, required to make 
-a determination of eligibility or because of deliberate or 
-unreasonable failure to cooperate with the eligibility require­
-ments of AFDC, VSB or SSI.
-"Deliberate or unreasonable failure to cooperate" as defined in 
-AFDC, VSB and SSI may include but is not limited to:
-(1 ) failure/refusal to submit to a medical exam;
-inability to redetermine due to failure to keep appointment(2)
-or return forms;
-(3) refusal to comply with the Department’s child support 
-enfor-
-cement efforts;
-(4) refusal to comply with enumeration procedures;
-(5) refusal to register or participate without good cause
-i n the
-Employment and Training Program (ET); or
-( 6 ) failure to meet other procedural requirements.
-72
-106 CMR: 312.170 is amended by striking the first paragraph directly following
-(B) and inserting the following in its place.
-If the applicant claims to be non-employable, (s)he will be 
-notified that (s)he has fourteen (14) calendar days from the date of 
-application to furnish the local office with appropriate verification. 
-(An extension may be granted in accordance with the provisions of 
-Section 311.130 (B). If the applicant:
-” 7 3
-106 CMR: Chapter 312 is further ¿mended by striking Sections 312.510, 312.520 
-312.530, 312.540, 312.550, 312.560, 312.570, and 312.580.
-These Sections are to be replace with the following, which includes 
-the following New Sections: 312.505, 312.515, 312.525, and 312.535.
-Section 312.560 is not being replaced.
-Sections 312.505 through 312.580 will read as follows.
-312.505: Redetermi nations
-A redetermination is a periodic review of a recipient's cir­
-cumstances in relation to the eligibility requirements of the General 
-Relief Program. A redetermination is necessary to establish that a 
-recipient remains eligible to receive assistance. The focus of the 
-redetermination process is on those factors of eligibility that are 
-potentially subject to change. j
-312.510: Frequency of Redeterminations
-A recipient's eligibility shall be redetermined eighty days after 
-the initial determination of eligibility and at least once every 
-ninety days thereafter. A recipient's eligibility may be redetermined 
-more frequently if the Department obtains information indicating- a 
-change in circumstances and needs more information to determine the 
-exact effects of the change on eligibility or the grant amount.
-312.515: The Redetermination Interview
-A face-to-face interview is required at each redetermination. As 
-determined by the Department, this interview may take place in the 
-home or at the local office.
-One purpose of the interview is to obtain information for an 
-accurate and complete redetermination of current eligibility.
-A second purpose of the redetermination interview is to provide a 
-method for identifying situations in which a question of fraud in the 
-program exists.
-The worker may not question the recipient about any past cir­
-cumstances which are the object of an ongoing investigation by the 
-BSI.
-312.520: Redetermination Activities
-(A) Form
-A Department-prescribed form must be completed for the redeter­
-mination of eligibility for General Relief.
-(B) Verification
-Verification of eligibility factors not previously verified, or 
-reverification of factors subject to change, shall be required. 
-Factors subject to change include, but are not limited to, 
-student status, employability, income, and assets.
-74
-______________________ 106 CMR: DEPARTMENT OF PUBLIC WELFARE______________________
-Trans, by S.L. 7£B
-GENERAL RELIEF PROGRAM
-ELIGIBILITY REQUIREMENTS Chapter 312
-Rev. 11/85_____________________________________________________ Page 312.525
-* (C) GR-Related Benefits; Development of Other Benefits
-The worker shall make any necessary referrals or arrangements for 
-GR-related services or benefits, and inquire about any non-GR 
-benefits which may have become available to the recipient.
-312.525: Concluding the Redetermination Process
-Each redetermination of eligibility shall be concluded by a 
-finding of continued eligibility and of the proper amount of the 
-grant, or by a finding of ineligibility. If the worker is unable to 
-complete the redetermination because the recipient has died or cannot 
-be located, assistance shall be terminated upon notification of death 
-or after allowing reasonable time for recipient response to worker 
-notification. (See Section 311.110: Concluding the Application 
-Process.)
-If the recipient moves to an area covered by another office before 
-a determination of continued eligibility is made, the original office 
-shall retain responsibility for completing the redetermination process. 
-The new office shall cooperate with the original office and shalT 
-assist the recipient when necessary. If the recipient's continued 
-eligibility is established, the worker shall take any necessary action 
-and transfer the case to the new office within ten (1 0 ) calendar days 
-of the eligibility determination.-
-Assistance shall be terminated upon proper notification where the 
-worker is unable to complete the redetermination due to 1 ) lack of 
-verification(s) required to determine eligibility or 2 ) lack of 
-response to the redetermination notice. Where termination has 
-occurred solely as the result of 1 ) or 2 ), and the recipient sub­
-sequently submits the required verification(s ) or completes the reae- 
-termination process within thirty (30) calendar days of the 
-termination date, the worker shall determine eligibility based upon 
-information submitted during the redetermination process and within 
-the thirty (30) calendar day period following the termination date.
-If the recipient is determined to be eligible, assistance shall be 
-authorized retroactive to the date of termination if the verifications 
-demonstrate continuous eligibility, or retroactive to the date on 
-which all eligibility factors were met, whichever is later.
-The recipient shall be notified in writing of any proposed action 
-that results from the redetermination in accordance with subsection 
-311.110(B).
-If the recipient requests an appeal of a reduction/termination of 
-benefits in which the sole issue is the lack of verifications and if 
-the recipient subsequently provides the required verifications auring 
-the appeal process, an adjustment may be maae in accordance with sub­
-section 343.350 (B)(1) of the Fair Hearing Regulations.
-The redetermination of eligibility must be fully supported by the 
-facts recorded in the case record.
-i O
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. by S.L.
-GENERAL RELIEF PROGRAM 
-ELIGIBILITY REQUIREMENTS Chapter 312 
-Paae 312.530
-Rev. 11/85
-312.530: Verification
-Verification is the validation of oral or written statements by 
-means of documentation, third party contacts and self-dec!arations by j 
-the applicant/recipient in accordance with Section 312.550. j
-Verification must be provided during the eligibility or redetermination 
-process or at the time of changes affecting éligibility. All documen­
-tation, as well as information obtained through third party contacts, 
-shall be made part of the case record. Verifications that exist in 
-another case record shall be used to verify factors that are not sub­
-ject to reverification.
-When verification is required, only the documentation specified in 
-the relevant sections of this manual is acceptable, unless unavailable 
-in accordance with Section 312.540. Alternative methods of verifica­
-tion for unavailable documents shall be accepted in accordance wiuh 
-Section 312.550. If none of the verifications listed in these regula­
-tions adequately resolves an eligibility issue, the worker may require 
-verification from other sources.
-312.535: Responsibility for Verification .
-To establish eligibility for General Relief, the ^pplicant/ 
-recipient must meet categorical and financial eligibility require­
-ments. The applicant/recipient must submit the verifications required | 
-by GR policy to demonstrate that s(he) meets these eligibility 
-criteria. • '
-(A) The applicant or recipient is responsible for the following:
-. obtaining the required verification(s);
-. contacting the worker if there is a delay or difficulty in 
-obtaining the verification(s);
-. cooperating with the worker to obtain the verification(s) when 
-worker assistance is requested; and
-. signing collateral consent forms, if necessary.
-(B) The worker is responsible for the following:
-. identifying the eligibility factors that must be verified;
-identifying and providing written notice of the specific docu­
-ments and the alternative documents, if applicable, that must 
-be submitted to verify the eligibility factors;
-. advising the applicant/recipient of the consequence of failure 
-to provide verification(s);
-. explaining the reason verifications are needed, when
-requested and offering suggestions of where and how to obtain 
-the verifications; and
-' 76
-106 CMR DEPARTMENT OF PUBLIC WELFARE
-Trans, by 5 . L . 748
-GENERAL RELIEF PROGRAM
-ELIGIBILITY REQUIREMENTS Chapter 312
-Pane 312.540
-Rev. 11/85
-. assisting in obtaining required verification(s) when the 
-worker is aware that the applicant/recipient is unable to 
-obtain the verification(s).
-If the required documentation is not submitted and the worker is 
-unable to obtain such verification or to determine if the GR eugibil 
-ity factors have been met, assistance for th$ affected household 
-member!s) must be denied/terminated/reduced.
-312.540: Responsibility for Verifying Continued Eligibility
-The recipient is responsible for providing verification of those 
-eligibility factors that have not previously been verified as well as 
-those that are subject to change. The recipient is responsible .or 
-cooperating with the worker in obtaining venfication(s) of continued 
-General Relief eligibility, or, for providing an acceptable reason for 
-the unavailability of the verification(s) within ten (1 0) calendar 
-days of the worker's request.
-The following are acceptable reasons for unavailability:
-(A) the verification is dependent on a third party and the recipient 
-has taken all necessary steps on his/her part to obtain it;
-(B) illness or incapacity of the recipient or other family member has 
-delayed provision of the required verification(s);
-(C) the recipient was not adequately informed of his responsibility 
-to provide the required verification(s);
-(D) the recipient was not informed of the specific documents, 
-including alternative verification(s), required to veri.y the 
-eli gibility factor; or
-(E) other circumstances beyond the control of the recipient.
-If one of the above situations applies, the recipient shall be 
-informed of alternative verification methods, including self- 
-declaration, in accordance with Section 312.550 and allowed an addi­
-tional ten (1 0) calendar days to meet his verification responsibility. 
-The worker shall also offer assistance in obtaining any requested
-documents and/or shall use collateral contact as a means of verifica-
-tion in accordance with subsection 312.550(C).
-If the benefits of any member of the assistance unit are ter­
-minated or reduced due to the lack of verification(s) needed to make a 
-determination of eligibility, the recipient must be sent a written 
-notice of adverse action. The written notice must contain a statement 
-informing the recipient that a second el igibi1 ity_determination will 
-be made if the absent verifications and any verifications reauired by 
-chanaes in circumstances that have occurred in the interim are suo- 
-mitted in the thirty (30) calendar days following the termination or
-reduction date. If the recipient is subseouently determined ellgible , 
-assistance is authorized retroactive to the date of termination pro­
-vided the verification(s) demonstrate continous eligibility or retro­
-active to the date all eligibility factors are met, whichever is later.
-4 4
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by 5.L. 748
-GENERAL RELIEF 
-ELIGIBILITY REQUIREMENTS Chapter 312 
-Rev. _________ _________________________ (1 0^ 2) Pane 312.550
-312.550: Methods of Verification
-The acceptable sources of verification are detailed in the sections 
-of these regulations where the eligibility requirement is stated. The 
-method of verification differs depending upon the nature of the 
-i nformation.
-If one method of verification is preferred to another, the pre­
-ferred method is stated.
-Methods of verification include original documents, collateral 
-contacts, self-declarations, and worker observation.
-(A) Original Documents
-When the verification is an original document, a photocopy of the 
-document must be made, if possible.
-If circumstances prevent the photocopying of a document and a 
-copy is not available, the worker must record in the case record^ 
-the date and source of the document, a summary of its contents 
-and the date the summary was made. The applicant or recipient 
-must be permitted to keep the original document.
-(B) Collateral Contact
-Collateral contact is verbal or written confirmation of a house­
-hold's circumstances by a third party, and it.may be used to 
-verify certain types of information. The worker must obtain 
-written consent from the applicant or recipient for each contact, 
-except as specified in Section 311.180: Supplemental Sources of 
-Information. If the applicant or recipient refuses to allow the 
-Department to verify information by contacting a third party, 
-assistance must be denied, terminated, or reduced unless the 
-applicant/recipient provides alternative verification.
-Statements from third parties may be accepted in person, through 
-the mail, and over the phone.
-The worker must evaluate the acceptability of the statement as 
-verification of the particular information.
-The worker must record the date on which the statement was made, 
-the relevant information, the identification and position of the 
-person making the statement, and a means of contacting that per­
-son in the future should it become necessary to support the 
-applicant's or recipient's right of rebuttal at a hearing, if 
-requested.
-t ~
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 748
-f€DICAL ASSISTANCE 
-ELIGIBILITY PROCESS Chapter- 312
-Rev. 11/85 (2 of 2) Paae 312.550
-(C) Self-Declarations
-A self-declaration is a written statement of fact that may be 
-given by the applicant/recipient or by a third party who has 
-first-hand knowledge of the circumstances of the 
-applicant/recipient.
-A self-declaration may be accepted as verification of the 
-following eligibility factors when the applicant/recipient has 
-taken all necessary steps to obtain the documentary evidence 
-required by Chapters 310, 312, and 314 and the original document 
-is not available: cash on hand, ownership of bank deposits, 
-inaccessibility of joint bank accounts and securities, age, last 
-place of residence, identity, application for a social security 
-number, living arrangement, paternity, health -insurance coverage 
-and temporary absence.
-The self-declaration must be filed in the case record.
-(D) Worker Observation
-Some information may be verified by worker observation in the 
-home of the applicant or recipient.
-79
-106 CMR-; DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 748 
-GENERAL RELIEF 
-ELIGIBILITY REQUIREMENTS Chapter 312 
-Rev. 11/85_________ Paae 312.570
-3^2.5703 Retroactive Payments ~ RSDI, R.R. Retirement, VA Benefits (Federal), 
-Unemployment Compensation, or Other Delayed Income
-(A) Definition
-Recipients have a responsibility to repo'rt within ten days to 
-their Area/Branch Office the amount and date of any retroactive 
-payment that they receive from Social Security, Railroad 
-Retirement, Federal VA Benefits, Unemployment Compensation, or 
-any other delayed income. In accordance with federal require­
-ments, RSDI retroactive payments representing accumulated monthly 
-amounts are current income and therefore cannot be considered a 
-"lump-sum“ payment or retained as an asset. Delayed income from 
-other sources are treated similarly.
-All such retroactive payments must be regarded as income to the 
-recipient in the calendar month actually received. If the amount 
-of such payment exceeds the recipient's full budget for the month 
-received, assistance will be suspended. Such suspension will 
-continue until the recipient no longer retains the payment in 
-cash or bank accounts in excess of the monthly budget. As soon as 
-the payment retained as cash or bank accounts falls below the 
-•recipient's full monthly budget,- assistance will be reinstated to 
-the appropriate level, regarding any such retained payment as 
-income in the month of reinstatement.
-As soon as a worker learns that a recipient is about to receive 
-or has received such a retroactive payment, the recipient will be 
-advised of the right to retain such payment on the basis 
-described above. Any recipient who voluntarily asks to give the 
-retroactive payment to the Department may do so, provided the 
-lump sum payment does not exceed the amount of assistance paid.
-In such a case, the recipient will not be suspended for any time 
-provided the amount given to the Department exhausts the amount, 
-of the retroactive payment received by the recipient. If there 
-is a remainder which together with other assets exceeds the asset 
-limitation, assistance will be terminated.
-(B) Veri fi cation
-Retroactive payments shall be verified by one of the following:
-(1) a copy of the benefit or award letter;
-(2) a copy of the check or payment document; or
-(3) a written statement from the agency or person making the 
-payment.
-s o
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 748
-GENERAL RELIEF - 
-ELIGIBILITY REQUIREMENTS Chapter 312 
-Paae 312.580
-Rev. 11 / 8 5 ______________________________________________________
-312.580: Continuing Eligibility: Apparent Eligibility for SSI
-(A) When a recipient appears to be eligible for SSI by reason 0 age, 
-disability, or blindness (s)he is required to apply for 551.
-The worker shall inform the recipient that within fourteen (14) 
-calendar days of referral (s)he must present verification of 
-application for SSI. Failure to apply for SSI will result in
-action to terminate.
-a
-Regulatory Authority: General Laws C. 18, S. 10
-15.19
-U¿rninrLürJ=2z!ltr et
->
-oí ^ t¿ 2
-MICHAEL JOSEPH CONNOLL'-' 
-ji ScCkETAkY OF STATE
-REGULATION FILING AND- PUBLICATION
-REGULATION CHAPTER NUMBER AND HEADING: ---- 106 CMR: 313-300, 213.101, 113.302—
-1.
-313.303r313.305, 313.306. 313.308, 313.309, and 313.310 - fiftneral.M  i f f ---
-— ---- --- -----  ------------------  of Assistance (S.L. 748J
-O name of AGENCY: _______ Pertinent of Public. Welfare—----------------
-•> READABLE LANGUAGE SUMMARY: State the general purposes and requirements 
-of this regulation
-as well as the’persons, organizations and businesses affected.
-This State Letter transmits changes to the General Relief Verification process.
-4. A G E N C Y  C O N T A C T  F O R  A D D I T I O N A L  INFORMATION: _ P o l i c y  and Pr oce dure  Uni t
-Address- 180 Trenont St., Boston, KA 02111________ _ __ Telephone 574-0401
-5. S T A T U A T O R Y  AUTHOR I T Y :  ----- I -C— IS S.-Ifl--------------------- ----------
-The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: Massachusetts Register Number__ Supplemental 497— Date---12/5/S5----------------
-Code of Massachusetts Regulation Volume------- 1----  Pag«---- -----------------------
-7. EFFECTIVE DATE: December 9. 1985------------ — ------------------
-a pTcpir FFFFCT S T A T E M E N T  Section 5: Estimate the fiscal effect of this regulation including that
-„F;Sfhe p u M c  secToT for the tot add second year, and , pro,eet,on over the tot f,e-year
-period, or a statement of no fiscal effect:
-See'attached
-8. FISCAL EFFECT STATEMENT 82
-State Letter 748 - General Relief
-These policy changes would revise the verification requirements for General 
-Relief to make'the program consistent with AFDC. The changes include:
-A) Restoration of benefits denied or terminated due to lack of required 
-verifi cations.
-If a case is closed or denied due to failure to submit required verifications 
-or failure to attend a redetermiantion interview and eligibility is established 
-when the individual provides the necessary information within 30 days, benefits will 
-be provided retroactive to the date of termination or application. Current 
-Department policy provides benefits retroactive to the date of submission of 
-the information.
-This revision would have an annualized fiscal effect of $0.8 - 1.5 Mi 11 ion 
-of which $0.4 - 0.8 Million are FY86 costs.
-B) Clarification and revision of verification requirements for earned 
-income and assets.
-As these revisions primarily clarify-existing policy the fiscal effects 
-will be negligible.
-a
-83
-,nc rMn. chanter 313 is amended by adding the following Sections: 313.300, 
-106 CMR- 313^301, 313.302? 313.303, 313.305, 313.306, 3 1 3 .3 0 8, 313 309 and 
-striking Section 313.310 and inserting a new Section 313.31U.
-313.300 through 313.310 reads as follows.
-313.300: Introduction: Assets
-Assets are objects of value that include but are not limited to 
-cash, bank deposits, securities, vehicles, real estate and personal 
-property. Assets are considered available only where and to the 
-extent that the applicant or recipient has both ownership of and 
-access to such assets.
-Assets must be distinguished from income as defined in Sections 
-313.310 through 313.635.
-313.301: Asset Limitation
-A GR household consisting of one person may not have combined count­
-able assets in excess of two hundred fifty dollars ($250). A GR 
-household consisting of more than one individual may not have combined 
-countable assets in excess of five hundred dollars ($500).
-An increase in personal property to an amount in excess of the 
-asset limitation shall not affect a recipient's continued eligibility, 
-provided the increase resulted solely from the accumulation of • 
-interest on the individual's/family's countable ass-ets. Excess assets 
-that are otherwise acquired shall result in ineligibility.
-313.302: Countable Assets
-Assets shall be considered countable only to the extent that the 
-applicant or recipient has both ownership of, and access to, such 
-assets. The value of all countable assets shall be verified. The 
-following assets shall be counted in determining financial 
-eligibility:
-(A) Cash
-(1) Requirements
-Currency, checks,-or bank drafts in the possession of, or 
-available to, the assistance unit are countable assets.
-^2) Verification
-The amount of cash shall be counted at application, redeuer- 
-mination and when a change is reported.
-The applicant1s/recipient's declaration on the application 
-or redetermination form stating the amount of cash available 
-to the assistance unit shall be sufficient evidence.
-84/
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE
-Trans, by S.L. 748
-GENERAL RELIEF 
-STANDARDS OF ASSISTANCE Chapter 313 
-Rev. 11/85 (1 of 8) Paae 313.302
-(B) Bank Deposits
-(1) Requirements
-Bank deposits are deposits in a bank, savings and loan 
-institution, credit union, or other financial institution. 
-Bank deposits may be in the form of savings, checking, 
-trust accounts, term certificates, or other types of 
-accounts.
-Funds in a bank account shall be considered to be available 
-only where and to the extent that the applicant or recipient 
-has both ownership of and access to such funds. The deter­
-mination of ownership of and access to funds in a bank 
-account shall be made in conformity to Massachusetts State 
-law, including common law.
-(2) Joint Accounts
-If an applicant or recipient is a co-holder of a joint bank 
-account the entire amount on deposit shall be considered 
-available as an asset Unless the applicant or recipient 
-demonstrates otherwise.
-An applicant or recipient who states that (s)he is not the 
-owner, or is only partial owner, of the funds shall be 
-required to demonstrate the ownership of the funds. An 
-applicant or recipient who states that (s)he has no access, 
-or only partial access to the funds, shall be required to 
-demonstrate such lack of access.
-(3) Verification of Access to and Ownership of Bank Deposits
-If lack of either access to or ownership of the funas in the 
-account is verified, the funds shall not be considered 
-available as an asset.
-Verification that an applicant or recipient lacks access to 
-and ownership of the funds may be demonstrated by the appli­
-cant or recipient having his or her name removed from the 
-account. If the applicant or recipient cannot remove or 
-chooses not to remove his or her name from the account, then 
-lack of either access or ownership must be verified.
-a. Prior to determining lack of ownership, there shall 
-be a determination of whether the applicant or reci­
-pient has access to the account. (See 313.305: 
-Inaccessible Assets.) If lack of access is 
-aemonstratea, tne funds are not available.
-S5
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S . L . 748
-GENERAL RELIEF
-STANDARDS OF ASSISTANCE Chapter 313
-11/85 (2 of 3) Pane 313.302
-If the verification submitted does not demonstrate 
-lack of access, the worker shall proceed to determine 
-ownership.
-b. Verification that the applicant or recipient lacks 
-ownership of, or has only partial ownership of, the 
-funds in the account shall be demonstrated by at 
-least two (2) of the following:
-1. Documents showing the origin of the funds, who 
-opened the account, or whose money was used to 
-open the account;
-2. Documentation through federal or state tax 
-records as to which of the joint account holders 
-declares the tax on the interest credited to the 
-account as income;
-3. Records of who makes deposits and withdrawals and 
-if appropriate, of how withdrawn funds are spent;
-»
-4. Any reasonable evidence of written or oral . 
-agreements made between the parties listed on the 
-account or by someone who established or contri­
-buted to the account, with respect to the 
-ownership of the funds in the account;
-5. When the applicant or recipient states that (s)he 
-does not own the account but is listed as a co­
-holder solely as a convenience to the other co­
-holder to conduct bank transactions on his or her 
-behalf, evidence of the age, relationship, physi­
-cal or mental condition, or place of residence of 
-the co-holder shall be provided;
-6. Evidence as to why the applicant or recipient is 
-listed on the account;
-7. A signed, notarized statement from the applicant 
-or recipient and from at least one of a) other 
-individuals listed in the joint account or b) a 
-person who established or contributed to the 
-account, stating that the applicant or recipient 
-had no knowledge of the existence of the account; 
-or
-SO
-106 CMR: DEPARTMENT OF PUBLIC WELFARE^
-Irans. by b.L. 748
-GENERAL RELIEF 
-STANDARDS OF ASSISTANCE Chapter 313 
-(3 of 8) Paae 313.302
-Rev. 11/85
-8 If only one (1) of the above is available and if 
-the other individual(s) listed on the account is 
-unavailable or unwilling to provide a statement, 
-the second proof may be a signed statement from 
-the applicant or recipient attesting under 
-penalties of perjury as to the ownership of funds 
-in the account.
-A document or piece of evidence submitted to verify a 
-particular fact shall not count as more than one 
-verification under the above subsections. However, a 
-document, piece of evidence or a statement may 
-address more than one fact needed for verification.
-If an applicant or recipient would be required to pay to 
-obtain documents or other verification and no other method 
-of verification is available, the Department, if it deter­
-mines the document is necessary, shall obtain the documents.
-(4) Verification of Account Balances
-Verification of the current balance .of each account is^man- 
-. datory at application, at redetermination, and at times o. 
-reported change.
-The amount on deposit shall be verified by bank books or 
-bank statements that show the bank balance within for^y-five 
-(45) days of the date of the application interview or the 
-date of the redetermination interview.
-If at redetermination the recipient declares a balance of
-twenty-five dollars ($25) or less in an account, other than
-a checking account, verification shall not be reauired pro­
-vided a balance of twenty-five dollars ($25.) or less was 
-verified for the same account at the 1ast eligibi1ity oeter- 
-mination and the account balance, in combination with other 
-countable assets, would not affect continued eligibility. 
-The recipient's declaration shall be recorded in the case 
-record.
-(C) Individual Retirement Accounts, Keoah Plans and Pensions
-(1) Requirement
-An Individual Retirement Account (IRA) is a tax deductible 
-savings program that sets aside money for retirement Funds 
-in an IRA, are counted as an asset in their entirety less tne 
-amount of penalty for early withdrawal.
-106 CMR: DEPARTMENT OF -PUBLIC WELFARE
-Trans, by S.L.
-GENERAL RELIEF 
-STANDARDS OF ASSISTANCE Chapter 313 
-Rev. 11/85________ (4 of 8) Paae 313.302
-A Keogh Plan is a retirement plan established by a self.- 
-employed individual. A Keogh Plan may be established for 
-the self-employed individual alone or for the self-employed 
-individual and his or her employees. If the Keogh Plan was 
-established for the self-employed individual alone, the 
-funds in the Plan are counted as an asset in their entirety 
-less the amount of penalty for early withdrawal. If the 
-Keogh Plan was established for employees who are not members 
-of the assistance unit as well as for the self-employed 
-individual, the funds are not counted as an asset.
-Pensions funds are retirement plans, established by 
-employers to provide benefit payments to their employees 
-upon retirement or disability. Pension funds that are being 
-set aside by an individual's current employer shall not be 
-countable as an asset. Pension funds from an individual's 
-former employer shall be countable in their entirety less 
-any penalties for withdrawal, provided such funds are 
-accessible. (See Section 313.305: Inaccessible Assets).
-(2). Verification
-Verification of the current value of the IRA, Keogh Plan or 
-pension, is mandatory at application, redetermination and^ 
-when a change is reported.
-The amount of funds available to the household shall be 
-verified by a written statement from the financial institu 
-tion or employer dated within forty-five (45) cays of the 
-date of the application or redetermination interview.
-(D) Securi ti es
-(1) Requirement
-Stocks, bonds, options, futures contracts, debentures, 
-mutual and money market fund shares, government, bank, cor­
-porate or promissory notes, and other financial instruments 
-are countable assets. Tradeable securities are valued at 
-the most recent closing bid price, and non-traaeable securi­
-ties are valued at current equity value. A security for 
-which there is no market or which is inaccessible in accor­
-dance with Section 313.305 shall be noncountable.
-(2) Verification
-Verification of the current va1ue of each security is man­
-datory at application, redetermination, and when a change is 
-reported. The number of securities owned shall be substan­
-tiated by the wrvtten’ statement of the applicant/recipient.
-SS
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE
-Trans. Dy S.L. 748
-GENERAL RELIEF 
-STANDARDS OF ASSISTANCE Chapter 313
-Rev. 11/85 (5 of 8) Paae 313.302
-Any one (1) of the following shall be sufficient verifica­
-tion of the value of the security:
-a. a statement from the individual, corporation, licensed 
-stockbroker, bank or government agency that issued the 
-security.
-b. a clipping from a current daily newspaper showing the 
-date and closing bid price.
-c. a statement from any bank or other financial services 
-institution able to verify the current value of a par­
-ticular security.
-d. documentation from a current financial publication.
-A claim that a particular security has no market value shall 
-be verified by one of the above.
-A claim that a particular security is inaccessible shall be 
-verified in accordance with Section 313.305: Inaccessible 
-Assets.
-(E) Windfall Payments
-a
-(1) Reoui rements
-Receipt of a lump sum by a recipient does not affect con­
-tinuing eligibility unless it brings the total amount of 
-assets owned by the recipient to a figure in excess of that 
-allowed. An asset that is considered a lump sum payment is 
-a nonrecurring sum or "windfall“ and not an asset that 
-represents accumulated current income received in a single 
-sum.
-Such a lump sum might come from an inheritance, legacy, or 
-sale of real estate. When assistance is to be suspended or 
-terminated because assets are in excess of the asset limita­
-tion, the recipient shall be informed of current ineligibi­
-lity and shall also be advised that he can contact the 
-Area/Branch Office when the total amount of assets are 
-within the value allowed so that eligibility factors can be 
-redetermined. The worker shall inform the recipient that it 
-will be necessary to establish how the funds were disbursed.
-(2) Verification
-Lump sum payments shall be verified at times of receipt or 
-change by one of the following:
-89
-106 CMR: DEPARTMENT QF PUBLIC W E L F A R E ___________________ _
-Transi by b.L. 748 
-GENERAL RELIEF
-STANDARDS 0F ASSISTANCE Chapter 313
-______(6 of 8) Page 313.302
-Rev. 11 / 85-_------
-••a. a copy of the benefit or award letter;
-b. a copy of the check or payment document; or
-c. a written statement from the agency or person making the 
-payment.
-A windfall payment which the applicant/recipient does not 
-own or no longer retains shall be verified by a written 
-self-declaration.
-(F) Vehi cles
-(1) Requi rement
-One vehicle per assistance unit shall be exempt from having 
-its equity value counted as an asset provided i t is used 
-primarily for transportation purposes. The equity value of 
-all other vehicles owned by the assistance unit (including 
-vehicles that are used primarily for recreational purposes 
-such as snowmobiles, boats, trailers, jeeps, vans and motor­
-cycles) shall be countable. The exempt v^icle shall b.e the 
-one selected by the assistance unit.
-Equity value is determined by subtracting the balance of any 
-loans, liens or legal encumbrances from the fair market 
-value of the vehicle. Fair market value is the price for 
-which the vehicle will sell on the open market.
-(2) Verification
-The equity value and fair market value of all countable 
-vehicles shall be verified at application and when another 
-vehicle is acquired. Equity value and fair market value 
-shall also be verified at redetermination if the Department 
-has reason to believe that the value has increased or 
-changed so that, -combined with other assets, the value 
-affects or may affect continued eligibility.
-a . Eouity Value
-Equity value is determined by subtracting the baiance of 
-any loans, liens, or legal encumbrances from the fair 
-market value of the vehicle.
-The balance of an outstanding loan shall be verified by 
-the payment boo.k or a statement from the bank, finance 
-company, or lender showing the payment schedule and the 
-outstanding balance.
-9 0
-106 O'?: jEHARTikENr OF PUBLIC WELFARE
-Irans. oy S.L. 748
-GENERAL RELIEF 
-STANDASUS OF ASSISTANCE Chapter 313
-(7 of H ) Pane 313 ,l.i?
-n / a s _______
-b . Fair Market Value
-Fair market value is the price for which the vehicle
-will sell on the open market.
-The fair market value shall be verified by one (1) of
-the following and in the following order of preference:
-1. the wholesale value (for cars and trucks) and
-finance value (for recreational vehicles) tables in 
-the most recent vehicle valuation book used by the 
-Department; or
-2 the low value in an older car valuation book (for 
-cars and trucks); if the car or truck is too olo to 
-be listed in an oider car valuation book, it-shall 
-be assigned a value of S250; or
-3. th-e written appraisal of a licensed automobile
-dealer who deals with classic, custon-maoe or anti­
-que vehicles if the vehicle is considered' a classic, 
-custom-made, or antique; or
-4 . for recreational vehicles, the projected loan value 
-as quoted by a bank or other lending institution; 
-documents showing the value of the vehicle for 
-insurance purposes; or a written estimate of the 
-cash value of the vehicle from a licensee 
-recreational vehicle oealer.
-If a vehicle is specially equipped with apoaratus for 
-the handicapped, has low mileage, or has other optional^ 
-ecuiprnent, these factors shall not increase the value o t  
-the vehicle.
-If the fair market value, as determined in items 1 
-through 4 above,' in conDination with other assets, 
-exceeds the GR asset limitation, the Department shall 
-notify the household of the methoo by which the value 
-was determined and the procedures to rebut the 
-valuati on.
-Tne applicant or recipient may rebut the valuation 
-assigned by the Department by submitting evidence such 
-as the written estimate of a licensed automobile dealer; 
-at least two current newspaper advertisements showing 
-the amount for which like vehicles are being sold; or a 
-more recent and/or different vehicle valuation Look.
-' 9 1
-j.uo u i k : utrMK intn i ur ruoLic wtLrMKt
-Trans. By S.L". 748
-GENERAL RELIEF 
-STANDARDS OF ASSISTANCE Chapter 313 
-Rev. H Z 85 (8 of 8) Pane 313.302
-c. Ownership
-When joint ownership by two or more persons is claimed, 
-verification of ownership of the vehicle shall be man­
-datory at application and when a change regarding joint 
-ownership of vehicles is reported. Ownership and 
-distribution of ownership shall be determined and 
-verified in accordance with Section 313.303.
-(G) Real Estate Other Than the Home
-(1) Requi rements
-The equity- value of all real property owned by a member of 
-the assistance unit is a countable asset unless it is the 
-principal place of residence of the assistance unit.
-If a member of the assistance unit or a financially respon­
-sible person owns real property, other than that occupied 
-as the principal place of residence, assistance may be con­
-tinued provided all reasonable efforts to dispose of the 
-property at fair market value are made.
-(2) Veri fications
-The verification of the fair market value and equity value 
-of all countable real estate owned by a member of the 
-assistance unit or a financially responsible person (see 
-Section 313.320) is mandatory at application and at times 
-of reported change when it affects eligibility.
-Fair market value shall be verified by a copy of the most 
-recent tax bill or the property tax assessment that was most 
-recently issued by the taxing jurisdiction provided this 
-assessment is not:
-. a special purpose assessment;
-. based on a fixed rate per acre method; or
-. based on an assessment ratio or providing only a range.
-02
-106 CMR: OFPARTMENT OF -PUBLIC WELFARE
-Trans, by S.L. 748 
-GENERAL RELIEF
-STANDARDS OF ASSISTANCE Chapter 313
-Paae 313.303
-Rev. n/B5________
-If the lender(s) is an organization, the verification of 
-encumbrances or legally enforceable obligations on the pro- 
-perty shal1 be a copy of loan instruments or other binding 
-documents which evidence the outstanding balance of the 
-loan. If the lender is an individual, the amount of the 
-encumbrances or obligations shall be verified by either a 
-copy of the loan instrument and a-signed statement from the 
-lender setting forth the payment schedule and outstanding 
-balance of the loan, or other binding documents which evi­
-dence the outstanding balance of the loan.
-In the event that a current property tax assessment is not 
-available or the applicant/recipient wishes to rebut the 
-fair market value determined by the Department, a comparable 
-market analysis or a written appraisal of the value of the 
-property from a knowledgeable source shall establish the 
-fair market value. A knowledgeable source shall be a 
-licensed real estate agent or broker, a real estate 
-appraiser, bank, savings and loan association or similar 
-lending organization, or an official of the local real pro­
-perty tax jurisdiction. -The- applicant/recipient shall be 
-informed in writing of procedures to rebut the Department's 
-fair market-value determination.
-The recipient's continuing effort to dispose of real pro­
-perty other than the home must be verified at redeter­
-mination by evidence such as advertisements or documentation 
-of the listing with licensed real estate agents or brokers.
-313.303: Joint Ownership of Assets
-(A) Requirement
-Any asset, other than a joint bank account, jointly owned by two 
-or more persons is presumed to be owned in equal shares and 
-counted proportionately unless a different distribution of 
-ownership is verified. When such a different distribution of 
-ownership is verified, the countable value of the assets shall be 
-attributed to each filing unit member in proportion to the 
-ownership interest.
-(B) Verification
-Verification of ownership and distribution of ownership is man­
-datory at application and when a change regarding the joint 
-ownership -is reported unless all of the owners are members of the 
-assistance unit or the countable value of the asset, in com­
-bination with other assets, is within the GR asset limitation.
-Documents that verify other than equal ownership include, but 
-are not limited to, titles, purchase contracts, or other cer­
-tificates of ownership.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE______________________
-Trans. by S.L. 748 
-GENERAL RELIEF
-STANDARDS OF ASSISTANCE Chapter 313
-Rev. 11/85_______ (1 of 2) Page 313.305
-313.305: Inaccessible Assets
-(A) Requirements
-An inaccessible asset is an asset to which the individual has no 
-ready access and which cannot be readily converted into cash. An 
-inaccessible asset is not counted when determining eligibility 
-for General Relief.
-Inaccessible assets include, but are not limited to, security 
-deposits on rental property or utilities, assets the ownership 
-of which is the subject of legal proceedings or inaccessible 
-until legal proceedings are instituted; real property that the 
-assistance unit is making a good faith effort to sell at a reason­
-able price and that has not been sold; irrevocable trust funds; 
-and assets for which there is no market value;
-Any funds in a trust or transferred to a trust, and the income 
-produced by that trust to the extent it is not available to the 
-assistance unit, shall be considered inaccessible to the assist­
-ance unit- if all of the conditions listed below are met by the 
-trust arrangement.
-(1) No member of the assistance unit has the power to revoke the 
-trust arrangement or change the name of the beneficiary.
-(2) Thé trustee administering the trust is either (1) a.court or 
-an institution, corporation, or organization that is not 
-under the direction or ownership of any assistance unit mem­
-ber; (2) an individual appointed by the court who has court 
-imposed limitations placed on his or her use of the funds; 
-or (3) an individual whose responsibilities are governed by 
-the terms of the irrevocable trust and who is not under the 
-direction or control of any assistance unit members.
-(3) Trust investments made on behalf of the trust do not 
-directly involve or assist any business or corporation under 
-the control, direction, or influence of a member of the 
-assistance unit.
-(B) Verifications
-Verification of the inaccessibility of an asset is mandatory at 
-application or whenever circumstances regarding the accessibil­
-ity of the asset have changed. The following documents shall be 
-used, as appropriate, to verify inaccessibility.
-(1) A copy of the original legal instrument that established the 
-inaccessibility of the asset.
-04
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 748 
-GENERAL RELIEF
-STANDARDS OF ASSISTANCE Chapter 313
-Rev. 11/85_________ (2 of 2) Paoe 313.305
-(2) Relevant legal or financial statements that document the 
-inaccessibility of the asset, if the original legal instru­
-ment is not available.
-(3) Documents that demonstrate that the applicant or recipient 
-has unsuccessfully attempted to convert the assets into 
-cash.
-(4) Any other documents that show inaccessibility.
-(5) Documents showing how the holder's name(s) appears on the 
-bank account or security.
-a. If the account is titled A or B, both individuals have 
-full access to the account;
-b. If the account is titled A and_ B, neither individual has 
-access to the account without the consent of the co- 
-holder. The applicant or recipient must submit a writ­
-ten statement from the co-holder denying such consent.
-• If the appl'icarvt or recipient is unable to obtain such a 
-statement, he may submit an affidavit stating that he 
-does not have the co-holders consent;
-C. If the account is titled A in trust for B , or A for_ B, A 
-has full access to the account and B nas no access to 
-the account;
-d. If the account title contains only one (1) name, that 
-individual has full access to the account.
-(6) Lack of access to a joint or individual account may also be 
-demonstrated by proof that the applicant or recipient does 
-not possess the bank book (or term certificate) and cannot 
-obtain it and that bank policy prohibits withdrawaT of the 
-funds without the passbook.
-If an applicant or recipient demonstrates lack of ownership, 
-inaccessibility to the asset or both, the asset is not consiaered 
-in the determination of eligibility.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy S.L. ”40 
-GENERAL RELIEF 
-STANDARDS OF ASSISTANCE Chapter 313 
-Rev. 11/85_________ Paae 313.306
-313.306: Noncountable Assets
-The following are noncountable assets and shall be exempted from
-consideration in determining financial eligibility:
-(A) The equity value of one (1) automobile;
-(B) The cash surrender value of life insurance;
-(C) An applicant's or recipient's home and the land on which it 
-rests;
-(D) Other real property which the applicant/recipient is making reason­
-able efforts to dispose of at fair market value;
-(E) Household belongings such as furniture, appliances, cookware, 
-linens and household decorations;
-(F) Personal belongings such as jewelry, books, and toys;
-(G) The assets of an SSI recipient; ^
-(H) Home produce grown or preserved by the assistance unit.for 
-its own consumption;
-(I) Food’Stamps;
-(J) Any loan or grant, such as a scholarship, the terms of which 
-preclude its use for current maintenance;
-(K) The total amount of any grant or loan to an undergraduate student 
-for educational purposes made or insured under any program admi­
-nistered by the U.S. Commissioner of Education;
-(L) Lands held in trust for Native Americans;
-(M) Stock held in a regional or village corporation for a native 
-of Alaska, and the tax-exempt portions of payments made, 
-pursuant to the Alaska Native Claims Settlement Act;
-(N) Relocation payments, from any federal or state agency, or 
-other agency completing public projects with federal or 
-state assistance, to a displaced individual or family;
-(O) The proceeds of a loan that are to be used for the purchase of 
-real property, if the property when purchased will become the 
-principal place of residence;
-(P) Property the applicant or recipient has no access to, such as pro­
-perty the ownership of which is the subject of legal proceedings 
-(probate, divorce, suits, etc.) and irrevocable trust funds. This 
-property may become countable upon termination of the legal 
-encumbrance.
-(Q) Any portion of a property damage, personal injury, or death settle­
-ment or award that is used for the purpose for which it was origi -
-nsliv oarmartorl
-106 CMR: DEPARTMENT OF .PUBLIC WELFARE
-Trans, by S.L. 748
-GENERAL RELIEF
-STANDARDS OF ASSISTANCE Chapter 313
-Rev. 11/85___________________________________________________________ Pane 313.308
-313.308: Transfer of Assets Other Than Real Property
-Assistance shall not be granted to an individual or family who at 
-any time within one (1) year immediately prior to application for 
-General Relief has made an assignment or transfer of assets so as to 
-render the individual or family eligible for assistance.
-The Department must demonstrate that the applicant transferred the 
-asset(s) for the purpose of obtaining eligibility for General Relief 
-by consideration of such factors as the following:
-1. whether the individual would have been eligible for GR if the 
-asset had not been transferred;
-2. whether the individual retained sufficient assets after the 
-transfer to provide for his/her maintenance based on his/her age 
-and physical condition at the time of the transfer;
-3. whether the transfer was made to satisfy a legally enforceable 
-debt or to reimburse someone other than a legally responsible per­
-son for care or services provided with the understanding that 
-reimbursement would be made; and/or
-4. whether the individual had knowledge of the General Relief Program 
-at the time of the transfer.
-313.309: Transfer' of Real Property
-(A) Requirements
-Any sale or transfer of real property by an applicant or recip­
-ient for which fair market value was not received shall make the 
-individual or family ineligible for one (1) year after such 
-transfer.
-(B) Verifi cations
-(1) The verification of fair market value shall be in accordance 
-with Section 313.302(G).
-( 2 ) The verification of the value received for the property 
-shall be a notarized copy of the bill of sale or deed.
-<r
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 748 GENERAL RELIEF PROGRAM 
-STANDARDS OF ASSISTANCE Chapter 313 
-Paae 313.310
-Rev. 11/85
-3 1 3#31Q: Introduction - Income
-All income, either in money, goods or services shall be considered 
-in determining the need of recipients of public assistance All 
-income that is available or that can be made available is to be con­
-sidered, but only income that is actually being received shall be 
-deducted. It is important to determine to which members of the 
-household the income belongs.
-Assistance payments must be based on need in light of c u r re n t ly  
-available income. Current payments cannot be reduced because or p r io r  
-overpayments except in accordance with recoupment policy (Secv. o s 
-314.051 through 314.061).
-Income-in-kind that is provided to the applicant or recipient 
-shall- be valued at the Department's standard value except as provided 
-in Section. 313.535. See Section 313.760: Guide for Income- I" - * • 
-Income-in-kind is income other than cash provided to the applicant °f 
-recipient. It may consist of free rent, free utilities or food.
-Sources from which income may be derived are classified and 
-listed below.
-Regulatory Authority: General Laws C. 18, s. 10
-(life  (ilm m rim & izzlìk  s f 1530
-J § g c z 2 f 2 n j  rr£
-'MICHAEL JOSEPH CONNOLLY 
-I|»i SECRETARY OF-STATE
-[3ATE"(~ feCLETX y;  ;
-REGULATION FILING AND PUBLICATION
-1*; REGULATION CHAPTER NUMBER AND HEADING: — 106 QMR.nfi. flQQ,
-General Relief - Eligibility______________________________—
-. NAME OF AGENCY: Department of Public Welfare2
-3. READABLE LANGUAGE SUMMARY: State the general purposes and requirements o f this regulationas well as the persons, organizations and businesses affected.
-Changes reference to 106 CMR 313.000 in 316.020 (D) so that that subsection will read 
-as follows:
-(D) The household’s countable assets do not exceed two hundred 
-fifty dollars (S250) for a household of one, or five hundred 
-dollars (S500) for a household of more *ha? °nf; fountabl300 
-assets shall be determined in accordance with Sec-ions J U - J U
-through 313.635.
-REGULATORY AUTHORITY M.G.L. C. 18, s. 10 _ ,. , _ , ,, .„
-4. AGENCY CONTACT FOR ADDITIONAL INFORM ATION: and Procedure Unrt _
-180 Tremont St. Boston, MA Telephone 574-0403_______
-Address:* —
-'5 . STA TU TO RY AUTHORITY: General Laws C. 18— s- LQ_
-; The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: Massachusetts Register Number Supplemental.. 422— Pate-- L ----------
-Code of Massachusetts Regulation Volume------4----- Page -------_------------------ -
-7. EFFECTIVE --------------- ------------------ -----------------------
-period, or a statement of no fiscal effect.
-See attached
-H9
-8. FISCAL EFFECT STATEMENT
-State Letter 748 - General Relief
-These policy changes would revise the verification requirements for General 
-Relief to make the program consistent with AFDC. The changes include:
-A) Restoration of benefits denied or terminated due to lack of reouired 
-veri fi cati ons.
-If a case is closed or denied due to failure to submit required verifications 
-or failure to attend a redetermianti on interview and eligibility is establisned 
-when the individual provides the necessary information within 30 days, benefits will 
-be provided retroactive to the date of termination or application. Current 
-Department policy provides benefits retroactive to the date of submission of 
-the information.
-This revision would have an annualized fiscal effect of $0.8 - 1.5 Million 
-of which $0.4 - 0.8 Million are FY85 costs.
-B) Clarification and revision of verification requirements for earned 
-income and assets.
-As these revisions primarily clarify existing policy the fiscal effects 
-will be negligible.
-1 0 0
-Vüii2 »vmirnTæ~Srî.?lLtt n i 1531
-_! -v \ \rr\
-; i l  ~ l A i ,
-\ïl!. a i  ¿^>¿2 :i\ I 
-' Z V ' U n  iS'■ir
-'rvNv  / a ?
-REGULATION FILING AND PUBLICATION
-REGULATION CHAPTER NUMBER AND HEADING: 106 CMR: 3QT.6QQ. ^ .640—
-g?n. 361 .qsn. 261.950____________- Fond Stamp Program - Thp^Pnyr.atinn P*-nrpss-
-NAME OF AGENCY: _______ P̂ Pfirtment of P’lhlic Welfare--------------------------------- ---------
-READABLE LANGUAGE SUMMARY: State the generalpur poses and requirements ot this regulation 
-as well as the persons, organizations and businesses atfected..
-This  S t a t e  L e t t e r  t r a n s f i ^ ^ y ^ ^  ^ g a d - S t a m p  Program V e r i f i c a t i o n  p r o c e s s .
-la ^
-0  1 ' <- <
+ISSUE NO. 457 LATE 12/6/85
+• i 1 n  \
+Contents PAGE
+* 104 CMP MENTAL HEALTH, DEPARTMENT OF
+3.00 Notice of Correction ............................ 1
+1 0 6 ' CMR PUBLIC WELFARE, DEPARTMENT CF
+410.00 Notice of Correction ........................... 2
+108 CMR VETERANS’ SERVICES, OFFICE OF THE COMMISSIONER OF
+3.00 Benefits Eligibility ........................... 3
+7.00 Payments to Applicants in Special Circumstances 5
+8.00 Investigations, Appeals, -Terminations, and Refunds 7
+10.00 Medical Care ................................... 10
+207 CMR COMMUNITY ANTENNA TELEVISION COMMISSION
+6.00 Suspension of Cable Television Rate ............ 15
+312 CMR UNDERWATER ARCHAEOLOGICAL RESOURCES, BOARD OF
+, 2 . 0 0 General Provisions .............................. 17
+651 CMR ELDER AFFAIRS, DEPARTMENT OF
+6.00 Ombudsman Program ............................. . 31
+830 CMR REVENUE, DEPARTMENT OR
+62C.00 State Tax Administration ...................... 60
+NOTICES OF REGULATORY PROCEEDINGS .............. 65
+*
+STATE REGISTER OF HISTORIC PLACES .............. 69
+$ 1.25
+The provisions of the Massachusetts General Laws quoted below set 
+forth the statutory authority for publishing the Massachusetts Regis­
+ter and provide for its use as evidence in the Courts. Other pro­
+visions of the State Administrative Procedure Act relating to the 
+adoption and promulgation of regulations may be found in Chapter 30A 
+of the Massachusetts General Laws.
+There shall be published in the Massachusetts Register the 
+following documents: (1) executive orders, except those 
+not having general applicability and legal effect or effective 
+only against state agencies or employees thereof; (2) all 
+regulations filed in accordance with section five; (3) all 
+notices filed in accordance with sections two and three, 
+except that the secretary may summarize the content of any 
+notice filed; provided, however, that He may indicate that 
+the full text of the notice may be inspected and copied in 
+the .office of the state secretary during business hours; 
+and (4) any other item or portion thereof which the state 
+secretary deems to be of sufficient public interest.
+The publication in the Massachusetts Register of a document 
+creates a rebuttable presumption (1) that it was duly 
+issued, prescribed, or promulgated; (2) that all the 
+requirements of this chapter and regulations prescribed 
+under it relative to the document have been complied with; 
+and (3) that the text of the regulations as published in the 
+Massachusetts Register is a true copy of -the attested regu­
+lation as filed by the agency.
+The contents of the Massachusetts Register shall be judi­
+cially noticed and, without prejudice to any other mode of 
+citation, may be cited by volume and page number.
+(M .G.L. c. 30A, s. 6)
+#73A
+1  —
+THE COMMONWEALTH OF MASSACHUSETTS 
+OFFICE OF THE SECRETARY OF STATE
+NOTICE OF CORRECTION
+-REGULATION CHAPTER NUMBER & HEADING^ 104 CMR 3.00: MENTAL HEALTH
+RESTRAINT AND SECLUSION
+NAME OF REGULATORY AGENCY:. DEPARTMENT OF MENTAL HEALTH
+NATURE OF CORRECTION:
+104 CMR 3.12(3)(e)3.b. is corrected to delete the word "not" from the 
+fourth sentence so that the sentence reads as follows:
+Such isolation does exist, for example, when the room opens to 
+a corridor (i) that is set off from the main corridor or activity 
+center of the ward (ii) from which other patients are excluded, and- 
+(iii) to which staff would come only for the purpose of making 
+periodic checks on the condition of the patient in the room).
+i\ i l i  U h CC?Y ATTEST
 MICHAEL JOSEPH CONNOLLY 
 SECRETARY OF STATE
-[DATE A'.-rV/f TTLERK
-4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: P o l i c y  and Procedure  Uni
-Address. 180 Trenont St., Boston, MA 02111__________.___  Telephone 574-0403
-5. ST ATU ATORY AUTHORITY: _ Ponp^al 1 aws f I P s .  IQ--------
-The Regulations Division will complete the following 6. and 1.
-6. PUBLICATION: Massachusetts Register Number----Snnnl pmenr̂ l 497 -Dal;e----12̂ —---------------
-Code of Massachusetts Regulation Volume-------- 1— Page -------- ------------------
-7. EFFECTIVE DATE: _____12/<̂ 5 ------------------------------------------------------
-8 -
-period, or a statement of no fiscal effect.
-NONE
-' 1 0 1
-106 CMR: 361.600 and 361.610 are amended 
-by striking and inserting the
-following in their place.
-verification
-«-o n-f third nartv inf-ormation or documentation
-sri’r.s.-ss“ “
-bility factor.
-(A) Gross Countable Income
-The amount of the household's gross countable month!y income, as
-- isss ’SiS.’" ’.!? r , r r ^ % 7 v n «br.-
-I°bie Sn lilyInfoie b a » d  on. the best available information.
-provide^by'the'household is ¡¡¡¡SSSabll*(sle^Seciion 361.520).
-(B) Alien Status
-Household member(s) identified.as aliens on the application shall 
-Corifv their alien status prior to initial certification in 
-accordance with Section 362.240. The eligibility of aliens is 
-described in Section 362.220.
-(C) Utility Expenses
-Households must be informed of (1) the " y ^ " 9
-the standard utility allowance or the actual utilitythI utilUy 
-and ( ?) the twelve (12) month change restriction on the utility .
-and benefit level.
-s1 = + Qd  z-sThi«s; r:ecalculation is not considered a cnange in utility 
-allowance*sinc^the household claimed actual expenses at initial 
-certification.
-¡ y i f t r a n o r c e ' r h l r p ^ r r n i l ^ h S i r e h S l d - r r r s h a i i h r S o u s e i o l d
-moves.
-' 1 0 2  ■
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-irans. Dy 751 FOOD STAMP PROGRAM 
-THE APPLICATION PROCESS Chapter 361 
-Paae 361.610
-(D) Medical Expenses
-The amount of allowable medical expenses, Including the amount of 
-reimbursement (e.g., by a third party insurer) .shall be verified 
-Drior to initial certification if their use would result in a 
-deduction. Other factors related to the medical expenses, such 
-as the type of service provided or the eligibility of the per 
-incurring'the cost, shall be verified only if ^  i n f o r M ^ o n  
-provided by the household is questionable (see Section 361.620).
-(E) Liquid Assets
-The current value of the household's countable liquid assets, as 
-defined in Section 363.100, shall be verified prior to cer­
-tification.
-(F) - Social Security Numbers
-The Social Security number (SSN) or the application for an SSN 
-shall be verified in accordance with subsections 362.500(A) o 
-(B) prior to initial certification.
-If the household has verified the household member's application 
-for an SSN and ninety (90) days have elapsed from the date of 
-application for the Food Stamp Program, the household member s 
-ineligible and shall b^>considered a disqualified non-household 
-membe? in accordance with Section 365.520 unless his or 
-has been verified in accordance with Section 362.500(A).
-(G) Identity
-The identity of the applicant and any authorized representative 
-IpplyinS in behalf of the housiKold shall be verified prior to 
-?Sitill certification. Identity may be verified through documen- 
-tary evidence that is readily available to the applicant or 
-representative. Examples of acceptable documentary evidence 
-which the applicant may provide include, but are 
-— a driver's license; a work or school ID, an ID for healtn De 
-m s  or for another assistance or social Any
-voter registration card; wage stubs or a birth certificate. y 
-documents which reasonably establish identity must be accented, 
-and no requirement for a specific type of document may be 
-imposed. In the absence of documentary evidence, identity shal 
-be verified by collateral contact in accordance with Section
-361.640.
-(H) Residency
-Residency shall be verified prior to initial certification excep 
-in unusual cases (such as some migrant farmworker households or 
-households that have just arrived in the state) where verifica­
-tion of residency cannot reasonably be accomplished. To tne 
-l l t l n V possible,' documents used to verify rent or mortgage
-103
-payments, utilities or identity shall be used to verify resi­
-dency If such documentation does not verify residency, the 
-Department shall use any documents, collateral contact or home 
-Visits in accordance with Section 361.640 that reasonably 
-establish the applicant's residency. No requirement for a specifi 
-type of verification may be imposed, and no durational residency 
-requirement shall be established. The worker shall no t J i mit 
-verifications to a single document and must assist the household 
-in obtaining verification, when necessary, as discussed in 
-Section 361.650.
-Other Eligibility Factors
-Ail other eligibility factors, financial or nonfinancial, shall 
-be verified prior to initial certification when the information 
-•provided by the applicant is questionable and affects the house­
-hold's eligibility or benefit level. Other eligibility factors 
-include loans, household composition, citizenship, st“*;nt el la ­
-bility,-circumstances relative to work registration, and certain
-deductible expenses.
-1 0 4
-361.640 is amended by striking and inserting the following in its 
-106 CMR:
-pi ace.
-361.640: Sources of Verification
-must be documented in the case record.
-(A) Documentary Evidence.
-Workers shall use documentary evidence as the primary source of 
-verification for all items except household size which may be 
-verified by collateral contact. Documentary evidence consists o 
-a written confirmation of a Household's circumstances. Examples 
-of documentary evidence shall include: wage stubs, SOX data, 
-utility bills. Although documentary evidence shall be the P 
-mary source of verification, acceptable verification shall not be 
-limited to any sinqle type of document and may be obtained 
-throuah the hJuseho d or other source. Workers shall use an 
-aUer?Ste source^of verification such as a collateral contact or 
-home visit when documentary evidence cannot be obtained or is 
-insufficient to make a firm determination of eligibility or bene­
-fit level.
-When-the verification is an original document, a photocopy of the 
-T J 'A  - s t  be mede. if possible. " ,
-Dhotocopying of a document and a copy is not available, e 
-Sorkei must record the source and date of the document. The 
-household must be permitted to keep the original document.
-(B) Collateral Contact.
-A collateral contact is a verbal confirmation of a household's 
-circumstances by a person outside of the household. The collat­
-eral contact may be made either in person or over the telephone. 
-The acceptability of a collateral contact shall not be restricted 
-to a particular individual but may be anyone who can be expected 
-to provide accurate third party verification of the household's 
-statements. Examples of acceptable collateral contacts are 
-employers, landlords, social service agencies, migrant service 
-agencies, and neighbors of the household. The worker shall rely 
-on the household to provide the name of any collateral contact. 
-The household may.request assistance in designating a collateral 
-contact. The worker is responsible for obtaining verification 
-from acceptable collateral contacts and is not required to use a 
-collateral contact designated by the household if it cannot be 
-expected to provide accurate third party verification. When the 
-collateral contact is unacceptable, the worker shall either ask 
-the household to designate another collateral contact or substi­
-tute a home visit.
-Note: SDX documents are not considered collateral contacts and 
-therefore need not be designated by the household.
-(C) Home Visit.
-Home visits shall be used as verification only if documentary 
-evidence cannot be obtained or is insufficient to make a aetermina 
-tion of eligibility or benefit level, and the visit is scheduled
-ip arl\/ an ro wi + H tho hmicohnIH
-105
-106 CMR: 361.920 is amended by striking (C) and inserting the following 
-in its place.
-(C) In cases where verification is incomplete, the worker must have 
-provided assistance when required in Section 361.650 and allowed 
-the household sufficient time to provide the missing verifica­
-tion. Assistance includes informing the household of all the 
-verifications required as well as the alternative forms of veri­
-fication accepted and assisting the household in obtaining these 
-verifications. Sufficient time is at least ten (10) days from 
-the date of the initial request for the particular verification 
-that was missing.
-" 1 0 6
-106 CMR: 361.9.50 is amended by striking and inserting the following in its 
-pi ace.
-361.950: Notice of Denial to Ineligible Households
-If the household is found ineligible during the second thirty (3°) 
-day period, the worker shall send a Notice of Denial to the house- 
-hold If the denial is a result of lack of verification(s) needed to 
-make"a determination of eligibility, the written notice sha inform 
-the household of their right to reapply at any time and shall also 
-contain a statement advising the household of the missing veri,ica- 
-tion(s) and to contact the worker for assistance.
-Regulatory Authority: General Laws C. 18, s. 10
-107
-nr
-REGULATION FILING an d  pu b lic a tio n
-' Th is  S t a t e  L e t t e r  t r an sm it s  changes to the__Food Stamp Program V e r i f i c a t i o n  p r o c e s s .  
-—  _ ...... |~a ~TRUE CO PY A T T ES  t
-j ; - < c L v ^
-4 ^
-MICHAEL JO S E P H  C O N N O L L v 
+ÌJATE/4
+AGENCY CONTACT FOR ADDITIONAL INFORMATION Richard Ames
+AddrSSS : 160 North Washington._St. Boston. Ma Phone: 727-8611
+ORIGINAL PUBLICATION REFERENCE: Register Issue: 487.When Published: 9/26_/85_
+2 #1504A
+THE COMMONWEALTH OF MASSACHUSETTS 
+OFFICE OF THE SECRETARY OF STATE
+NOTICE OF CORRECTION
+1. REGULATION CHAPTER NUMBER & HEADING: 106 CMR 410.000: 
+MEDICAL ASSISTANCE PROGRAM; OUTPATIENT HOSPITAL SERVICES
+2. NAME OF REGULATORY AGENCY: Department of Public Welfare
+3. NATURE OF CORRECTION:
+<*> Section 410.401: In the first sentence, change "establishes" to "establish".
+Section 410.402: In (C), second sentence, change "selfcare" to "self-care".
+Section 410.404: In the title of (B), delete the two hyphens in "Out-of-State.". 
+Section 410.404: In (B)(1)(b), indent the last two lines three more spaces. 
+Section 410.406: Insert a period at the end of (D)(3).
+Section 410.408: In (B), delete the period between "authorized" and "service".
+Section 410.442: In (A), underline "Home Health Agency Manual".
+A TRUE COPY ATTEST
+M IC H A E L  J O S E P H  C O N N O L L Y  
 SECRETARY OF STATE
-DATE-v AVrCLESXJ<JlL_____ Policy and Procedure Unit
-4. A G E N C Y  C O N T A C T
-Address; IRQ Trenont St., Boston, MA 02111_---------- Telephone -----^74-0401
-5. STATUATORY AUTHORITY: ----- firiririyMl 1 flWc r 1 B T ..ID---------------------
-The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: Massachusetts Register N, ,  umLb er----S-u-p--p-l-e--m--e n t a l  4 9 7  -Date 1 2 / 5 / 8 5 _______________
-Code of Massachusetts Regulation Volume----- 1------ Page ------- —----------------
-7. EFFECTIVE DATE: ------------------------ ------------------- ’
-8' P - ™  iorthetat
-period, or a statement of no fiscal effect.
-NCIMF
-10S
-106 CMR: 362.120 is amended by striking and inserting the following in 
-its place.
-362.120: Verification of Residency
-Residency shall be verified prior to initial certification except 
-in unusual cases (such as some migrant farmworker households or house­
-holds that have just arrived in the state) where verification of resi­
-dency cannot reasonably be accomplished. To the extent possible, 
-documents used to verify rent or mortgage payments, utilities, or 
-identity shall be used to verify residency. If such documentation 
-does not verify residency, the Department shall use any documents, 
-collateral contact or home visit in accordance with Section 361.640 
-that reasonably establish the applicant's residency. No requirement 
-for a specific type of verification may be imposed, and no durational 
-residency requirement shall be established. The worker shall not 
-limit verifications to a single document and must assist the household 
-in obtaining verification, when necessary, as discussed in Section 
-361.650.
-a
-109
-106 CMR: 362.210 is amended by striking (B) and inserting the following 
-as (B) of 362.210.
-(B) Acceptable Forms of Verification
-Acceptable forms of verification of citizenship include:
-(1) birth certificates;
-(2) baptismal record;
-(3) United States passport;
-(4) hospital birth record;
-(5) voter registration;
-(6) naturalization certificates;
-(7) U.S. Citizen Identity Card 
-(INS form 1-179);
-a (8) U.S. Citizen Resident's Card 
-(INS Form 1-197); or
-(9) court records that specifically state the citizenship of the 
-individual.
-Participation in the AFDC program shall also be considered accept­
-able verification if verification of citizenship was obtained for 
-that program. If the above forms of verification cannot be 
-obtained and the household can provide a reasonable explanation as 
-to why verification is not available, the worker shall accept a 
-signed statement from someone who is a U.S. citizen which 
-declares, under penalty of perjury, that the household member in 
-question is a U.S. citizen. The signed statement shall contain a 
-warning of the penalties for helping someone commit fraud.
-n o
-106 CMR- Chapter 362 is further amended by striking 362.230, 362.240, and 362.26o 
-and renumbering 362.270 as 362.280. The following is to be inserted 
-as 362.230, 362.240, 362.250, 362.260, and 362.270.
-362.230: Definitions
-(A) Immi grant
-These individuals are aliens lawfully admitted for permanent 
-residence as an immigrant under Sections 101(a)(15) and 
-101(a)(20) of the INA.
-(B) Permanent Residents Under Color of Law - Continuous Residence
-These individuals are aliens who entered the United States prior 
-to June 30, 1948, or some later date as required by law; have 
-continuously maintained residency in the United States since 
-then; are not ineligible for citizenship; and are considered to 
-be lawfully admitted for permanent residency at the discretion of 
-the Attorney General under Section 249 of the Immigration and 
-Nationality Act.
-(C) Permanent Residents Under Color of Law - Other than 
-Continuous Resiaence
-These individuals are aliens for whom indefinite deportation has 
-been withheld by the Attorney General under Section 243 of the 
-INA because in the judgment of the Attorney General the alien 
-would otherwise be subject to .persecution on account of race, 
-religion or political opinion.
-(D) Refugees - Entry On or Before April 1, 1980
-These individuals are aliens who qualified for conditional enury 
-on or before April 1, 1980, under Section 203(a)(7) of the INA.
-(£) Refugees - Entry After March 31, 1980
-These individuals are aliens who qualified for entry after March 
-31, 1980, because of persecution or fear of persecution on 
-account of race, religion or political opinion unaer Section 207 
-(formerly 203(a)(7) of the INA.
-(F) Asylees
-These individuals are aliens who have been granted asylum througn 
-an exercise of discretion by the Attorney General unoer Section 
-208 of the INA.
-(G) Parolees
-These individuals are aliens lawfully present in the United 
-States at the discretion of the Attorney General for emergent 
-reasons deemed in the public interest under Section 212(d)(5) of 
-the INA.
-l i  1
-FOOD STAMP PROGRAM 
-mîinFTNANfTAl ELIGIBILITY STANDARDS
-Verification of Alien Status 
-The status of an alien must be verified.
-(A-) The status of a person lawfully admitted for permanent residence 
-is verified by:
-(1) An "Alien Registration Receipt Card", commonly referred to as 
-a "Green Card“ (INS Form 1-151 or INS Form I-5d 1 (Blue 
-printing superimposed over a white background));
-(2) A "Re-entry Permit" used for travel purposes by persons who 
-have been issued the INS—1-151 or the INS—I-551;
-(3) An INS Form 1-181-B with the following annotation:
-"Processed for 1-551, Temporary Evidence of Lawful Admission 
-for Permanent Residence";
-(4) Offical documentation (including a receipt showing a requesu 
-for replacement) from INS verifying that the alien has 
-applied for a replacement 1-151 or 1-551 in the event ot loss
-or theft; or
-(5) Any other official documentation from INS that indicates 
-permanent residence status.
-(B) The status of a.person permanently residing under color of law 
-can be verified by producing an Arrival Departure Record (Form 
-T-94) with one of the following notations:
-(1) "Refuaee-Conditional Entry" (pursuant to Section 203(a) (7) 
-of the Immigration and Nationality Act (INA);
-(2) "Refugee-Paroled" (pursuant to Section 207 (c) of the INA, in  
-effect after March 31, 1980);
-(3) "Paroled-For Indefinite Period" (pursuant to Section 212(d) 
-(5) of the INA (A Form 1-94 endorsed to show parole for a 
-specified period is not acceptable with the sole exception or 
-those individuals indicated in (e., f., g., and (3)d. below);
-(4) "Political Asylum Granted" (pursuant to Section 208 of -he 
-INA);
-(5) "Cuban/Haitian Entrant (status pending) or the initials "COE 
-or the words "Outstanding Order of Exclusion";
-(5) "Citizen of Cuba" either entered in USA or paroled after 
-April 20, 1980; or
-(7) "Citizen of Haiti" granted "Voluntary Departure" status or 
-paroled. (Tms person must have been in INS proceedings as
-of June 19, 1980. )
-(1) An "Alien Registration Receipt Card" (INS-I-151), co y 
-referred to as a "Green Card" or INS Form 1-551 (Blue 
-printing superimposed over a white background);
-(2) A “Re-entry Permit" used for travel purposes by persons who 
-have been issued the INS-I-151 or the INS-I-551;
-m  An INS Form I-181-B with the following annotation:
-(3) "Processed”for 1-551, Temporary Evidence of Lawful Admission 
-for Permanent Residence";
-(D) Additional verifications of the status of a person permanently 
-residing under color of law include but are not limited to the
-following:
-(1) Documentation from INS (including a receipt showing a request 
-for replacement) verifying that the alien has applied for 
-replacement 1-94 in the event of loss or thef.;
-(2) Documentation from INS verifying a grant of.indefinite volun­
-tary departure or an indefinite stay of deportation,
-(3) Documentation of continuous residence since June 30», 1948 
-such as rent receipts, library cards, bank accounts, _ 
-insurance policies, church membership, or affidavit of a 
-third person; or
-(4) Documentation from INS indicating it is not currently con­
-templating enforcement of deportation proceedings against the 
-persons listed below:
-° An alien whose non-immigrant visa has expired;
-° An undocumented alien who has notified INS of his/her 
-presence;
-° An alien who has a pending request with INS for indefinite 
-voluntary departure, deferred action status or stay o. 
-dpoortation:
-o A non-Cuban/Haitian entrant whose 1-94 is endorsed to show 
-parole for a specified period;
-° A Cuban/Haitian entrant who entered the USA prior to 
-10/10/80; or
-• An individual who has filed an application for political asy 
-1 urn that is currently pending with INS or an Immigration 
-Judge•
-If the alien cannot provide one (1) of the verifications in
-(A), (B), (C), or (D) of this section the provision of Section 
-3621260 shall apply.
-(A) Requirements
-A person with at least 50 per centum of Indian blood who was born 
-in Canada and who has maintained residence in the United States 
-since his or her entry must be regarded as having been lawfully 
-admitted for permanent residence.
-Persons with less than 50 per centum of Indian blood must satisfy 
-the requirements of Section 352.220: A1iens.
-(B) Verifications
-This status must be verified. Canadian-born Indian status is 
-verified by one of the following:
-(1) A "band card" issued by the band council of a Canadian 
-Indian reserve;
-(2) Birth or baptism records;
-(3) A provincial Union of Indians card (such as a Union of Nova 
-Scotia Indians, card); or
-' (4) An affidavit 'from a tribal official or other person
-knowledgeable about the applicant's or recipient s family 
-ancestry.
-362.260: Lawfully Admitted Ineligible Aliens
-Lawfully admitted ineligible aliens include: al''en yisi uors, 
-tourists, diplomats, and students who enter the United Spates tem­
-porarily with no intention of abandoning their residence in a ,oreign
-country.
-An INS Form 1-94 annotated with the letters "A" through "L" shall 
-be considered verification that an alien who has been legally aamlw.ed 
-to the United States is in an ineligible alien classification unless 
-the alien can provide other documentation from INS that indicates - a. 
-the alien is eligible.
-362.270: Provisions for Certain Aliens who Cannot Verify an Eligible Alien 
-Classifi cation
-(A) When aliens described in Section 362.230, subsections (A) through 
-(G) have presented Immigration and Naturalization Service (INS) 
-Form 1-94 without the required annotations the following provi­
-sions shall apply:
-(1) The Department must inform the alien that classification 
-under Section 203(a)(7), 207, 208, 212(d)(5), or 243(h) of 
-the Immi or at ion and Nationality Act shall result in e ^ S ^ l e  
-status and that the alien may be eligible i* acceptable veri-
-fication is obtained.
-m
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-a. The alien must submit to INS Form G-641, "Application 
-for Verification of Information and Naturalization 
-Service Records."
-Form G-641 shall be verification of eligible alien 
-classification if it is annotated by an INS represen­
-tative that the alien was lawfully admitted for permanent 
-residence or for parole for humanitarian reasons.
-b. The alien must give the Department written consent to 
-.contact INS to obtain clarification of the alien s sta
-tus.
-If neither of the above conditions are met, the 
-household shall be given the option of withdrawing its 
-application or participating without the alien.
-When aliens described in Section 362.2Î0 subsections (A) through 
-( B )
-(G), present no Form 1-94 nor any other verification of an eli- 
-gible alien status the following provisions shall apply:
-The Department shall accept other INS documentation or corro­
-( 1 ) boration that the alien is classified under sections 
-101(a)(15), 101(a)(20), 203(a)(7), 207, 208, 212(d)(5), 24., 
-or 249 of the Immigration and Nationality Act; or otner 
-conclusive evidence such as a court_order stating that depor­
-tation has been withheld under section 243(h) of the Acu.
-2 The Department shall make no'efforts to obtain verification ( ) of alien classification when the alien or the household indi­
-cates inability or unwillingness to do so.
-(3) The Department has no responsibility to offer to contact INS 
-on the alien's behalf. Written consent of the alien is 
-required for the Department to contact INS.
-(4) If the alien or household requests that the Department con­
-tact INS and the Department agrees, written consent of the 
-alien is required from the alien for the Department to do so.
-106 CMR: 362.320 is amended by striking and inserting the following in its place
-362.320: Method of Registration
-The worker shall complete the work registration section on a form 
-prescribed by the Department for a household member who is required to 
-register for work. A copy of the form is retained in the case record.
-' 115
-106 CMR: 362.500 is amended by striking and inserting the following in 
-its place.
-362.500: Social Security Numbers
-A household not receiving expedited service must meet the Social 
-Security number (SSN) requirements of either verifying or applying for 
-an SSN, for each member prior to, initial certification. A household 
-receiving expedited service in accordance with Sections 365.800 
-through 365.830 must meet these requirements before its next issuance. 
-Prior to recertification, whether expedited or not, the Social 
-Security number(s) must be verified in accordance with either (A) or 
-(B) below. The application for a Social Security number must be 
-verified prior to initial certification, however the receipt of the 
-SSN does not have to be verified prior to initial certification.
-Each household member not meeting the SSN requirements shall be 
-considered a disqualified non-household member in accordance with 
-Section 365.520. An otherwise eligible non-household member, 
-disqualified for failing to meet the SSN. requirements, becomes eli­
-gible .upon meeting the requirements.
-If a household member has more than one (1) SSN, all of his or her 
-SSN1s must be provided.
-A verified SSN .shall be reverified if the identity of the indivi­
-dual or the SSN becomes questionable.
-(A) Verification of Social Security Number
-The Department worker or household must verify the SSN of each
-household member by providing one (1) of the following:
-1. any document issued by the SSA, including Bendex and S^-a^e 
-Data Exchange Information, that verifies the SSN;
-2. a copy of the Accretion Report verifying the automatic accre­
-tion of the SSN.
-3. the Social Security card issued by the Social Security 
-Administration (SSA);
-4. any official correspondence (e.g., from a government agency 
-such as the Division of Employment Security (DES), Veterans 
-Administration (VA), etc.) or any correspondence from the SSA 
-that contains the individual's SSN;
-5. any check issued by the SSA (with Suffix A), VA, DES or other 
-Governmental agency that contains the individual's SSN;
-An SSN verified for another Department program shall be con­
-sidered verified for the Food Stamp Program.
-± 1 6
-__________________106 CMR: DEPARTMENT OF PUBLIC WELFARE____________________________
-Trans, by S.L. 751
-FOOD STAMP PROGRAM
-NON-FINANCIAl ELIGIBILITY STANDARDS Chapter 362
-Rev. 11/85____________________________________________ (2 of 2) Pane 362.500
-(B) Application for a Social Security Number
-For each household member for whom the household has not verified 
-the SSN in accordance with (A) above, the household must verify 
-application for an SSN. Not having verified an SSN in accordance 
-with (A) above, could have occurred because the household member 
-does not have an SSN or because a household member having a 
-number cannot provide any of the documents required by (A) 
-above, to verify the number.
-If the household must apply for an SSN for a household member, 
-the worker shall complete an ENUM-2 (a referral form to the 
-Social Security Administration (SSA)) for each such member. In 
-addition, the worker must inform the household where to apply; 
-that the household should take the ENUM-2 to SSA; and that the 
-SSA may require verification of identity, age, citizenship, or 
-alien status.
-If the application for an SSN has been verified, the household 
-members shall be allowed to participate for ninety (90) days from 
-the date of application for the Food Stamp Program while awaiting 
-verification of the SSN. If the SSN has- not been verified at the 
-end of this period, the member is ineligible and shall be con­
-sidered a disqualified non-household member in accordance with 
-Section 365.520.
-Verification of an application for a SSN shall be any of the 
-following:
-(1) the signature of an SSA employee on the ENUM-2 form;
-(2) documents described in (A), above, supplied by the 
-household;
-(3) Form 5028 from SSA; or
-(4) any other communication, written or oral, from an SSA office 
-verifying that an application has been made or that every 
-effort to supply SSA with the necessary information has been 
-made.
-Regulatory Authority: General Laws C. 18, s. 10
-n -  U L i i 2  ^ i J i r n r — izzLlztr m ^ 0 2 S 5 2 S r n 2 S 2 - 1 5 3 3
-i -v *v c
-> !  ~| -s, I/O i. /
-' s \ '  L m >S5ir,
-?-*/ / =: ICTTU =  S f e b
-__ / s> r
-Z ' i '* 1 /  -/
-^  \  /,.f
+DATE j
+4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Policy and Procedure Unit__________
+Address: 600 Washington Street. Boston. MA 02111 Phone: 727-6136______
+5. ORIGINAL PUBLICATION REFERENCE: Register Issue: 488 When Published: 10/3/85
+1 REGULATION CHAPTER. NUMBER AND HEADING: 108 CMR 3.00 Benefits Eligibility
+2. NAME OF AGENCY: Office of the Commi^inTipr nf veterans' Services_______________
+2. READABLE LANGUAGE SUMMARY: State the gensE purposes -and requirements of this regulation 
+as "weil as the persons, organizations ana businesses affeg jc.
+(3.06) This regulation clarifies the definition of voluntary idleness and 
+continuous vicious habits. It also introduces a uniform Notice of 
+Intent Form which allows an applicant fourteen (14) days to comply 
+prior to suspension of benefits.
+4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Walter J. Ryan, Chief Authorizes
+Address“ 100 Cambridge St., Boston, MA 02202________Telephone 727-3585___________
+5. STATUTORY AUTHORITY: - Chapter l 15, M:G-L- as amended-----------------------------------------_
+The Regulations Division will complete the following 5. and 7.
+497 12/6/85
+6. PUBLICATION: Massachusetts Register Number--------- ------ Date
+Code of Massachusetts Regulation Volume _ Page
+7. EFFECTIVE DATE: ___________ npremher 6, 1985----------- - ---------------------------
+8. n o r  AT FTT'PT’PT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that
+on the public and private sector, for the first and second year, and a projection over the first five-year 
+period, or a statement of nofiscal effect; ¿s not pOSSibie to project the estimated fiscal
+effect these regulation changes would make.
+I ' l l
+4
+108 CMR: DEPARTMENT OF VETERA N 'S  S E R V IC ES
+108 CMR 3.00: b e n e f i t s  e l i g i b i l i t y
+108 CMR 3.06(2) (b) is amended to read as follows:
+(b) A Veteran or the dependents of a veteran whose voluntary  
+idleness or continuous vicious habits have produced the need for 
+benefits.
+If all the circumstances of the cases including age, physical 
+condition, sk ills , length of time unemployed, economic conditions, 
+e tc . ,  indicate that the applicant has not made, or is not making a 
+sincere good faith effort to obtain any type of employment of which he 
+is reasonably suited, based on his sk ills , training, physical 
+condition, and present circumstances. The local veterans agent may 
+determine that the applicant is voluntarily idle. Such determination 
+shall be subject to the approval of the District Authorizing Agent.
+In addition, the applicant has the right to appeal and request a 
+hearing before the Administrative Magistrate.
+However, where the case is to be suspended or terminated because 
+of voluntary idleness or continuous vicious fwabits, the Veterans' 
+Agent shall send a Notice of Intent to the applicant at least fourteen 
+(14) days before the issuance of a Notice of Action. The Notice of 
+Intent shall be on a form prescribed by the Commissioner, and shall 
+set forth the reasons for the intended action.
+This notice shall set forth the specific work search activities in 
+which the applicant has been failing to engage and that continued 
+failure to engage in such activities will result in the termination of 
+Veterans' Benefits. If the veterans work search continues to be 
+inadequate, the Veterans' Agent shall send a Notice of Action in 
+accordance with 108 CMR 8.02.
+108 CMR 3.06(2) (d) is repealed and Reserved for future use.
+REG U LA TO RY AUTH O RITY
+108 CMR 3.00: M .G .L .  c. 115.
+1
 REGULATION FILING AND PUBLICATION
-r ... TI0N CHAPTER NUMBER AND HEADING: 106 CMRj— 363,050, 363 O00 3 ^  1 OP—
-363.115, 363.120, 363.125, 363.130, 363.140 363.150,^363.160, 363;170,.363.180,
-D 770. anH 3fi3 730 - Food Stamp Program - ■ i h r u p i?.. - .. v s v
-(S.L. 751)
-2. name of agency": _______P*PfrtfflRnt of Puttie Welf.ar£------------------------------------------
-:3. READABLE LANGUAGE SUMMARY: State the generaipurposes and requirements ol this regulation 
-as well as the persons, organizations and businesses affected.
-This State Letter transmits changes in the Food Stamp Program Verification process.
-r A TRUE COPY ATTES'
-? '  0  J
-MICHAEL JOSEPH CCNNOLLV 
-I; SECRETARY OF ST FE
-4. A G E N C Y  C O N T A C T  F O R  A D D TboTFAL.ÌNF:QR M A T I O N :r-/;, Policy and Prqcegure Uni t
-Address: 180 Tremont St., Bost
-1 on, MA “ “0 2111 ‘ Telephone 574-0403
-5. STATUATORY AUTHORITY: _ (torio*-?! I awg C IP s  10
-The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: Massachusetts Register Number S u p p l e m e n t a l  4 9 7--- Date 12/5/35------------------
-Code of Massachusetts Regulation Volume-------------- Tag« ------- --------------------
-7. EFFECTIVE DATE: ____________12/9/85_-------------------------------------------
-8- FISCAL EFFECT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that 
-„  thtpublic nSJ.pTr«. «tor, (or the ft* and second veer, and a project™ over the ft* (.ve-vear 
-period, or a statement of no fiscal effecti
-NONE
-106 CMR: Chapter 363, Section 363.050 through 363.150 are amended by striking 
-in replacing them with the following Section 363.000 through 363.150.
-363.000: Introduction
-A food stamp household shall meet doth income 
-criteria to participate in the Food Stamp Program. This chapter ide 
-tifies1the income and assets that must he counted in making a deter- 
-minatien of eligibility as »ell as those that are noncountable.
-363.100: Assets
-Aqspts are items of value that may be converted into cash. All of 
-the household's assets shall be counted in making a determination of 
-eligibility unless specifically exempted by Section 363.140.
-Liouid assets include, but are not limited to, cash on hand, bank 
-deposits securities, lump sum payments and IRA's and certain keog 
-plaSl. Thlcurrent Calue of all countable liquid assets shall be
-verified.
-Non-liquid assets are those that are not readily convertible to 
-ra5u These include land and buildings, licensed and unlicensed 
-« M c l a l  and a£y other* property. The countable value of a noh-HQuid 
-asset except for certain icensed vehicles, shall be its equ y . 
-value! An asset's equity value is its fair market value less any
-encumbrances.
-The equity value of non-liquid assets shall be verified" when infor­
-mation provided by househol-d members is inconsistent with statements 
-m f d a S y i S d  household, with information on the current or previous 
-applications, or with information known to the worker.
-The primary source of verification of all assets shall be documen­
-tary evidence. An alternate source of verification such as a coll at 
-iral contact or home visit shall be used in accordance with Section 
-361.640 when documentary evidence is unavailable.
-363.110: Asset Eligibility Limits
-The total value of countable liquid and non-liquid assets owned by 
-a household shall not exceed the following:
-(A) S3000 for a household with two or more memDers, at least one or 
-whom is age 60 or over.
-(B) $1500 for all other households, including all one-member house­
-holds.
-The asset eligibility standards of this section shall be applied to 
-both PA and NPA households, except the asset eligibility jmns or 
-households in which al_l_ members receive AFDC benefits shall be de^er 
-mined in accordance with Section 363.115.
-At the time of application, the household shall report all assets 
-owned or anticipated to be received during the certification period. 
-All assets shall be documented on the application in sufficient detail 
-to allow a determination of equity value to be made.
-1J 9
-106 CMR: DEPARTMENT OF PUBLIC WELFARE_
-751 FOOD STAMP PROGRAM
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363 
-Paae 363.I15
-4+ tho timp of the interview, the household shall report any 
-c h a f g e f t n ' S / J  S S t  ^ve.occurred since th. ;gl
-to determine if the h o u s e h o l d  count- 
-able assets are within eligibility standards.
-i. nco^me' SdoSes I nootl 'e.xSceSea  Iisne?  ”srruossjr l“n d en li. Vin1c1ovS ee atisfv the "adsseat reeli-s
-of the Food Stamp program shall automatically satis y
-gibility criteria for Food Stamps.
-363.120: Jointly Owned Assets
-a s t  f f i,irtW S t,-5,iS2£15hll1ie2 S.“ |X nt
-finmtinn nf the asset the value of that portion shall be
-aqreement of a joint owner Who.refuses to comply. For purposes 
-nf this section ineligible aliens or disqualified individuals 
-residing with the household shall be considered household members.
-(B) Jointly owned assets shall be considered inaccessible to persons, 
-residing in shelters -for battered women and children, as 
-in Section 365.550, if’:
-(1) the assets are jointly owned by such persons and by members 
-of their former household; and
-(2) the person's access to the value of the asset is dependent 
-(2) tK  agreement of a joint owner who still resides in the
-former household.
-5 \ ^ 0
-106 CMR: DEPARTMENT QF PUBLIC WELFARE
-Trans. Dy b.L. T5T
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363 
-Rev. 11/85 _____________ ___________________ (I of 10)
-Paae 363.130
-363.130: Countable Assets
-Countable assets are all those that must be included in determining 
-the total value of the household's assets. If an asset is jointly 
-owned, the value available to the household shall be determined in 
-accordance with Section 363.120. Assets shall be distinguished from 
-income as defined in Section 363.200.
-Assets that shall be counted in the determination of financial eli 
-gibility include, but are not limited to, the following:
-(A) Cash
-(1) Definition
-Cash is currency, checks, or bank drafts in the possession 
-of, or available to, the household.
-(2) Verification
-The amount of cash shall be countable at application, recer­
-tification, and when a change is reported.
-.
-The household member's declaration on the application 
-stating the amount of-cash available to thé household shall, 
-be sufficient evidence*
-(B) Bank Deposits
-(1) Definition
-Bank deposits are deposits in abank, savings and loan 
-institution, credit union, or other financial institution. 
-Bank deposits may be in the form of savings, checking, trust 
-accounts, term certificates, or other types of accounts.
-Funds in a bank account shall be considered available only 
-to the extent that the household has both ownership of and 
-access to the funds.
-(2) Joint Accounts
-If a household member is a co-holder of a joint bank account 
-the entire amount on deposit shall be considered available 
-as an asset unless the applicant or recipient demonstrates 
-otherwise.
-.______ 106 CMR: DEPARTMENT 0F PUBLIC WELFARE
-Trans. Dy ï . l . 75Ï „FO„O„D  STAMP nPoRnOPGORAAMM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363 
-Pa ae 363. 130
-Rev. 11/85 (2 of 10)
-121
-A household member who states that (s)he is not the 
-owner, or is only partial owner, of the funds Shall be 
-required to demonstrate the ownership of the funds. A 
-household member who states that (s)he has no access, 
-or only partial access to the funds, shall be required to 
-demonstrate such lack of access.
-(3) Verification of Access to and Ownership of Bank Deposits
-If lack of either access to or ownership of the funds in the 
-account is verified, the funds shall not be considered 
-available as an asset.
-Verification that a household member lacks access to and 
-ownership of the funds may be demonstrated by the household 
-member having his or her name removed from the account. If 
-the household member cannot remove or chooses not to remove 
-his or her name from the account then lack of either access 
-or ownership must be verified.
-a. Prior to determining lack of ownership, there shall be a 
-determination of whether the household member has access 
-to the account. (See 363.140(F): Inaccessible Assets.).
-'If lack of access is demonstrated, tne tunas are not - 
-available. . *
-If the verification submitted does not demonstrate lack 
-of access, the worker shall proceed to determine 
-ownership.
-b. Verification that the household member lacks ownership 
-of, or has only partial ownership of, the funds in the 
-account shall be demonstrated by at least two (2) of the 
-following:
-1. Documents showing the origin of the funds, who 
-opened the account, or whose money was used to open 
-the account;
-2. Documentation through federal or state ¡.ax records 
-as to which of the joint account holders declares 
-the tax on the interest credited to the account as
-■; ncome ;
-3. Records of who makes deposits and withdrawals and, 
-if appropriate, of how withdrawn funds are spent;
-'4.- Any reasonable evidence of written or oral
-agreements made between the parties listed on the^ 
-account or by someone who established or contributed 
-to the account, with respect to the ownership of the 
-funds in the account;
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S . L . 751
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY-STANDARDS Chapter 363 
-Rev. 11/85 ________ (3 of 10) Paoe 363.130
-5. When the household member states that (s)he does not 
-own the account but is listed as a co-holder solely 
-as a convenience to the other co-holder to conduct 
-bank transactions on his or her behalf, evidence of 
-the age, relationship, physical or mental condition, 
-or place of residence of the co-holder shall be pro­
-vided;
-6. Evidence as to why the household member is listed on 
-the account;
-7. A signed, notarized statement from the household 
-member and from at least one of a) other individuals 
-listed in the joint account or b) a person who 
-established or contributed to the account, stating 
-that the applicant or recipient had no know'edge of 
-the existence of the account; or
-8. If only one (1) of the above is available and if the 
-other individual(s) listed on the account is una­
-vailable or is unable or unwilling to provide a 
-statement, the second proof may be a signed statement 
-from the applicant or recipient attesting under 
-penalties of perjury as to the ownership, of funds in 
-the account.
-A document or piece of evidence submitted to verify a par­
-ticular fact shall not count as more than one verification 
-under the above subsections. However, a document, piece of 
-evidence or a statement may address more than one fact 
-needed for verification.
-If a household member would be required to pay to obtain 
-documents or other verification and no other method of veri­
-fication is available, the Department, if it determines the 
-document is necessary, shall obtain the documents.
-(4) Verification of Account Balances
-Verification of the current balance of each account is man­
-datory prior to initial certification, at recertification, 
-and at times of reported change.
-106 CMR DEPARTMENT 0F PUBLIC WELFARE
-Trans, by S.lT
-FOOD STAMP PROGRAM
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-______  (4 of IQ)______Paae 363. 130
-Rev. 11/85
-123
-The amount on deposit shall be verified by bank books or 
-bank statements that show the bank balance within forty-five 
-(45) days of the date of initial certification or the recer­
-tification date.
-If at recertification the household member declares a 
-balance of twenty five dollars ($25) or less in an account, 
-other than a checking account, verification shall not be 
-required provided a balance of twenty-five dollars ($25) or 
-less was verified for the same account at the last eligibi­
-lity determination and the account balance, in combination 
-with other countable assets, would not affect continued eli­
-gibility. The household's declaration shall be recorded in 
-the case record.
-If lack of either access to, or ownership of, funds in an 
-■ account is verified, the funds shall not be considered a 
-countable asset.
-(C) Securities
-(1) Definition '
-Securities are stocks, bonds, options, futures, contracts, 
-debentures, mutual and money market fund shares, government, 
-bank, corporate or promissory notes, and other financial 
-instruments. Tradeable securities are valued at the most 
-recent closing bid price, and non-tradeable securities are 
-valued at current equity value. A security for which there 
-is no market or which is inaccessible shall be noncountable.
-(2) Veri fication
-Verification of the current value of each security is man­
-datory at application, recertification, and when a change is 
-reported. The number of securities owned shall be substan­
-tiated by the written statement of the household.
-Any one (1) of the following shall be sufficient 
-verification of the value of the security:
-(a) a statement from the individual, corporation, licensed 
-stockbroker, bank, or government agency that issued the 
-security.
-(b) a clipping from a current daily newspaper showing uhe 
-date and closing bid price.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy S.L. / 61
-FOOD STAMP PROGRAM
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-Rev. 11/85___________________________________________(5 of 10)______Page 363.130
-. 1 2 4
-(c) a statement from any bank or other financial services 
-institution able to verify the current value of a par­
-ticular security.
-(d) documentation from a current financial publication.
-A claim that a particular security has no market value shall 
-be verified by one of the verifications listed aDove.
-A claim that a particular security is inaccessible shall be 
-verified by:
-1. a copy of the original legal instrument that established 
-the inaccesibility; or
-2. relevant legal or financial statements that document the 
-inaccessibility of the security, if the original legal 
-instrument is not available.
-(D) Individual Retirement Accounts and Keogh Plans
-(1) Definition
-An Individual Retirement Account (IRA) is a tax deductible 
-savings- program that sets aside money for retirement. Funds 
-in an IRA are counted as an asset in their entirety less the 
-amount of penalty for early withdrawal.
-A Keogh Plan is a retirement plan established by a self- 
-employed individual. A Keogh Plan may be established for the 
-self-employed individual alone or for the self-employed indi­
-vidual and his or her employees. If the Keogh Plan was 
-established for the self-employed individual alone, the funds 
-in the Plan are counted as an asset in their entirety less 
-the amount of penalty for early withdrawal. If the Keogh 
-Plan was established for employees who are not household mem­
-bers as well as for the self-employed individual, the funds 
-are not counted as an asset.
-(2) Veri ficati on
-Verification of the current value of the IRA or Keogh Plan 
-is mandatory prior to initial certification, at recer­
-tification, and when a change is reported.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy S.L. 
-FOOD STAMP PROGRAM
-FINANCIAL ELIGIBILITY STANDARDS ChaDter 363
-Rev. 11/85 _______________________________ (6 of 10)______Paoe 363.130
-' 125
-The amount of the funds available to the household shall be 
-verified by a written statement from the financial institu­
-tion, dated within forty-five (45) days of the application 
-or recertification date.
-(£) Nonrecurring Lump Sum Payments
-(1) Definition
-I
-Money received in the form of a nonrecurring lump sum 
-payment includes, but is not limited to, income tax refunds; 
-rebates or credits; retroactive lump sum Social Security 
-benefits, public assistance, and railroad retirement bene­
-fits; lump sum insurance settlements; and refunds of 
-security deposits on rental property or utilities. These 
-payments shall be counted as an asset in the month received, 
-unless specifically exempt as an asset in Section 363.140.
-When the receipt of the lump sum payment puts ai household's 
-total assets over the asset eligibility limit, the worker 
-shall notify the household and shall allow the household to 
-update its entire asset statement. If the household declines 
-to update the asset information, the worker shall begin 
-action to terminate the household's eligibility in accor­
-dance with Section 366.200.
-(2) Verification
-Lump sum payments shall be verified by one of the following:
-(a) a copy of the benefit or award letter;
-(b) a copy of the check or payment document;
-(c) a written statement from the agency or person making the 
-payment.
-(F) Licensed Vehicles
-(1) Oefi ni ti on
-A licensed vehicle is a vehicle that is currently registered 
-with a municipal, state or federal licensing board. A 
-licensed vehicle is a countable asset unless it is exempted 
-by Section 363.140(C).
-If the vehicle is not exempt, the countable asset value 
-available to the household shall be one (1) of the 
-following:
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE 
-Trans. Dy 5.l 7 751
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 353
-Rev. 11/85 (7 of 10) Pace 363.130
-126
-a. The fair market value over forty-five hundred dollars 
-(S4,500) if the equity value of the vehicle is exempt. 
-The equity value of the following licensed vehicles is
-exempt.
-1. One (1) vehicle per household regardless of use.
-2. A vehicle used to transport a household member (or 
-an ineligible alien or disqualified non-household 
-member whose assets are being considered available 
-to the household) to and from employment, or to and 
-from training or education that is preparatory to 
-employment, or to seek employment in compliance with 
-job search requirements. A vehicle customarily used 
-to commute to and from work shall be covered by this 
-equity exclusion, during temporary periods of 
-unemployment.
-b. The greater of the following two (2) amounts if the 
-equity value is not exempt.
-1. the fair market value over 54,500; or
-2. the equity value of the vehicle.
-(2) Determination of Fair Market Value
-Fair market value is the price for which the vehicle will 
-sell on the open market. Fair market value shall be deter­
-mined by one (1) of the following and in the following 
-order of preference:
-a. The wholesale value (for cars and trucks) and finance 
-value (for recreational vehicles) tables in the most 
-recent vehicle valuation book that is used by the 
-Department; or
-b. the low value in an older car valuation book (for cars 
-and trucks); if the car or truck is too old to be listed 
-in an older car valuation book, it shall be assigned a 
-value of 5250; or
-c. the written appraisal of a licensed automobile dealer 
-who deals with classic, custom made or antique vehicles 
-if the vehicle is considered a classic, custom made, or 
-antique; or
-106 CMR: DEPARTMENT OF PUBLIC WELFARE 
-Trans. by S.L. 751 - -
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-Rev. 11/85 (8 of 10) Paoe 363.130
-d. for recreational vehicles the projected loan value as 
-quoted by a bank or other lending institution; documents 
-showing the value of the vehicle for insurance purposes; 
-or a written estimate of the cash value of the vehicle 
-from a licensed recreational vehicle dealer.
-(3) Determination of Equity Value
-Equity value is determined by subtracting the outstanding 
-balance of any loans, liens or legal encumbrances from the 
-fair market value of the vehicle. The household must be 
-informed in writing of the right to dispute the valuation.
-(4) Verification of Fair Market and Eauity Values
-Fair market and equity values are verified prior to initial 
-certification and/or recertification if the information pro­
-vided by the household is questionable and affects the 
-household's eligibility.
-If the fair market value, in combination with other assets, 
-exceeds the Food Stamp asset limitation, the Department, 
-shall notify the household of the method by which the value 
-was-determined and the procedures to rebut the valuation.
-(5) Optional Equipment
-If a vehicle is specially equipped with apparatus for the 
-handicapped, has low mileage, or has other optional eauip- 
-ment, these factors shall not increase the value of the 
-vehicle.
-(6) Household's Right to Dispute Valuation
-If the household disputes the valuation assigned by the 
-Department, it may rebut the amount by submitting evidence 
-such as the written estimate of a licensed automobile 
-dealer; at least two current newspaper advertisements 
-showing the amount for which like vehicles are being sold; 
-or a more recent and/or different vehicle valuation book.
-(G) Unlicensed Vehicles
-(1) Definition
-An unlicensed vehicle is a vehicle that is not required by 
-law to be registered with a licensing board. It also inclu­
-des vehicles in subsection 363.130(F) that are not 
-registered by the household but that would be required to be 
-registered if currently in use.
-The eouity value of an unlicensed vehicle is a countable 
-asset unless exempted by subsection 363.140(D).
-? 2 R
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE______________ ____________
-Trans, by S.1.7 751 . .
-FOOD STAMP PROGRAM
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-Rev. 11/85 (9 of 10) Pane 363.130
-(2) Determination of Equity Value
-The equity value of an unlicensed vehicle is determined in 
-accordance with subsection 363.130 (F).
-(3) Verification of Equity Value
-The equity value of an unlicensed vehicle is verified in 
-accordance with subsection 363.130 (F).
-(4) Optional Equipment
-If a vehicle is specially equipped with apparatus for the 
-handicapped, has low mileage or has other optional equip­
-ment, these factors shall not increase the value of the 
-vehicle.
-(5) Household's Right to Dispute Valuation
-If the household disputes the valuation assigned by the 
-Department, it may rebut the amount by submitting evioence 
-such as the written estimate of a licensed automobile 
-dealer; at least two current newspaper advertisements 
-showing the amount for which like vehicles are being sold; 
-or a more recent and/or different vehicle valuation book.
-(H) Land or Buildings
-(1) Definition
-'The equity value of all land or buildings not exempt under 
-subsections 363.140(A) and (E) shall be counted in the deter  
-mination of household eligibility.
-Equity value is the fair market value less encumbrances.
-(2) Verifi cati ons
-The fair market value and equity value of all countable  land 
-and buildings owned by the household exclusive of  the home 
-and lot as defined in Section 363.140 (A) shall be verified 
-prior to initial certification and at recertification when 
-the information provided by the household is questionable 
-and affects the household's eligibility or benefit level.
-129
-106 CMR: DEPARTMENT OF PUBLIC WELFARE_________________________ __
-Trans, by S.L. 751
-FOOD STAMP PROGRAM
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-Rev. H/85 (10 of 10) Page 363.130
-Fair market value shall be verified by a copy of the most 
-recent tax bill or the property tax assessment that was most 
-recently issued by the taxing jurisdiction, provided the 
-assessment is not:
-. a special purpose assessment;
-. based on a fixed rate per acre method; or
-. based on an assessment ratio or providing only a range.
-In the event that a current property tax assessment is not 
-available or the household wishes to rebut the fair market 
-value determined by the Department, a comparable market ana­
-lysis or written appraisal of the value of the land or 
-buildings from a knowledgeable source shall establish the 
-fair market value. A knowledgeable source shall be a
-licensed real estate agent or broker, a real estate 
-appraiser, bank, savings and loan association, or similar 
-organization, or an official of the local real property tax 
-jurisdiction. The household shall be notified in writing of 
-procedures to rebut the Department's fair market value 
-.determination.
-If- the lender is an organization, the verification of 
-encumbrances on the land or buildings shall be by copies of 
-loan instruments or other documents which evidence the 
-outstanding balance of the loan. If the lender is an indi­
-vidual, the amount of the encumbrance shall be verified 
-either by a copy of the loan instrument and a signed state­
-ment from the lender setting forth the payment schedule and 
-outstanding balance of the loan, or other documents whicn 
-evidence the outstanding balance of the loan.
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Irans. by b.L. 75Î
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-Rev. 11/85 (1 of 6) Page 363.140
-363.140: Noncountable Assets
-The following assets are not countable when determining the total
-value of assets available to a household.
-(A) Home and Lot
-The home and surrounding property that is not separated from the 
-home by intervening property owned by others is noncountable.
-(1) Property separated from the home by a public right of way, 
-such as a road, is noncountable.
-(2) The home and surrounding property shall remain noncountable 
-when temporarily unoccupied for reasons of employment, 
-training for employment, illness, vacation, or uninhabitabil­
-ity caused by casualty or natural disaster, provided the 
-household intends to return.
-. (3) The value* of a lot purchased (or in the process of being
-purchased) to build a home is noncountable if the household 
-does not already own a home. If the new home is partially 
-completed, the value of the partially completed home is also 
-noncountable.
-(B) Household and Personal Goods, Life Insurance and Pension Funds
-Household goods and personal effects, including one (1) burial 
-lot per household member are noncountable assets. The cash value 
-of life insurance policies is noncountable provided the insur­
-ance policies are not cashed. Pension funds are noncountable 
-assets unless the pension is an Individual Retirement Account 
-(IRA) or a Keogh Plan. IRA's and Keogh Plahs are discussed in 
-subsection 363.130(D).
-(C) Licensed Vehicles
-The following licensed vehicles are noncountable.
-(1) A vehicle used over fifty percent (50") of the time for 
-income producing purposes such as, but not limited to, a 
-taxi, truck, or fishing boat.
-(2) A vehicle that, on an annual basis, produces income con­
-sistent with its fair market value even if used on a season­
-al basis.
-(3) A vehicle used for long distance travel other than for daily 
-commuting that is essential to the employment of a household 
-member, ineligible alien or a disqualified non-household 
-member. Such vehicles include those used by a traveling 
-salesperson or by a migrant farm worker following the work 
-stream.
-' i : n
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 751
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363 
-Rev. 11/85 (2 of 6) Paae 363.140
-(4) A vehicle necessary for subsistence through hunting or 
-fi shing.
-(5) A vehicle used as the household's home.
-(6) A vehicle necessary to transport a physically disabled
-household member (or a physically disabled ineligible alien 
-or disqualified non-household member whose assets are being 
-considered available to the household) regardless of the 
-purpose of such transportation. The vehicle need not be 
-used primarily by or for the disabled person and need not 
-have special equipment. A vehicle shall be considered 
-necessary for the transportation of a physically disabled 
-household member if the vehicle is specially equipped to 
-meet the specific needs of the disabled person or if the 
-vehicle is a special type of vehicle that makes it possible 
-to transport the disabled person. Only one vehicle per phy­
-sically disabled household member is excludable.
-Licensed vehicles described in (1) through (5) above, continue to 
-be noncountable when the vehicle is- not in use because of tem­
-porary unemployment such as when a taxi driver is ill or when a 
-fishing boat is frozen in the water and cannot be used.
-(D) Unlicensed Vehicles • a
-The following unlicensed vehicles are noncountable:
-(1) A vehicle such as a fishing boat that annually produces 
-income consistent with its fair market value, even if used 
-only on a seasonal basis.
-(2) A vehicle such as a farm tractor that is essential to the 
-employment or self-employment of a household member.
-(3) A vehicle, driven by tribal members on an Indian reser-
-• vation, that is not required to be licensed under the regu­
-lations of that reservation.
-(4) A vehicle used as the household's home.
-(E ) Income Producing Property
-Income producing property is noncountable when it is essential 
-to employment or when it annually produces income consistent with 
-its fair market value. The income derived from such property 
-shall be countable.
-(1) Property essential to the employment or self-employment of a 
-household member includes the following:
-a. work-related equipment such as the tools of a trades- 
-person or the machinery of a farmer; and
-J4_ <‘ ‘>'*O-
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy S.L. 751 
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363 
-Rev. 11/85_______ (3 of 6) Paae 363.140
-b. property such as farm land and rental homes (except cer­
-tain vacation homes as noted below).
-Property that is noncountable because it is essential to employment 
-need not produce income consistent with its fair market value with 
-the exception of rental homes used by the household at some time 
-during the year for vacation purposes. These vacation homes must 
-produce income consistent with their fair market value to be con­
-sidered noncountable assets.
-(2) Property that annually produces income consistent with its 
-fair market value, even if used only on a seasonal basis is 
-noncountable. Income shall be considered consistent with 
-fair market value if the income produced is as much as the 
-property could reasonably be expected to produce and is com- 
-parable with income produced by similar property in the same 
-area.
-When it is necessary to determine if property is annually 
-producing income consistent with its fair market value, the 
-worker shall contact local realtors, local tax assessors, 
-the Small Business Administration, or other similar sources 
-to determine the prevailing rate of return. An example of 
-the prevailing rate of return is square-foot rental for 
-similar usage of property in the area.
-If the worker determines that-the property is not annually 
-producing income consistent with its fair market value (for 
-instance, the property is being leased for a token payment), 
-the equity value of the property shall be counted as an 
-asset. Equity value shall be determined in accordance with 
-subsection 363.130(1).
-Installment contracts for the sale of land or buildings must 
-annually produce income consistent with their fair market 
-value. This exemption shall also apply to the value ot prop­
-erty sold under the installment contract or held as 
-security in exchange for a purchase price that is con­
-sistent with the fair market value-of the property.
-(F) I n a c c e s s i b l e  Asset s
-(1) Requirements
-When the cash value of an asset is not accessible to the 
-household, the asset is exempt in determining eligibility for 
-Food Stamps.
-Inaccessible assets include, but are not limited to, security j 
-deposits on rental property or utilities, property in^probate, 
-property that the household is making a good faith effort to 
-sell at a reasonable price and that has not been sold, and 
-irrevocable trust funds.
-1 " O
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE
-Trans, -by S.L. 751
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-(A of  6) Page 363.140
-(a) Any funds in a trust or transferred to a trust, and the 
-income produced by that trust to the extent it is not 
-available to the household, shall be considered inac­
-cessible to the household if all of the conditions 
-listed below are met.
-(1) The trust arrangement is not likely to terminate 
-during the certification period and no member of 
-the household has the power to revoke the trust 
-arrangement or change the name of the beneficiary 
-during the certification period.
-(2) The trustee administering the trust is either (a)
-a court or an institution, corporation, or organi­
-zation that is not under the direction or 
-ownership of any household member; or (b) an indi­
-vidual appointed by the court who has court 
-imposed limitations placed on his or her use of 
-the funds; or (c) an individual whose responsibili­
-ties are governed by the terms of the irrevocable 
-trust, and who is not under the direction or control 
-of any household member.
-- (3) Trust investments made on behalf of the trust do
-not directly involve or assist any business or 
-corporation under the control, direction, or 
-influence of a member of the household.
-(4) Funds held in an irrevocable trust shall be con­
-sidered inaccessible to the household if the funds 
-are either (a) established from the household's
-own funds, if the trustee uses the funds solely to 
-make investments on behalf of the trust or to pay 
-the educational or medical expenses of any person 
-named by the household creating the trust, or (b) 
-established from non-household funds by a non­
-household member.
-(2) Verifications
-Verification of the inaccessibility of an asset is mandatory 
-at certification or whenever circumstances regaraing tne 
-accessibility of the asset have changed. The following 
-documents shall be used, as appropriate, to verify 
-inaccessibility.
-(a) A copy of the original legal instrument that 
-established the inaccessibility of the as-set;
-(b) Relevant legal or financial statements that document 
-the inaccessibility of the asset, if the original legal 
-instrument is not available.
-(c) Documents that demonstrate that the household member 
-has unsuccessfully attempted to convert the assets into 
-cash.
-! / U
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 751
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363 
-(5 of 5) Paae 363.140
-Rev. 11/85 _
-(d) Any other documents that show inaccessibility.
-(e) Documents showing how the holder's name(s) appears on 
-the bank account or security.
-(i) If the account is titled A or B, both individ­
-uals have full access to the account;
-(ii) If the account is titled A and B, neither indi­
-vidual has access to the account without the 
-consent of the co-holder. The household member 
-must submit a written statement from the co­
-holder denying such consent. If the household 
-member is unable to obtain such a statement, he 
-may submit an affidavit stating that he does not 
-have the co-holders consent;
-(iii) If the account is titled A in trust for B, or A 
-for B, A has full access to the account and B 
-. has no access to the account;
-(iv) If the account title contains only one (1) name, 
-that individual has full access to the account.
-•(f) Lack of access to a joint or individual account may
-also be demonstrated by proof that the household member 
-does not possess the bank book (or term certificate) 
-and cannot obtain it and that bank policy prohibits 
-withdrawal of the funds without the passbook.
-If the household member demonstrates lack of ownership, 
-inaccessibility to the asset or both, the asset is not con­
-sidered in the determination of eligibility.
-(G) Assets of Non-Household Members
-The assets of a non-household member shall be disregarded when 
-determining the eligibility of the remaining household members 
-except when the non-household member is.a disqualified non- _ 
-household member in accordance with subsection 36i.230(D). 1 he
-assets of disqualified non-household members must be considered 
-in accordance with Section 365.500. The noncountable assets 
-listed in Section 363.140 are also exempt for disqualified non­
-household members.
-(H ) Other Noncountable Assets
-(1) Earmarked Assets
-Any governmental payments that are designated for the 
-restoration of a home damaged in a disaster are non­
-countable provided tne household is subject to a legal sane 
-tion if the funds are not used as intenaed. Noncountable 
-assets include payments made by the Department of^Housing 
-and Urban Development through the Individual and Family 
-Grant Program or disaster loans or grants made by the Small 
-Business Administration.
-J4 LO > -o
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE 
-Trans. Dy b.L. /bl
-FOOD STAMP PROGRAM
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-Rev. 11/85 (6 of 6) Paae 363.140
-(2) Assets Prorated as Income
-Assets that have been prorated as income, such as stu­
-dent loans or assets of self-employed persons, are non- 
-count able.
-(3) Certain Indian Lands
-Indian lands held jointly with the tribe, or land that can 
-be sold only with the approval of the Department of the 
-Interior's Bureau of Indian Affairs are noncountable as an 
-asset.
-(4) Assets Exempt by Law
-Certain assets are noncountable for food stamp purposes by 
-a specific provision in federal law. The following is a 
-current l’isting of these noncountable assets:
-(a) Payments received under,the Alaska Native Claims 
-Settlement Act, thie Sac and Fox Indi an . cl aims 
-agreement; the disposition of funds to the Grand R.iver 
-Band of Ottawa Indians; payments received by the 
-Confederated Tribes and Bands of the Yakima Indian 
-Nation and' the Apache Tribe of the Mescalero 
-Reservation from the Indian Claims Commission; and 
-payments to the Passamaquoddy Tribe and the Penobscot 
-Nation or any of their members received pursuant to the 
-Maine Indian Claims Settlement Act of 1980.
-(b) Payments received by certain Indian tribal- members, 
-regarding submarginal land that is held in trust by the 
-United States.
-(c) Benefits received from the special supplemental food 
-program for Women, Infants, and Children (WIC).
-(d) Reimbursements from the Uniform Relocation Assistance 
-and Real Property Acquisition Policy Act of 1370.
-(e) Earned income tax credits received as a result of the 
-Tax Reform Act of 1976, the Revenue Adjustment Act of 
-1975, payments received under section 102 of the Tax 
-Reduction Act of 1975, and earned income tax credits 
-received before January 1, 1980 as a result of the 
-Revenue Act of 1978.
-(f) Allowances, earnings, and other payments made to indi­
-viduals participating in programs unaer the Job 
-Training Partnership Act (JTPA) of 1982, Public Law 
-97-300.
-1 nr>
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by 5.L. 751
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363 
-(1 of 3) Pane 363.150
-Rev- 11/85
-(g) Payments or allowances made to or on behalf of a house­
-hold for energy assistance under any federal, state, or 
-local law. These payments or allowances must be 
-clearly identified as energy assistance by the legisla­
-tive body authorizing the program or providing the 
-funds. The effective dates of exclusion are October 1, 
-1979 for payments made under the Emergency Energy 
-Crisis Program, and November 27, 1979 for payments made 
-under the Energy Crisis Assistance Program administered 
-by CAP agencies. For all other energy assistance 
-programs the effective date of exclusion is October 1, 
-1980.
-(I) Treatment of Exempt Funds
-(1) - Exempt funds that are kept in a separate account shall
-retain their exemption for an unlimited period of time. Any 
-interest earned on such an account shall not affect this 
-exemption.
-(2) Exempt -fund's that are commingled in an account with other 
-funds shall retain their exemption for six (6) months from 
-the date they are commingled, except that the assets of stu­
-dents and self-employment households that are exempted by 
-subsection 363.140(H)(2) shall retain their exemption for 
-the period of time over which they have been prorated as 
-income. Each withdrawal of funds from the commingled 
-account shall reduce the value of the countable funds by the 
-amount of the withdrawal.
-363.150: Transfer of Assets
-Transfer of assets made by a household member or disqualified non­
-household member in the three (3) months prior to application or any 
-time during a household's certification period may result in household 
-disquali fication.
-(A) Transfers Resulting in Disqualification
-At the time of application, households shall be asked to provide 
-information regarding any assets that a household memDer (or in­
-eligible alien or disqualified non-household member whose assets 
-are being considered available to the household) has transferred 
-within the three (3) month period immediately preceding the date 
-of application. Households that have transferred assets 
-knowingly for the purpose of qualifying for or attempting to 
-qualify for food stamp benefits shall be disqualified from par­
-ticipation in’ the Program for up to one (1) year from the date of 
-the discovery of the transfer. This disqualification period 
-shall be applied if the assets are transferred knowingly in the 
-three (3) month period prior to application or if they are trans­
-ferred knowingly after the household is determined eligible for 
-benefits. An example of the latter would be assets that the
-< > i
-106 CMR: DEPARTMENT OF PUBLIC WELFARE 
-Trans, by STL. 751
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363
-Rev. 11/85 (2 of 3) Page 363.150
-household acquires after being certified and that are then trans­
-ferred to prevent the household from exceeding the maximum asset 
-eligibility limit. When action is taken to disqualify a 
-currently certified household, advance notice of adverse action 
-and the right to continued benefits pending a hearing decision 
-shall be provided to the household. The notice shall also 
-include the reasons for and length of the disqualification.
-(B) Transfers Not Resulting In Disqualification
-Eligibility for the Food Stamp Program shall not be affected by a
-transfer of assets in the following cases:
-(1) the asset would not otherwise affect eligibility, for 
-example, excluded personal property such as furniture or 
-money that when added to other countable household assets 
-was less than the allowable limits at the time of the trans­
-fer;
-(2) the assets are sold or traded at or near fair market value;
-(3) the assets are transferred between-members of the same . 
-household including ineligible aliens or disqualified non­
-household members; and
-(4) the assets are transferred for reasons other than qualifying 
-or attempting to qualify for food stamp benefits; for 
-example, a parent placing funds in an educational trust 
-fund.
-(C) Determination of Intent
-The Department must demonstrate that the household transferred 
-the asset(s) for the purpose of obtaining or maintaining eligibil­
-ity for the Food Stamp Program.
-The Department shall base its determination on whether the house­
-hold had knowledge of the Food Stamp Program, and retained suf­
-ficient assets after the transfer was completed to provide for 
-its care and support considering such factors as the household 
-size, living arrangement, and age and health of the memoers or 
-the household.
-(D) Period of Disqualification
-The length of the disqualification period is based on the amount 
-by which the countable transferred asset, when added to other 
-countable assets, exceeds the allowable asset limit. For 
-example, if a one (1) person household with twelve hundred 
-dollars (SI,200) in a bank transferred ownership of a car worth 
-five thousand dollars (S5,000), only two hundred dollars (S200) 
-of that transfer would be counted because the forty-rive
-1,‘wS
-_________________ 106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Irans. by S.L. /oi
-FOOD STAMP PROGRAM 
-FINANCIAL ELIGIBILITY STANDARDS Chapter 363 
-Rev. 11/85 (3 of 3] Paae 363.150
-hundred dollars ($4,500) of the car's value was exempt and an 
-additional three hundred dollars ($300) of the transferred asset 
-was applied toward.the fifteen hundred dollar ($1,500) asset 
-limit. The following chart will be used to determine the period 
-of disqualification:
-Amount in Excess Per)0<̂
-of tne Asset Limit Pi souali fication
-$ 0 - 249.99 1 Month
-250 - 999.99 3 Months
-1,000 - 2,999.99 ■ 6 Months
-3,000 - 4,999.99 9 Months
-5,000 - and up 12 Months
-i :>9
-106 CMR: ' 363.160 is amended by striking the entire Section
-106 CMR: 363.170 is amended by striking the entire Section
-106 CMR: 363.180 is amended by striking the entire Seciton
-i 40
-106 CMR: 363.210 is amended by striking (A), (B), and (C) and inserting 
-• the following as (A), (B), and (C).
--363.210: Verification of Income
-(A) Initial Application
-The existence and amount of all gross non-exempt income shall be 
-verified prior to certifying a household as eligible to par­
-ticipate in the.Food Stamp Program. However, when all attempts 
-to verify the income have been unsuccessful because the third 
-party providing the income has failed to cooperate with the 
-household and the worker, and all other sources of verification 
-are unavailable, the worker shall determine an amount to be used 
-for certification purposes based on the best available infor­
-mation. If the household has no income (and may be otherwise 
-eligible for expedited service), a statement from the household 
-that it has no income shall be acceptable verification.-
-(B) Recertification '
-Verification of income at recertification will be the same as 
-at initial application with the exception of Food Stamp cases 
-subject to monthly reporting) These cases shall not be required 
-to submit verification of income at recertification.
-(C) Reported Changes
-The verification requirements at a reported change are discussed 
-in Section 366.120. Households subject to Food Stamp Program 
-Monthly Reporting and Retrospective Budgeting (FSP-MRRB) are not 
-required to file a separate change report.
-141
-106 CMR: 363.210 is further amended by striking (G) Methods of
-Verifying Income and (G) (1) Earned Income and inserting 
-the following as (G) and (G) (1).
-(G) Methods of Verifying Income
-Documentary evidence is the primary source of income verification 
-as defined in Subsection 361.640 (A). If other types of verifi­
-cation are used, the worker shall document- in the case record why 
-an alternate source was needed. However, where all attempts to 
-verify the income have been unsuccessful because the person or 
-organization that is responsible for providing documentation of 
-the income has failed to cooperate with the household and the 
-worker, and all other sources of verification are unavailable, 
-the worker shall determine an amount to be used for certification 
-purposes based on the best available information.
-When verifying that income is exempt as a loan, a legally binding 
-agreement is not required. A simple statement signed by both 
-parties that indicates that this payment is a loan and most be 
-repaid is sufficient verification.- However, if the household 
-receives payments on a recurrent or regular basis from the same 
-source but claims the payments are loans, the worker may also 
-require that the provider of the loan sign an affidavit that 
-states that repayments are being made or that payments will be 
-made in accordance with an established repayment schedule.
-(1) Earned Income
-Following are examples of documents that can be used to 
-verify earned income provided the verification shows the 
-gross wages. (For verification of self-employment income, 
-see Sections 365.900 through 365.970.)
-Earned income shall be verified by pay stubs, or pay envel­
-opes or a written statement signed by an employer.
-106 CMR: 363.220 is amended by striking the (1) from the second line 
-in order that the Manual Citation reads Section 363.140 (h)
-106 CMR: 363.230 is amended by striking the first sentence of (I) 
-and insert the following in its place.
-Money received in the form of nonrecurring lump sum payments 
-noncountable income.
-106 CMR: 363.230 is further amended by changing the Manual Citation 
-at the end of (I) from 363.150 to 363.140.
-Regulatory Authority: General Laws C. 18, s. 10
-143
-1 5 3 4
-«Li. "=:c>T7:r
-i
-A i RUE COPY AT i ES'i
-■ ' ^  ; , , , 
-i A - L i -,. -.
-| £  '  '  -  
-I MICHAEL JOSEPH CONNOLLY - 
-l SECRETARY OF STATE .•
-REGULATION FILING AND h  m i r
-1. REGULATION CHAPTER NUMBER AND HEADING: 106 CMR: 364.200, 364.320, and 364.34Q
-- Food Stamp Program - Determining Household Eligibility and Benefit Level fS.l . 761 ^
-2. NAME OF AGENCY: _______Department of Public Welfare__________________________________
+1. REGULATION CHAPTER NUMBER AND HEADING 108 CMR 7.00 Payments to applicants in 
+______ Special Circumstances_____ _____________
+<j NAME OF AGENCY* O ffice  of the Commissioner of Veterans' Services
+2. READABLE LANGUAGE SUMMARY: State the geuenl purposes -and requirements of this regulation 
+as weil as the persons, organizations and businesses afferrss.
+(7.01)(4) Defines criteria of unemployed applicants relative to their job 
+search and their ability to perform work.
+A TRUE COPY ATTEST
+M IC H A E L  J O S E P H  C O N N O L L Y  
+SECRETARY OF STATE
+4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Walter J . An^ ~ ^ L _
+Address:- 100 Cambridge St., Boston, MA 02202_________ Telephone 727-3585______
+5. S T A T U T O R Y  AUTHORITY: Chapter 115, M.G.L. as amended._______________
+The Regulations Division will complete the following 6. ana 7.
+6. PUBLICATION: Register Number 497____________ Date 12/6 /85
+Code of Massachusetts Regulation Volume _ Page
+7. EFFECTIVE DATE: Dec-gaber 6 , 1985___________
+FISCAL EFFECT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that 
+on the public and private sector, for the first and second year, and a projection over the first five-year
+^D erio^d,  or a statement of no fiscal effect: IT t is not.  possi.ble to p,roject the estimated
+i fiscal effect this regulation change would make.
+6
+108 CMR: DEPARTMENT OF VETERAN 'S SER V IC ES
+108 CMR 7.00: p a y m e n t s  t o  a p p l i c a n t s  i n  s p e c i a l  c i r c u m s t a n c e s
+108 CMR 7.01 (2) is amended to read as follows:
+(2) Disqualification from Unemployment Benefits. The fact that the 
+Division of Employment Security disqualifies the applicant from 
+receiving state unemployment, benefits shall not by itself constitute a 
+sufficient reason for disqualifying the unemployed applicant from 
+receiving Veterans' Benefits.
+108 CMR 7.01 (4) is amended to read as follows:
+(4) Employability of the Applicant. The Veterans' Agent shall deny 
+further Veterans' Benefits payments to employable applicant's who 
+refuse, without good cause, to accept any bona fide offer of 
+employment, for which he is reasonably suited based on his sk ills, 
+training, physical condition and present circumstances.
+108 CMR 7.01 (5) is repealed and Reserved for future use.
+a
+REGULATORY AUTH ORITY
+108 CMR 7.00: M .G .L .  c. 115.
+2
+A ?,7,___ sl_f̂r________ :  <ntr ry ̂  -jp 
+' i l i -  Î f -PXy nr uUÊ COPY ATTESTI ■ 
+l l£*I  l _ C  v-— —~ rrTi7T—ott; #33
+: k j i  A  w
+f lC H A E L  JO S E P H  C O N N O L L Y  
+SECRETARY OF STATE
+iPATBy^dLERK v 6  ( j
+REGULATION FILING AND PUBLICATION-
+1.__REGULATION CHAPTER NUMBER AND HEADING; 108 CMR 8.00 Investigations , Appeals, 
+__________ Terminations, and Refunds_____________
+2. NAME OF AGENCY* C^^ce ° f  the Commissioner of Veterans' Services___________________
+2. READABLE LANGUAGE SUMMARY: State the general purposes and requirements of this regulation 
+as "ffeil as the persons, organizations and biisinf^ugs affecaec.
+(8.07) Allows an applicant the right to apply even though he is in refund status
+(8.08) Procedures to follow on Request for waiver of refund.
+‘ (8.12) Adds consideration of ^insportation cost for appeal cases.
+4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Walter J. Ryan, Chief Authorizer
+Address:* 100 Cambridge St., Boston, MA 02202 _____Telephone 727-3585_________
+5. STATUTORY AUTHORITY: Chapter 115, M.G.L. as amended_________________________
+The Regulations Division ■will complete the following 6. ana 7,
+6. PUBLICATION: Massachusetts Register Number-------4 9 7____________ Date
+Code of Massachusetts Regulation Volume 5 Page
+7. EFFECTIVE DATE: D e c e m b e r  6 ,  19 85
+8. FISCAL EFFECT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that 
+on the public and private sector, for the first and second year, and a projection over the first five-year 
+period, or a statement of no fiscal effect; I t  i s  not p o ssib le  to p roject the estim ated  
+f is c a l  e f fe c t  these regu la tion  changes would make.
+•Mît
+s
+108 CMR: DEPARTMENT OF VETERA N 'S  SER V IC ES
+108 CMR 8.00: IN VESTIGATIO N S, A PPEALS, TERM INATIONS, AND REFUNDS
+108 CMR 8.02(1) is amended to read as follows:
+(1) Whenever the Veterans' Agent determines that an applicants  
+application shall be denied, he shall send a written notification to the 
+applicant on a Notice of Action Form prescribed by the Commissioner, 
+advising the applicant of the reason for such action and the applicants  
+right of appeal.
+When the Veterans' Agent determines that an applicant's benefits shall 
+be suspended, terminated or reduced, he must send a Notice of Action to 
+the applicant at least fourteen (14) days before the effective date of the 
+termination, suspension or reduction on a Notice of Action Form 
+prescribed by the Commissioner advising the applicant of the reason for 
+such action and the applicant's right of appeal. The Veterans Agent 
+must send a copy of the Notice of Action Form to the Commissioner.
+108 CMR 8.02(4) is amended to read as follows:
+(4) Whenever the Veterans Agent determines that an applicant's 
+application shall be approved or the amount of benefits be increased, he 
+shall promptly send written notification to the applicant on a Notice of 
+Determination Form prescribed by the Commissioner advising the 
+applicant of the amount of benefits to be provided, and effective date 
+and the applicant's right of appeal if dissatisfied with the amount or the 
+effective date of benefits.
+108 CMR 8.07(3) is amended to read as follows:
+(3) When a case has been marked for Refund, the applicant shall be 
+ineligible from receiving Veterans' Benefits from any city or town until he 
+or she has repaid the amount of the refund to the city or town which 
+originally paid the applicant or he or she has arrived at a satisfactory  
+agreement for repayment with the Veterans' Agent, subject to the 
+approval of the Commissioner. Nevertheless, even if a case has been 
+marked for Refund, the applicant shall have the right to file an 
+application for Veterans' Benefits.
+In such a case the local agent shall submit the application to the 
+Office of the Commissioner with his recommendation regarding a waiver of 
+the refund requirement. The Commissioner will review the application 
+and the request for a waiver and will, in his discretion, determine 
+whether he waives repayment of the whole or any part of the refund.
+•
+108 CMR 8.08(2) is amended to read as follows:
+(2) When a case has been marked for Refund, the applicant shall have 
+the right to request the Commissioner to waive the refund at the time 
+that he receives Notice of the Refund Status. If a Notice of Refund 
+Status was issued at a previous time, an applicant shall have the right to 
+apply for Veterans' Benefits at any later time. In that event the 
+Veterjns,'- Agent shall submit the application with his recommendation 
+regarding waiver of the Refund.
+1
+9
+108 CMR: DEPARTMENT OF VETERA N 'S S E R V IC ES
+8.08: continued
+The Commissioner will review the application and refund request will 
+determine whether he waives the requirements to repay the amount of the 
+refund or any part of it.
+The Commissioner will consider the following factors in arriving at his 
+decision: T h e  seriousness of the violation of the regulation that caused 
+the refund; the amount of the refund; the age of the applicant; the 
+physical condition of the applicant; past history of Veterans' Benefits 
+received by the applicant; hardship evidence submitted by the Veterans' 
+Agent; recommendation of the Agent and the present circumstances of 
+the applicant.
+108 CMR 8.12(5) and (6) are amended to read as follows and (7) is added:
+(5) The C lerk shall forward to the Division of Administrative Law 
+Appeals the original copy of the Appeal Letter and also a copy of the 
+Notice of Action.
+(6) Thé Administrative Magistrate shall determine the date, time and 
+place for hearing, and he is responsible for sending out the Notice of 
+Hearing.
+(7) When a recipient files an appeal from a suspension, termination or 
+reduction of benefits and certain extenuating circumstances exist, the 
+Veterans' Agent, subject to the approval of the Commissioner, may grant 
+financial assistance for transportation to the site of the hearing. An 
+example of such circumstances could be physical disability of the 
+appellant or extreme financial hardship.
+REGU LATO RY A UTH ORITY
+108 CMR 8.00: M .G .L .  c . 115.
+2
+-, WTHntJ2E  CÜOPllYT nArTrTrErSrTrqfrTP-ÎTÎT ~  Æ ^ ~ r Îr iv=^rTi
+#34
+' . . .  1 0
+M ichael Jo s e p h c o n n o l l y  j
+j SECR—ET.A.RY OF STATE
+jD A T E / ^ j r C LER K  1b(s._ Ï
+REGU LAllOiSl"’FILING AND PUBLICATION
+1. REGULATION CHAPTER NUMBER AND HEADING: 108 CMR 10.00 Medical care
+<j NAME OF AGENCY" Office of the Commissioner of Veterans' Services___________________
+2. READ ABLE LANGUAGE SUMMARY: State the 2*=srC purposes ana requirements of this regulation 
+as well as the persons, organizations and businesses afTec-ec.
+10.90(19) The new Notice of Reimbursed Funds Forms is necessary to insure the repayments 
+made by applicants are properly reported to the Commonwealth.
+10.90(24) The new Notice of Action Form delets language that applicants who are being
+aided pending appeal hearing must repay that amount received in the event they 
+lose their appeal.
+10.90(25) This new form advises applicant of their eligibility the amount of assistance 
+and the dates they would receive benefits.
+10.90(26) This new form advises an applicant that the Veterans' Agent intends to
+suspend benefits if the applicant does not comply with the Veterans Agent reques 
+4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Walter J . Rvan. Chief Authorizer_____
+Address:* 100 Cambridge St., Boston. MA 02202 Telephone 727-3585
+5. STATUTORY AUTHORITY: ------------- !-------------
+The Regulations Division will complete the following 5. ana 7.
+6. PUBLICATION: Massachusetts Register Number. 497 Date 12/6/85
+Code of Massachusetts Regulation Volume _ Page
+7. EFFECTIVE DATE: December 6, 1985________ _
+8. FISCAL EFFECT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that 
+on the public and private sector, for the first and second year, and a projection over the first five-year
+period, or a statement of no fiscal effect; These new forms will have no fiscal effect on the 
+cost of the program.
+"  11 111
+11
+108 CMR 10.00: VETERANS' SERVICES DEPARTMENT 
+108 CMR 10.90(19) is amended by adding the following form:
+NOTICE OF RECEIPT OF REIMBURSED FUNDS
+State Case No. 
+To:
+Commissioner John Halachis _______________________
+Commonwealth of. Massachusetts Applicant's Name
+Office of. Commr. of. Veterans' Ser. ... ' ' •____  ; _____
+Leverett Saltonstall Building Street
+100 Cambridge Street _________ _____________
+Boston, Massachusetts 02202 City/Town
+The City/Town of____ _______ ;______ is in receipt of $_____________
+This represents repayments dispersed by the Veterans' Agent during the 
+following period: Prior to July 1, 1984
+From_____•" ________ To ____ Amount $ __________
+One-half of this amount to be deducted from a future monthly return.
+After July 1, 1984
+i'rom_________________ To____________________ Amount $__________________
+Seventy-five percent of this amount to be deducted from a future return.
+These repayments represent funds di s'persed for the following reasons:
+*( ) Assignment ( ) Veterans Administration Benefits 
+*( ) Property Lien ( ) Social Security Benefits 
+( ) Retirement ( ) Supplemental Security Benefits 
+( ) Sick Benefits ( ) Computer Match Refund 
+( ) Insurance Payments ( ) Other
+*Has a Discharge been submitted?
+Full amount of Benefits granted: Before 7/1/84 After 7/1/84 _____Total
+Amount of O.B. and Fuel $ $ $
+Amount of all Medical/Misc. $ ' $ $
+Total amount of all Benefits $ $ $
+Date veteran received retro-check . Amt. of retro-■check $
+IF REIMBURSEMENT IS NOT REPAID IN FULL, PLEASE EXPLAIN
+Veterans' Agent Date Authorizer Date
+Form VS-20B
+REGULATORY AUTHORITY 108 CMR 10.00: M.G.L. c. 115.
+108 CMR 10.00: VETERANS' SERVICES DEPARTMENT
+12
+108 CMR 10.30(24) is replaced with the following form:
+Date of Issue
+NOTICE OF ACTION
+Dear
+1. Please be advised that the following action (item checked below) concerning 
+your claim for Veterans' Benefits will be taken.
+A. Denial . ■ ■ C. Suspension
+B. Termination D. Reduction to __________  per
+(amount)
+2. The effective date of the above action is
+Date
+3. The reason for taking the action is as follows:
+4. The specific regulation on which such action is based is as follows:
+5. If you have any questions concerning the above action, please contact this 
+office.
+6. If you disagree with this action, you may- appeal and request a hearing by 
+mailing a letter signed by you and addressed to the Commissioner of Veterans' 
+Services, 100 Cambridge Street, Boston, MA 02202, providing you do so within 
+thirty (30) days from the action of this office, and it would include the 
+reason given by this office for the action as shown in Item #3 above and the 
+effective date of the action as shown in Item #2 above. The letter should be 
+legibly written and contain your signature, address, telephone number and date.
+7. If your assistance has been terminated or suspended, and you have filed a 
+proper and timely appeal with the Commissioner of Veterans' Services, aid will 
+be restored until a decision on your appeal is made by the Commissioner.
+The hearing is a quasi-judicial proceeding conducted by an official of the Division 
+of Administrative Law Appeals, and you and the Veterans' Agent will have the oppor­
+tunity to present evidence relevant to this matter.
+You will be notified of the date and place of the hearing, and you have the right to 
+be represented by councel if you so desire.
+Very truly yours,
+Signature of Veterans' Agent
+REGULATORY AUTHORITY 108 CMR 10.90: M.G.L. c.115
+108 CMR 10.00: VETERANS' SERVICES DEPARTMENT 
+1 K»J?
+108 CMR 10.90(25) is amended by adding the following form
+STATE //
+NOTICE OF DETERMINATION
+Based on information provided by you on your application dated
+this office has authorized an original allowance of the following benefits, pending an 
+investigation of your claim and approval by the Office of the Commissioner of Veterans' 
+Services.
+I Approved ef fective
+2./_______ / Ordinary Benefits Amount $
+3./______/ Winter Fuel Amount $
+4./_____/ Spring/Fall Amount $
+. 5 • .  .Summer. Fuel Amount,
+6-Z_____ / Payable Monthly $_________ Bi-Monthly $_____________  Weekly $
+7./ / Receipt of First Check-- Date _________  Amount $
+Medical Benefits "j.F
+9./____ / Restricted Medical Benefits 
+10. /_____/ Monthly Medical Liability Payment $
+11./ / Emergency Payments are to be Deducted From the First Check $
+Approval of this application is based on your present income and circumstances and 
+information provided by you. Any changes in income from any source, or other changes 
+in circumstances, must be reported immediately to this office"! Failure to do so will 
+result in suspension of all benefits.
+DATE _______________________
+Veterans' Agent
+REGULATORY AUTHORITY
+108 CMR 10.90: M.G.L. c.115
+J 4
+108 CMR 10.00: VETERANS' SERVICES DEPARTMENT
+108 CMR 10.90(26) is amended by adding the following form:
+Date of Issue
+NOTICE OF INTENT
+RE: STATE CASE NO.
+Dear ______________________
+1. Please be advised that it is the intention of this office to take the 
+following action concerning your receipt of Veterans’ Benefits.
+Terminate
+Suspend
+Reduction to ______________  per
+(amount)
+2. The reason, for taking this proposed action is as follows:
+sT
+3. The specific regulation on which the intended action is based, is as follows:
+4. If no action is taken on your part to contact this office to correct this 
+situation, a Notice of Action will be sent fourteen (14) days after issuance 
+of the Notice of Intent implementing the intentions of this notice.
+5. The Notice of Action Form that you receive will contain the procedures to be 
+followed relative to your appeal rights.
+REGULATORY AUTHORITY
+108 CMR .10.90: M.G.L. c.115
+-  v M i m u t i  C L r  ì ;£::—: ci fflasgggffisgîis, . #3i
+:, a
+5- ' ' *>♦ 1 i ;-Mzzì2Ìzr: zi Siz¿2*2. V 'I r-»-* ( ! V ' "  , ;  -r ■? 4
+C>-»¥\  ' '.i1  ''•*{  -/i ^  "■ S J O
+»¿1-1• MICHAEL JOSEPH CONNOLLY *
+/SV SECRETARY OF STATE
+REGULATION FILING AND PUBLICATION
+207 CMR 6.50 SUSPENSION OF 
+1. REGULATION CHAPTER NUMBER AND HEADING: __________________________________
+CABLE TELEVISION RATE REGULATION v
+COMMUNITY ANTENNA TELEVISION COMMISSION
+2. NAME OF AGENCY: ------------------------------------------- ------------------------------------------------------------------
 3. READABLE LANGUAGE SUMMARY: State the general purposes and requirements of this regulation 
 as well as the persons, organizations and businesses affected.
-This State Letter transmits changes in the Food Stamp Program process.
-4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Policy and Procedure Unit
-Address: 180 Trenont St., Boston, MA 02111__________  Telephone 574-0403________ _
-5. STATUATORY AUTHORITY: ____ funeral ' aws C. 13 s. 10_________________________ _
+This is ah amendment to the Appendix of the regulation noted above. 
+The Appendix includes the names of cable operators that have quali­
+fied for rate deregulation pursuant to 207 CMR 6.50, This amendment 
+adds to the Appendix the names of newly qualifying systems.
+4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: William August, Counsel
+Address" IQQ Cambridge St, ,Boston Telephone 727—6925
+5. STATUATORY ATTTHnRITY-M »G»L- ch- 166A> sections 15, 16________________
 The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: Massachusetts Register Number S u p p l e m e n t a l  4 9 7  Date 1 2 / 5 / 3 5 ________________
-Code of Massachusetts Regulation Volume____  ̂ Page ~______________
-7. EFFECTIVE DATE: 12/7/85____________________________________ __
-8- FISCAL EFFECT STATEMENT SectionS: Estimate the fiscal effect of this regulation including that 
+6. PUBLICATION: Massachusetts Register Number 497 ___________Date 12/6/85_______
+Code of Massachusetts Regulation Volume 7_____  Page ____________________
+7. EFFECTIVE DATE: December 6, ~ 1985_______________________________
+8. FISCAL EFFECT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that 
 on the public and private sector, for the first and second year, and a projection over the first five-year 
 period, or a statement of no fiscal effect:
-NONE
-144
-364.200 is amended by striking and inserting 'the following in n s  
-106 CMR:
-place.
-364.200: Determining Assets
-initial interview shall 
-The household's assets at the time of the
-be used to determine the household's eligibility. (See
-106 CMR
-363.000 through 363.150).
-364.320 is amended by striking and inserting the following in its 
-106 CMR:
-pi ace.
-364.320: Anticipating Income
-Income received during the previous four (4) consecutive weeks 
-shall be used as an indicator of anticipated income. If income fluc- 
-tJaie's to the extent that a consecutive four (4) week period a one 
-cannot p r o v i d e d  accurate indication of anticipated ‘he ^
-worker and the household may use a longer period P 
-indicator of future income.
-n o i M T e
-ha ve^ccurred^ or^can°Le°anticipated'djiring^th^certification period.
-(A) Income from Steady Employment
-The four (4) consecutive weeks prior to initial certification or 
-prior to the recertification date shall be used as an indication 
-of anticipated income in the month of application and subsequent 
-months, unless:
-(1) the household can verify that a change in income has 
-occurred;
-(2) the worker and the household are reasonably certain that a 
-change in income is anticipated; or
-(3) some other method is used to determine income as described 
-in subsections 364.320 (B) and (C) and 364.340.
-(B) Income from Hourly and Piecework Employment
-When income is received on an hourly wage or piece work basis, 
-weekly income may fluctuate if the wage earner works less than 
-eight (8) hours some days or is required to work overtime on 
-others. In this case, the worker should consult with the house­
-hold to determine the "normal" amount of income to be expected as 
-a result of one (1) week's work. This amount should be used to 
-determine monthly income..
-115
-106 CMR: 364.320 (con't)
-(C) Income from Seasonal Employment
-In cases where the household's income is seasonal, the "or^'" ^  
-find it more appropriate to use the income from the most recent 
-earning season comparable to the certification period, ra er 
-than the four (4) consecutive weeks prior to the application/ 
-recertification date as an indicator of anticipated income. The 
-worker shall exercise particular caution in using income from a 
-past season as an indicator of income for the certification 
-period. In many cases of seasonally fluctuating income, the 
-income also fluctuates from one season in one year to the same 
-season in the next year.
-106 CMR: 364.340 is amended by striking the first paragraph and (A) (1) 
-through the word may and inserting the following in its place.
-364.340: Income Averaging
-In some cases income averaging is required. In other cases, the 
-household may elect to average fluctuating income over the cer­
-tification period. In any destitute household case, income shall not 
-be averaged. Whenever a full month's income is anticipated but is 
-received on a weekly or biweekly basis, the worker shall convert the 
-income to a monthly amount by multiplying weekly amounts by 4 1/3 or 
-by 4.333 and biweekly amounts by 2.167.
-(A) Mandatory Income Averaging
-(1) Annual Income in Shorter Period
-Households that derive their annual income in a period of 
-time shorter than one year shall have their income averaged 
-over a twelve (12) month period, provided the income is not 
-received on an hourly or piecework basis. These households 
-may
-Regulatory Authority: General Laws C. 18, s. 10
-14 G
-U i ,U u u r r .  ,■ ■ ■ ■ :i? .? » T } t m rrzsirrrrrr r = : t > i . s  1535
-! -v*  “V _. •->
->
-1 C5 '■ ' 2f m |i A  TRUE: CO PY A T T E S T
-U -  :l ■■-- .if«1. M o f ~ * /# /p \ ■; /
-yr—-t7  /1 1» ì 7 ^
-li / 55̂ 1 u
-MICHAEL JOSEPH CON MOL Lv 
-SECRETARY OF S I TE
-b A T E ^ A é v U R K
-REGULATION FILING AND
-1. REGULATION CHAPTER NUMBER AND HEADING: 106 CMgj---- ^ .4?0. 3fSS.^ P  ^  73CL
-365.810, and 365.820 - Food Stamp Program - Specia l  S itu a t io n  Households— ILL----Zil)-
-2. NAME OF AGENCY: _________Opnartment o f Public W elfare-----------------------— ----------------- -
-READABLE LANGUAGE SUMMARY: State the general purposes and requirements of this regulation 
-as. well as the persons, organizations and businesses affected.
-This State Letter transmits changes to the Food Stamp Program Verification Process.
-4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Policy and Procedure Uni'
-Address: 180 Tremont St., Boston, MA 02111_________ Telephone 574-0403
-5. STATUATORY AUTHORITY: --------Hrnpral Laws 0. IP. S.-lfl
-The Regulations Division will complete the following 6. and 7.
-6 .  PUBLICATION: Massachusetts Register Number S u p p l e m e n t a l  4 9 7--- Date 1 C / 5 / 8 5 ------------------
-Code o f Massachusetts Regulation Volume 4______  Page --------I ---------------------
-7. EFFECTIVE DATE: i2 ^ / 85------------------------- - ----------------------------------
-8- FISCAL EFFECT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that 
-on the public and private sector, for the first and second year, and a projection over the first uve-year 
-period, or a statement of no fiscal effect:
-NONE
-147
-106 CMR: 365.420 is amended by striking and inserting the following in 
-its place.
-365.420: Migrant Farm Laborers 
-(A) Definition
-Seasonal migrant farm laborers are individuals who move from one 
-region or locale to another to engage in or seek farm, land, 
-crop cultivation activities that are seasonal. Migrant fa™  
-laborers may travel completely within a state or may move across 
-many states, traveling in a seasonal pattern.
-(B) Assets
-Special care should be taken in dealing with migrants to deter­
-mine if there are out-of-state assets or income from real prop­
-erty in the home-base area. For example, a migrant, «ho claims 
-Texas as a home-base area and who is applying ,or food stamps 
-Massachusetts should be questioned as to the 0 .
-assets in Texas as well as Massachusetts. Particular attention 
-should be paid to real property in the home-base area, ^ach 
-applicant household is permitted one home and lot as an exemption 
-from assets. If the applicant has a home and lot in Texas and 
-does not own a residence in Massachusetts, the Texas home will be 
-exempt as an asset. Shelter costs for the home when not occupied
-by the household because of employment may be allowed unJe^ C®r" 
-tain circumstances. To be included in the household s shelter 
-costs, the household must intend to return; the home must not be 
-leased or rented; and the current occupants of the home, if any, 
-must not be claiming the shelter costs._ Verification Require­
-ments for these expenses are discussed in 106 CMR J64.450(B). 
-Additionally, the worker should explore the possibi1i.y that out- 
-of-state real property is being rented or is producing income in 
-some way. If such property is producing income, such income mus. 
-be added to all other household income in determining eligibility 
-and basis of issuance.
-(C) Income
-Migrant households are subject to the normal income eli-
-gibility standards.
-148
-106 CMR 365.550 is amended by striking and.inserting the following in its 
-pi ace.
-365.550: Residents of Shelters for Battered Women and Their Children
-This section and the special provisions it contains, apply only to 
-individuals residing in shelters for battered women and their children 
-to whom the shelters provide meals.
-(A) Definiti on
-A shelter for battered women and children is defined as a Public 
-or private nonprofit facility that provides meals and lodging to 
-battered women and their children. If a facility also serves 
-other individuals, a portion- of that facility must be set aside 
-on a long-term basis to house only battered women and >-hei r
-children..
-Shelters that are authorized by the Food and Nutrition Service 
-(FNS) of USDA to redeem stamps at a wholesale food store mee. 
-this definition. No further assessment of the eligibility of 
-these centers is necessary.
-(B) Household Definition
-Women or women with their children residing in a shelter shall be 
-considered individual household units for the purpose of applying 
-for and participating in the program.
-(C) Residency and Particination
-The restrictions in Section 362.100 which prohibit an individual 
-from participating as a-member of more than one household or in 
-more than one state in any given month do not apply to certain^ 
-shelter residents. A shelter resident certified as a memoer^o, a 
-household that contains the person who subjected him or her to 
-abuse may apply for and, if eligible, receive an additional food 
-stamp allotment as a separate household. Residents may receive 
-an additional allotment as a separate household only once a 
-month.
-The Department shall take action to adjust the benefits o ^he 
-resident's former food stamp household either by shortening that 
-household's certification period and issuing a Notice of rood 
-Stamp Termination (Section 364.840) or by acting on ,the, ^ p° ^ f d 
-change and issuing a Notice of Adverse Action (Section 364.860).
-149
-106 CMR: DEPARTMENT OF PUBLIC.WELFARE
-Trans, by S.L. 751
-FOOD STAMP PROGRAM
-SPECIAL SITUATION HOUSEHOLDS Chapter 365
-Rev. 11/85 (2 of 2) Paoe 365.550
-(D) Financial Eliaibilitv and Deductible Expenses
-Shelter residents who apply as separate households shall be cer­
-tified solely on the basis of their income, assets, and the 
-shelter expenses for which they are liable. The income, assets, 
-and shelter expenses of their former household shall be disre­
-garded. Assets held jointly with members of the former household 
-shall be handled in accordance with Section 363.120. Room 
-payments to the shelter shall be considered shelter expenses.
-(E) Expedited Processing
-Residents who are otherwise entitled to expedited certification 
-a-nd issuance shall be issued benefits in accordance with expe­
-dited issuance standards set forth in Section 364.900(A).
-1 w U
-106 CMR: 365.730 is amended by striking and'inserting the following in 
-its place.
-765.730: Assets . . . .  , .
-Student households are subject 353 JfJ6* i^deterinlnlng^he 
-set forth in 106 CMR 363.000 through 363.150. in^ae ^  have
-assets of students, deferred 365 740(A)) shall not be counted,
-been averaged as income (see Section 3
-as an asset.
-106 CMR: 365.810 is amended by changing the Manual Citation from 
-363.110 to 365.100.
-106 CMR: 365.810 is further amended by striking the first paragraph of 
-(B) Verification and replacing it with the following.
-(B) Veri fi cation
-The household's identity is the only eligibility factor that must 
-be verified before expedited service is provided. Read! y 
-available documentary evidence or collateral contact in accor­
-dance with Section 361.640(A) and (B) may be used. Examples of 
-acceptable documentary evidence include but are not limited to 
-driver’s license, a work or school I.D. card, a voter registra­
-tion card, a birth certificate, wage stubs or an I.D. f o r hea 
-benefits or for another assistance or social services program.
-AnJ documents which reasonably establish the applicant's identity 
-must be accepted and no requirement for a specific type of docu­
-ment, such as a birth certificate, may be imposed.
-106 CMR: 365.820 is amended by changing the Manual Citation in (A) from 
-363.110 to 363.100 and changing CSA0/WS0 to Area/Branch Office 
-in the third and seventh line of (D).
-Regulatory Authority: General Laws C. 18, s. 10
-1.51
-LU.U4.LU-: 'ZZLLLtTj   UT ~  ¿• •L ^Ui À̂— -̂/wÎ »a T. T7 Ii !r c
-1536
-I U;.-O; -I
-^ ■■" JT1= 2  ai f¿7/* *^ l  L
-; MICHAEL JOSEPH CONNOLLY 
-■| SECRETARY OF STATE
-PATE .'¿6 /z '  CLERK ^  „
+Fiscal effect is to allow certain cable television rates be determined 
+by market forces rather than regulatory intervention. Also results 
+in reduced public expenditure on ratesetting hearings.
+’ JG
+207 CMR: COMMUNITY ANTENNA TELEVISION  COMMISSION
+207 CMR 6.50 SUSPENSION OF C A B LE TELEV ISIO N  RATE REGULATION
+207 CMR 6.50 "Suspension of Cable Rate Regulation" is hereby amended, effective 
+upon publication in the Massachusetts Register, by adding the following to 
+Appendix I: The regulation of cable television rates and charges is also suspended 
+in the following cable systems, upon the expiration of any rate freeze provisions 
+which may be contained in a license:
+106. Adams Russell Company, In c . ,  Bedford
+107. Adams Russell Company, In c . ,  Sudbury
+108. American Cablesystems of Massachusetts, In c . ,  Cohasset
+109. ' American Cablesystems of Massachusetts, Inc. , Hanover
+110. American Cablesystems of Massachusetts, In c . ,  Hingham
+111. American Cablesystems of Massachusetts, In c . ,  Hull
+112. American Cablesystems of Massachusetts, In c . ,  Norwell
+113. American Cablesystems of Massachusetts, In c . ,  Provincetown
+114. American Cablesystems of Massachusetts, In c . ,  Rowley
+115. American Cablesystems of Massachusetts, In c . ,  Scituate
+116. Cablevision of Boston, Boston
+117. Cablevision of Brookline, Brookline
+118. Continental Cablevision of Southern Mass. In c . ,  East Bridgewater
+119. Continental Cablevision of Southern Mass. In c . ,  Easton
+120. Continental Cablevisiqn of Massachusetts, * ln c ., Hamilton
+121. Continental Cablevision of Massachusetts, Inc . ,  Wellesley
+122. Continental Cablevision of Massachusetts, Inc . ,  Raynham
+123. Continental Cablevision of Massachusetts, Inc. ,  Wenham
+124. Continental Cablevision of Southern Mass. ,  Inc. ,  West Bridgewater
+125. Massachusetts Cablevision Systems, Inc . ,  Ashland
+126. Massachusetts Cablevision Systems, Inc . ,  Foxborough
+127. Massachusetts Cablevision Systems, Inc . ,  Holliston
+128. Massachusetts Cablevision Systems, Inc . ,  Hopedale
+129. Massachusetts Cablevision Systems, Inc . ,  Mendon
+130. Massachusetts Cablevision Systems, Inc . ,  Walpole
+131. Wachusett Cablevision, Clinton
+132. Wachusett Cablevision, Lancaster
+REGULATORY A U TH O RITY :
+207 CMR 6.00: M. G. L .  c. 166A, ss .15 and 16
+1
+# i
 REGULATION FILING AND PUBLICATION
-1. REGULATION CHAPTER NUMBER AND HEADING: 106 CMRj----360-110 ^  366,320.=-----
-Food Stamp Program - Additional Certification Functions (S.L. 761 )____________ _ ____.
-2. N A M E  O F  AGENCY: _______ Department nf Public W e lfa re---------------------— ------------- -
-;j READABLE LANGUAGE SUMMARY: State the general purposes and requirements of this regulation 
+1 REGULATION CHAPTER NUMBER AND HEADING; — ,, .^12 c m r 2.00
+General Provisions
+ap r v p v  Massachusetts Board of Underwater Archaeological Resources____________
+2. NAME Or A uciriw l! ■ ■
+3. READABLE LANGUAGE SUMMARY: State the general purposes and requirements o f this regulation 
 as well as the persons, organizations and businesses affected.
-This State Letter transmits changes to the Food Stamp Program Verification process.
-4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Policy and Procedure Unit-----
-Address: 180 Tremont St., Boston, MA 02111__________ _ Telephone 574-0403_______ _
-5. STATUATORY AUTHORITY: ____ fiPHPral l.flWS.C—1B_S—112--------------------------------------
+312 CMR 2 standardizes the procedures for'Board administration and .for the investigation, 
+exploration, recovery, reporting and preservation of shipwrecks and other underwater 
+archaeological resources. It also defines the Commonwealth's interest in underwater 
+archaeological finds, and provides for the preservation and.dissemination of information 
+about Massachusetts underwater heritage. The regulations affect archaeologists, sport 
+divers, the museum community, those with historical interests, and commercial salvors.
+A. AGENCY CONTACT FOR ADDITIONAL INFORMATION: Rptsy Harli ng; .Tor S i nnntt . Director
+Board of Underwater Archaeological Resources, 292-5914 Betsy Harling
+Address" 7th Floor ,DEgE,one Winter St.,Boston,MA 02108«refcphone ?g?-56qo .me Rinnott
+MGL c. 6, seperctt-i.ioonns 179 and 180; c. 9, section 26; c. 12, sectio 
+STATUTORY AUTHORITY: H P , c , to , <rnrHnn,,61 , and r . 9 1 , rart  i nnr 63 and -22--------- ------
 The Regulations Division will complete the following 6. and 7.
-6 . PUBLICATION: Ma^s an hn ^ e t t s  Register Number S u p p l e m e n t a l  49 7 Date---- j-,2. / 5 '''85-------------
-Code of Massachusetts Regulation Volume Pag« ~______________
-7. EFFECTIVE DATE: l 2̂ ?/85_________ _ __ .________________________
-8. FISCAL EFFECT STATEMENT SectionS: Estimate the fiscal effect of this regulation including that 
+497
+PUBLICATION: Massachusetts Register Number. Date 12/6/85
+Code o f Massachusetts Regulation Volume 12 Page
+EFFECTIVE DATE: December 6, 1985--------------
+8. ptcpat V W F C T  STATEMENT SectionS: Estimate the fiscal effect of this regulation including thaton th f p u ™ p ^ e ^  rust aod sooond you, and a projection over the fust irv.year
+period, or a statement of no fiscal effect:
+No fiscal effect..
+JS
+312 CM R : B O A R D  O F U N D ER W A T ER  A R C H A E O L O G IC A L  R E S O U R C E S
+(312 CMR 1 .0 0 : R E S E R V E D l
+312 CMR 2 .0 0 : G E N E R A L  P R O V IS IO N S
+Section
+2 .0 1 : Pream ble 
+2 .0 2 : A u th o r ity  
+2 .0 3 : P u rp o se
+2 .0 4 : A p p lic a b ility  and  Ju r is d ic t io n
+2 .0 5 : D e fin it io n s
+2 .0 G : Pe rm it A p p lica tio n s
+2 .0 7 : Pe rm it A p p lica tio n  R ev iew  and N o tifica tio n  
+2 .0 8 : Is su a n ce  o f Perm its
+2 .0 9 : Pe rm ittee A c t iv it ie s  and R e sp o n s ib ilit ie s
+2 .1 0 : Perm it S u sp e n s io n , M o d ifica tio n , R evo catio n  o r  N onrenew al
+2 .1 1 : S ite  In sp e c tio n s
+2 .1 2 : Perm it Renew al
+2 .1 3 : R e so u rce  D isp o sit io n
+2 .1 4 : A d ju d ic a to ry  H e a rin g s
+2 ,1 5 :, Exem ptions
+2 .1 6 : P u b lic  M eetings and H e arin g s 
+2 .1 7 : O th e r A c t iv it ie s  of th e  Board
+2 .0 1 : Pream ble
+T h e  law e s ta b lish in g  th e  B o a rd  of U n d e rw a te r A rch aeo lo g ica l 
+R e so u rce s  c a lls  » for the b a lan c in g  of the in te re s ts  of g ro u p s w ith  w id e lY 'S fT  
+d iv e rg e n t agendas and modes of o p e ra tio n . T h e  law sp eaks to# 
+a rch a e o lo g is ts ;- . sp o rt d iv e r s ,  th e  museum com m unity , th o se  w ith  
+h is to r ic a l in te re s t s , and com m ercial s a lv o rs . T h e  ch a llen g e  has been to 
+s t r ik e  some b a lance  am ongst th e se  g ro u p s and both en co u rag e  d iv in g  into 
+the p a st and p re s e rv e  w hat is  th e re  fo r  o u r c h ild re n  and th e ir  c h ild re n .
+N oth ing in 321 CMR 2 .0 0  is in tended  to d isco u ra g e  re sp o n s ib le  p u b lic  
+p a rt ic ip a tio n  in u n d e rw a te r a rchaeo lo g ica l a c t iv i t ie s . T h e  Board  
+re q u e sts  th e  re p o rtin g  of s ig n if ic a n t  u n d e rw a te r  f in d s , b u t re q u ire s  
+l i t t le  e lse  of th ose  m aking su ch  f in d s  u n le ss  th e  B o a rd  de term in es th a t 
+th e  h is to r ic a l o r  m onetary  s ig n if ic a n c e  of su ch  f in d s  d ic ta te s  o th e rw ise .
+T h e  goal of 312 CMR 2 .0 0  is  to in c re a se  in te re s t  in the 
+Com m onwealth's u n d e rw a te r h e r ita g e , not to impose u n n e c e ss a ry  
+b u rd e n s . W hile th ese  re g u la tio n s  p ro v id e  g u id e lin e s  and s ta n d a rd s  fo r  
+u n d e rw a te r a rchaeo lo g ica l r e s e a rc h , th e y  also  reco g n ize  th e  co n tr ib u t io n  
+o f th e  sp o rt d iv in g  com m unity to th e  e xp an d in g  f ie ld  o f u n d e rw a te r 
+e xp lo ra t io n , and reco g n ize  th a t some sh ip w re c k s  a re  b e st su ite d  fo r 
+sp o rt d iv in g  a c t iv it ie s , w ith o u t d ire c t  B o a rd  p re se n ce  o r s u p e rv is io n .
+2 .0 2 : A u th o r ity
+312 CMR 2 .0 0  is issu ed  p u rs u a n t to M .G .L .  c .  6 , s s .  179 and 180; 
+M .G .L .  c . 9 , s .  26 ; M .G .L .  c .  12, s .  11D ; M .G .L .  c . 3 0 , s .  61 ; and 
+M .G .L .  c .  91 , s s .  63 and 72 .
+2 .0 3 : Pu rp o se
+312 CMR 2 .0 0  s ta n d a rd ize s  the p ro ce d u re s  fo r  B o a rd  ad m in is tra tio n  
+and fo r  th e  in v e s t ig a t io n , e x p lo ra t io n , re c o v e ry , re p o rt in g  and 
+p re s e rv a t io n  of sh ip w re c k s  and o th e r u n d e rw a te r a rchaeo lo g ica l 
+re so u rc e s . It  a lso  d e fin es th e  Com m onwealth's in te re s t  in u n d e rw a te r 
+a rchaeo lo g ica l f in d s , and p ro v id e s  fo r  th e  p re s e rv a t io n  and d issem ination  
+of in fo rm ation  about M assach u se tts  u n d e rw a te r h e r ita g e .
+2 .0 4 : A p p lic a b ility  and Ju r is d ic t io n
+(1 ) Bo ard  R o le . T h e  M assach u se tts  Bo ard  of U n d e rw a te r A rchaeo lo -
+T
+19
+312 CM R : B O A R D  O F U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+2.04;. continued
+g ica l R eso u rces  is th e  t ru s te e  of th e  s ta te 's  u n d e rw a te r h e r ita g e . In its  
+e ffo rts  to prom ote the w ise  use of u n d e rw a te r s it e s , th e  Bo ard  se eks  to 
+encourag e th e  p a rt ic ip a tio n  of sp o rt d iv e r s ,  a rc h a e o lo g is ts , h is to r ia n s  
+and o th e rs  w ith  sp ec ia l in te re s ts  and a b ilit ie s  in p re s e rv in g  the 
+u n d e rw a te r h e rita g e  of M a ssa c h u se tts .
+(2 )  Bo ard  D uties and R e s p o n s ib il it ie s . I t  sh a ll be the d u ty  and 
+re sp o n s ib ility  of th e  B o a rd  to enco urag e  th e  d is c o v e ry  and re p o rt in g  of 
+and to p ro te ct and p re s e rv e  h is to r ic a l , s c ie n t if ic  and  archeo lo g ica l 
+re so u rc e s  and in fo rm ation  ab o u t u n d e rw a te r a rchaeo lo g ica l re so u rce s  
+located w ith in  the in lan d  and coasta l w a te rs  of th e  Com m onwealth . T it le  
+to u n d e rw a te r a rch aeo lo g ica l re so u rc e s  located w ith in  th e  in lan d  and 
+coasta l w a te rs  of the Commonwealth is  in th e  Com m onwealth.
+T h e  Bo ard  sh a ll be a u th o rize d  to adopt su ch  b y la w s , ru le s  o r 
+p ro ce d u re s  as th e y  sh a ll deem n e c e s sa ry  and a p p ro p ria te  fo r  the 
+de lin eatio n  o f the B o a rd 's  d u tie s  and th e  D ire c to r 's  d u t ie s , and fo r  the 
+. o peration  o f th e  Bo ard  and com m ittees, th e re o f .
+(3 ) J u r is d ic t io n . A n y  person  who has located a sh ip w re c k  o r o th e r 
+u n d e rw a te r a rchaeo lo g ica l re so u rc e  w ith in  in lan d  o r coasta l w a te rs  of the 
+Commonwealth- o r the lan d s beneath  su ch  w a te rs  sh a ll s e cu re  a perm it 
+from  th e  Bo ard  of U n d e rw a te r A rch aeo lo g ica l R e so u rce s  p r io r  to 
+co n d u ctin g  an y  a c t iv it ie s  th a t may d is tu rb  th e  s ite  o r  re so u rc e . 
+Com pliance w ith  th e  law s and re g u la tio n s  of th e  Bo ard  does not re lie v e  
+an y  perm it ho ld er of th e  o b lig a tio n s imposed b y  o th e r lo ca l, s ta te  and 
+fe d e ra l ag e n c ie s .
+(4 ) A p p l ic a b ih y  to E x is t in g  P e rm its . A ll p e rm its fo r  th e  in v e s t ig a t io n , 
+e xp lo ra tio n  aty/i' re c o v e ry  of u n d e rw a te r a rch aeo lo g ica l re so u rc e s  issu ed  
+by the Bo ard  p r io r  to the e ffe c t iv e  date of th ese  re g u la tio n s  sh a ll be 
+co n sid e red  va lid  u n d e r th ese  re g u la t io n s . Sa id  p e rm its  and perm ittees 
+s h a l l , h o w e ve r , be re q u ire d  to com ply w ith  th e  re g u la tio n s  w ith  re sp e ct 
+to a ll perm itted  action s ta ke n  a fte r  the e f fe c t iv e  date of these  
+re g u la t io n s .
+2 .0 5 : D e fin it io n s  
+»
+A R T IF A C T  - O b ject show ing  human w o rkm an sh ip .
+A S S E M B L A G E  - A co llection  of a sso c ia ted  a r t i f a c t s ,  th e  s ig n if ic a n c e  of 
+w h ich  is  d e fin ed  in la rg e  p a rt  b y  th e ir  a sso c ia tio n .
+B O A R D  - T h e  Board  of U n d e rw a te r A rch aeo lo g ica l R e so u rc e s .
+B U F F E R  ZO N E - A n  area  a ro u n d  a p e rm itted  area  w ith in  w h ich  no f ie ld  
+in ve s tig a tio n  may be u n d e rta k e n  w ith o u t p e rm iss io n  o f th e  B o a rd .
+C O N S E R V A T IO N  - T h e  sta b iliza tio n  of an a r t i f a c t  (b y  chem ica l o r  o th e r 
+m eans) to p re v e n t d e te r io ra tio n  o r d e s tru c t io n  a fte r  rem oval from  th e  
+s ite .
+D A T E  O F S A L V A G E  - see P ro jec t Com pletion D ate .
+D EM O N S T R A B LE  P R O O F - C le a r  and co n v in c in g  ev id en ce  of th e  p re se n ce  
+of an u n d e rw a te r a rch aeo lo g ica l re so u rc e .
+P I R E C T O R  - D ire c to r  of th e  B o a rd  of U n d e rw a te r A rch aeo lo g ica l 
+R e so u rc e s .
+E X C A V A T IO N  A C T IV IT IE S  - F ie ld  in v e s t ig a tio n  w h ich  may en ta il m ajor 
+d o cum entary  re se a rc h  and sys te m atic  rem oval of th e  u n d e rw a te r 
+a rchaeo log ica l re so u rc e s  o r s c ie n t if ic , p re h is to r ic , h is to r ic  o r  o th e r 
+a rchaeo log ica l data from  a g ive n  s ite  o r s it e s .
+2
+20
+312 C M R : B O A R D  O F U N D ER W A T ER  A R C H A E O L O G IC A L  R E S O U R C E S
+05 : con tin ued
+F IE L D  IN V E S T IG A T IO N  - T h e  s tu d y  of the tra c e s  of human c u ltu re  at 
+an y  u n d e rw a te r s ite  by m eans of s u rv e y in g , d ig g in g , sam p lin g , 
+e x c a v a t in g , o r  rem oving su rfa c e  o r s u b su rfa c e  o b je c ts , o r  going on such  
+a location w ith  th a t in te n t .
+H IS T O R IC A L  V A L U E  - Im portance o r s ig n if ic a n c e  to lo c a l, re g io n a l, 
+national o r  in te rn a tio n a l h is to ry  o r  p r e h is to r y . T h e  s ig n if ic a n c e  of an 
+u n d e rw a te r ■ a rchaeo lo g ica l re so u rc e  is  de term ined  b y  its  p o ten tia l to 
+p ro v id e  in fo rm atio n , its  p h y s ic a l co n d it io n , th e  re se a rc h  q u e stio n s  it 
+m ight a n s w e r , o r  its  ed ucationa l o r e x h ib it  v a lu e . It s  va lu e  is also 
+jud g ed  b y  its  im portance in re la t io n sh ip  to known a rch aeo lo g ica l and 
+h is to r ic a l re c o rd s  and fu tu re  re se a rc h  n ee d s .
+IS O L A T E D  F IN D  - A s in g le  u n asso cia ted  a r t i f a c t .
+MUSEUM - A p ro fe ss io n a l in s t itu t io n  w h ich  is a c c re d ite d  b y  the Am erican  
+A sso c ia tio n  of M useums o r m eets e q u iv a le n t s ta n d a rd s  o r w h ich  is 
+a sso c ia ted  w ith  an a c c re d ite d  ed ucatio na l o rg an iza tio n  o r o th e r 
+o rg an iza tio n  ded icated  to th e  p re s e rv a t io n , study-; in te rp re ta t io n  and 
+d isp la y  of s ig n if ic a n t  o b jects  and w h ich  o p e ra tes as a p re s e rv a t io n  and 
+ed ucationa l in s t itu t io n  in th e  p u b lic  in te re s t .
+PER SO N  - A s  th is  term  ap p lie s  to "a p p lic a n t"  o r  "p e rm itte e " , p e rso n  may 
+mean an y  n a tu ra l p e rs o n , legal e n t ity  o r  com bination th e re o f . ' I f  more 
+th an  one su ch  pe rso n  is g ra n te d  a p e rm it , a ll su ch  p e rso n s sh a ll be 
+co n s id e red  to be one and the same pe rso n  re g a rd in g  a ll p e rm it a c t iv it ie s .
+P R O JE C T  C O M P LET IO N  D A T E  - T h e  date  on w h ich  th e  B o a rd  has 
+ap p ro ved  th e  fin a l p ro je c t re p o rt and th e  va lu a tio n  of re co ve re d  
+re so u rc e s .
+R E C O N N A IS S A N C E  A C T IV IT IE S  - F ie ld  in ve s t ig a tio n  w h ich  may en ta il 
+docum entary  re se a rc h  and sm all s c a le , n o n -d is ru p t iv e  f ie ld  in ve s t ig a tio n  
+fo r  the p u rp o se  of lo cating  and id e n t ify in g  th e  u n d e rw a te r a rchaeo log ica l 
+re so u rc e s  w h ich  e x is t  w ith in  a g ive n  a re a , o r fo r  m on ito ring  and 
+p re s e rv in g  p re v io u s ly  id e n tif ie d  re so u rc e s .
+R EM O TE S E N S IN G  - T h e  body o f s c ie n t if ic  te ch n iq u e s w h ich  re ve a l the 
+p resen ce  of u n d e rw a te r data w ith o u t d ire c t  p h y s ic a l co n tact w ith  su ch  
+d a ta . Remote se n s in g  te ch n iq u e s  in c lu d e  b u t a re  not lim ited to  proton 
+m agnetom etry , so n a r sc a n n e rs  and p h o to g ra p h y .
+R E S O U R C E  - see U n d e rw a te r A rch aeo lo g ica l R e so u rc e .
+S H IP W R E C K  - T h e  rem ains o f a s h ip , boat o r o th e r ve s se l and its  
+a n c h o rs , c a rg o , g e a r , h u l l ,  r ig g in g , s a i ls ,  s p a r s , s u p e r s t ru c tu r e  and 
+an y  o th e r equ ipm ent o r  co n te n ts of th e  ve s se l o r  an y  p o rtio n  th e re o f .
+S I T E  - An a rea  d esig n ated  fo r  p e rm itted  re co n n a is sa n ce  o r e xca va tio n  
+a c t iv it ie s .
+U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E  - A n y  of th e  fo llow ing  
+w h ich  have  h is to r ic  v a lu e  and a re  located w ith in  th e  in lan d  o r coasta l 
+w a te rs  of th e  Comm onwealth o r th e  lan d s u n d e r su ch  w a te r s : abandoned 
+p ro p e rt ie s , a r t i f a c t s ,  t re a s u re  t r o v e , o r  su n ke n  sh ip s  w h ich  have  
+rem ained unclaim ed fo r  one h u n d red  (1 00 ) y e a rs  o r more o r  th a t a re  
+de term ined  to  have  a va lu e  of f iv e  th o u san d  d o lla rs  ($ 5 ,0 0 0 ) o r  m ore ; o r 
+o th e r o b je c ts , one h u n d red  (1 00 ) y e a rs  old o r m ore , o r  ju d g ed  b y  the 
+Bo ard  to have  h is to r ic a l v a lu e , th a t a re  located in s id e , up o n , o r a round  
+u n d e rw a te r a rch aeo lo g ica l re so u rc e s .
+3
+21
+312 C M R : B O A R D  O F U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+2 .0 6 : Pe rm it A p p lica tio n s
+No person may rem ove, d is p la c e , damage o r d e s tro y  an y  u n d e rw a te r 
+a rchaeo log ica l re so u rce  e xce p t in co n fo rm ity  w ith  a p e rm it issu ed  by the 
+B o a rd  as p ro v id e d  in 312 CMR 2 .0 0 .
+A n y  q u a lif ie d  person  d e s ir in g  to co n d u ct an y  ty p e  of e xp lo ra t io n , 
+re c o v e ry  o r sa lvag e  o p e ra t io n s , in the co u rse  of w h ich  an y  re so u rc e  may 
+be rem oved , d isp laced  o r d e stro ye d  sh a ll f i r s t  make ap p lica tio n  to the 
+B o a rd , th ro u g h  the D ire c to r , fo r  a pe rm it to co n d u ct su ch  o p e ra t io n s .
+(1 ) A p p lication  F o rm s . A p p lica tio n s  fo r  p e rm its  sh a ll be su bm itted  on 
+form s p ro v id e d  b y  the D ire c to r . O n ly  ap p ro ved  form s o r photocopies of 
+th e se  form s sh a ll be c o n s id e re d .
+(2 )  C o n f id e n t ia l ity . A ll re co rd s  p e rta in in g  to a p e rm it ap p lica tio n  sh a ll 
+rem ain c o n fid e n tia l u n t il th e  ap p lica tio n  is ap p ro ved  u n le ss  re leased  by
+. . .  th e . a p p lica n t . If  a p e rm it is  d e n ie d , a ll re c o rd s  p e rta in in g  to a pe rm it 
+ap p lica tio n  sh a ll rem ain co n fid en tia l u n le ss  re leased  b y  th e  a p p lica n t . 
+W hile the g e n e ra l location and d e sc rip t io n  of a re so u rc e  sh a ll be made 
+p u b lic  and p u b lish ed  as p a rt  of the agenda fo r  th e  B o a rd 's  m eetin g , the 
+e x a c t  location- of th e  re so u rc e  s h a l l , upon re q u e st of the 
+a p p lica n t/p e rm itte e , be co n sid e red  c o n fid e n tia l a f te r  is su a n c e  o n ly  if  the 
+s ite  is in c lu d e d  in th e  In v e n to ry  of H is to r ic  and A rch aeo lo g ica l A s se ts  of 
+th e  Commonwealth p u rs u a n t to M .G .L .  c . 9 , s . 26A m ainta ined  by the 
+S ta te  A rc h a e o lo g is t .
+(3 )  A p p lica tio n  C o n te n ts . A com plete ap p lica tio n  sh a ll con ta in  at a 
+m inim um , b u t not be lim ited to , th e  fo llo w in g :
+(a )  A d e sc rip tio n  of the n a tu re  of th e  re so u rc e  and dem onstrab le  
+proof th a t the re so u rc e  is p re se n t at th e  proposed  s ite .
+(b )  A p ro je c t d e sc rip t io n  w h ich  in c lu d e s th e  p u rp o se  and goals of 
+the p roposed p ro je c t p la n .
+( c )  A d e sc rip tio n  of the p ro je c t p la n , in c lu d in g  an y  docum entary  
+re s e a rc h , o n -s ite  e x p lo ra t io n , proposed  re c o n n a is sa n c e , te s t in g , 
+a n d /o r e xcava tio n  a c t iv it ie s .
+(d )  A p ro jec t sch e d u le .
+• (e )  A p e rso n n e l/o rg a n iza tio n  c h a r t  w h ich  id e n tif ie s  a ll key
+p e rso n n e l, th e ir  q u a lif ic a t io n s , d u tie s  and re sp o n s ib ilit ie s  (in c lu d in g  
+b u t not lim ited to docum entation th a t a ll d iv e rs  a re  c e r t i f ie d . )
+( f )  Id e n t if ica t io n  of th e  P ro je c t D ire c to r  and (w h e re  a p p ro p ria te ) 
+P ro jec t A rch ae o lo g is t w ith  ap p ro p ria te  q u a lif ic a t io n s .
+(g )  A p ro jec t b u d g e t.
+(h )  A d e sc rip tio n  of th e  p lan s to docum ent a c t iv it ie s  and f in d s .
+( i ) A  d e sc rip tio n  of th e  a r t i f a c t  co n se rva tio n  p ro g ram .
+( j )  A  d e sc rip tio n  of th e  in v e n to ry  and cata lo gue w h ich  sh a ll be 
+m ainta ined  fo r  a ll re co ve re d  a r t i f a c t s .
+( k )  A copy of an ap p ro ved  ch a rt/m a p  c le a r ly  in d ic a t in g  th e  
+req u ested  s ite .
+( l) T h e  la t itu d e  and lo ng itud e  of th e  c e n te r  po in t o f the req u ested  
+perm it a re a .
+(m ) T h e  ap p lica tio n  fee .
+(n )  T h e  s ig n a tu re  of th e  P ro je c t D ire c to r  and th e  P ro jec t 
+A rch aeo lo g is t w h e re  th e  Bo ard  re q u ire s  th a t  one be ap p o in te d .
+(o ) Fo r e xcava tio n  p e rm its  o n ly , an a p p lica n t sh a ll be e ighteen y e a rs  
+of age o r o ld e r . I f  a co rp o ra tio n , th e  ap p lica n t sh a ll p ro v id e  its  
+M assach u se tts  c e r t if ic a te  of in co rp o ra tio n  o r  c e r t if ic a te  of doing 
+b u s in e s s .
+(p )  A statem ent d e sc r ib in g  th e  a p p lica n t's  c u r re n t  o r p ro sp e c tiv e  
+f in a n c ia l a b ility  to c a r r y  out th e  f ie ld  and la b o ra to ry  a c t iv it ie s  
+d e sc rib e d  in the a p p lica t io n .
+(4 )  Subm ission  and R e ce ip t of A p p lic a t io n s . A com pleted ap p lica tio n  
+form  and co n ten ts sh a ll be f ile d  w ith  th e  D ire c to r  and sh a ll be date and 
+tim e stam ped when f i le d .
+4
+-V 22
+312 CM R : BO A R D  O F U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+2 .0 6 : continued
+A p p lica tio n s  sh a ll be rev iew ed  in ch ro no lo g ica l o rd e r  of time and date 
+stamp at re g u la r  m eetings of the Board  to de term ine  com pleteness of 
+a p p lica tio n . O n ly  com plete ap p lica tio n s  w ill be deemed re c e ive d  b y  the 
+B o a rd .
+I f ,  upon re v ie w , fu r th e r  in fo rm ation  is re q u ire d  of th e  p e rm itte e , the 
+perm ittee sh a ll be so in fo rm ed . A  p e rm it ap p lica tio n  w h ich  is determ ined  
+to be incom plete w ill lose p r io r it y  s ta tu s .
+(5 ) A p p lica tio n  Fe e . A ll a p p lica tio n s  fo r  new s ite s  o r fo r  renew al of 
+p re v io u s ly  pe rm itted  a re a s  sh a ll be accom panied b y  th e  ap p lica tio n  fee . 
+F a ilu re  to subm it the ap p lica tio n  fee  o r d ish o n o r o f th e  ch e ck  sh a ll be a 
+b a s is  fo r  re fu sa l of the a p p lica t io n . T h e re  sh a ll be no ad d itio n a l fee 
+when th e re  is  a chang e in pe rm it ty p e s  ( e .g ,  from  R eco n n a issan ce  to 
+E x c a v a t io n ) w ith in  the life tim e of an e x is t in g  p e rm it. Fee sch e d u le s  a re  
+a va ila b le  from  th e  B o a rd .
+2 .0 7 : Perm it A p p lica tio n  R ev iew  and N otifica tion
+( 1 )  '- R e v ie w . Pe rm it ap p lica tio n s  sh a ll be rev iew ed  at re g u la r  m eetings 
+of the B o a rd . O n ly  com plete ap p lica tio n  docum ents f ile d  at lea s t 10 d ays 
+in ad van ce  of p u b lic  notice  be ing  se rv e d  ann o unc ing  a re g u la r ly  
+sched u led  m eeting sh a ll be co n sid e red  at th a t m eetin g . T h e  a p p lica n t 
+sh a ll be p re se n t at the Bo ard  m eeting w hen th e  ap p lica tio n  is  c o n s id e re d . * 
+T h e  Bo ard  s h a ll , a t its  m eetin g , make a d e term in ation  of w h e th e r o r not 
+to is su e  a p e rm it.
+(2 ) R ev iew  C r i t ie r ia . T h e  re v ie w  c r it e r ia  in c lu d e  dem on strab le  p roo f of 
+the p resen ce  of a re so u rc e , the q u a lif ic a t io n s  of p ro je c t p e rs o n n e l, the 
+a p p ro p ria te n e ss  of th e  p roposed p ro je c t p la n , te c h n iq u e s , p ro ce d u re s  
+and m ethodologies, a dem onstration  of the a p p lica n t s f in a n c ia l a b ility  to 
+c a r r y  the p ro jec t p lan to com p le tion , ev id e n ce  th a t th e  o p e ratio ns 
+d e s ire d  in v o lv e  u n d e rw a te r a rchaeo lo g ica l re s o u rc e s , and ev id en ce  th a t 
+sa id  o p e ratio ns a re  in th e  p u b lic  in te re s t .
+» (3 ) N o tif ica tio n . Upon th e  action of th e  B o a rd , th e  D ire c to r  sh a ll mail
+to the a p p lica n t a pe rm it docum ent o r  n o tifica t io n  of den ia l s ta t in g  the 
+reaso ns th e re fo r . T h e  perm it is  e f fe c t iv e  on th e  date  of Bo ard  action 
+and th e  perm it docum ent sh a ll in c lu d e , b u t is  not lim ited to , the 
+p e rm ittee 's nam e, th e  time period  c o v e re d , th e  location of th e  perm it 
+a re a , the typ e s  of au th o rized  a c t iv i t ie s , re p o rt in g  re q u ire m e n ts , an y  
+lim ita tio n s on the p e rm ittee 's  a c t iv i t ie s , and sh a ll p ro v id e  fo r  th e  
+te rm ination  of th e  r ig h ts  of the perm ittee  upon v io la tio n  of an y  of th e  
+te rm s of the p e rm it. A ll p e rso n s u n d e rta k in g  a c t iv it ie s  at a p e rm it s ite  
+sh a ll have  immediate access to  p e rm it docum ents and p ro d u ce  su ch  
+docum ents fo r  law en fo rcem ent p e rso n n e l, Bo ard  m em bers, o r  ag en ts of 
+th e  B o a rd .
+(4 ) Com pliance w ith  O th e r S ta tu te s  and R e g u la t io n s . Pe rm its a re  
+cond itioned  upon and su b je c t to com pliance w ith  o th e r fe d e ra l, s ta te , and 
+local s ta tu te s  and re g u la t io n s , in c lu d in g  b u t not lim ited to th e  W etlands 
+P ro tection  A c t , th e  W ate rw ays A c t ( M .G .L .  c . 91 , D re d g in g  P e rm it ) , th e  
+D epartm ent of W ater Po llu tion  (W ater Q u a lity  C e r t i f ic a t e ) .  Pe rm ittees 
+sh a ll not commence w o rk  at p e rm it s ite s  u n til th e y  a re  in com pliance w ith  
+a ll ap p licab le  re q u ire m e n ts .
+2 .08 : Is su a n ce  of Perm its
+T h e  Bo ard  issu e s  perm its to p e rso n s who h ave  located a sh ip w re c k  o r 
+o th e r re so u rce  fo r  p u rp o ses of in v e s t ig a t io n , e x p lo ra t io n , r e c o v e ry , 
+re p o rt in g , a n d /o r co n se rva tio n  of u n d e rw a te r a rch aeo lo g ica l re so u rc e s  if  
+th e  Board  deems th a t  such  o p e ratio ns a re  in th e  p u b lic  in te re s t . No 
+person sh a ll d is tu rb  a re so u rce  w ith o u t th e  B o a rd 's  p e rm iss io n , e xce p t 
+fo r  minimal a r t ifa c t  co llection  (e n ta ilin g  minimal s ite  d is ru p t io n ) fo r
+5
+o n
+f i O
+312 9 M R : B O A R D  O F U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+2 .0 8 : continued
+p u rp o ses of e s ta b lish in g  th e  e x is te n c e  o f an u n d e rw a te r a rchaeo log ica l 
+re so u rc e . A ll re co ve red  a r t i fa c ts  sh a ll be rep o rte d  to the B o a rd . 
+P e rm its  sh a ll not be issu e d  in th e  ab sence  of dem on strab le  proof of the 
+e x is te n c e  o f a re so u rc e .
+(1 ) Perm it T y p e s . T h e  Bo ard  is su e s  two k in d s o f p e rm its , one fo r  
+re co n n a issan ce  and one fo r  e x c a v a t io n .
+(a )  R eco n n a issan ce  - T h is  p e rm it is  g ran te d  fo r  th e  n o n -d is ru p t iv e  
+in sp ectio n  and id e n tif ica tio n  of an u n d e rw a te r a rch aeo lo g ica l re so u rc e  
+and is  c h a ra c te r iz e d  b y  m inimal s ite  d is tu rb a n c e . T h e  p u rp o se  of the 
+re co n n a issan ce  perm it is to in v e n to ry  the s i t e , to p ro te c t th e  
+d is c o v e re r 's  in te re s t  in th e  s ite , and to make a v a ila b le  the p ro tection  
+and e x p e r t is e  of th e  B o a rd . R eco n n a issan ce  a c t iv it ie s  sh a ll be lim ited 
+to h is to r ic a l re s e a rc h , remote se n s in g , v is u a l o r  e le c tro n ic  
+o b se rv a tio n , m ap p in g , and lim ited co llection  of a r t i f a c t s  found  w ith o u t 
+e x c a v a t io n , so le ly  fo r  th e  p u rp o se  of id e n tif ica tio n  o r p ro te c t io n . A ll 
+re so u rce s  co llected  sh a ll be m apped, docum ented and c o n se rv e d .
+(b )  E xc a v a t io n  - E xc a v a t io n  p e rm its  a re  g ran te d  to those who w ish  
+to u n co ve r a n d /o r  re c o v e r  a rch aeo lo g ica l re so u rc e s  th ro u g h  th e  use 
+of d is ru p t iv e  in ve s t ig a tio n  te c h n iq u e s . D is ru p t iv e  in ve s tig a tio n  
+te ch n iq u e s in c lu d e : the sy s te m a tic  rem o va l, in sam ple o r in e n t ir e ty , 
+of a r t ifa c ts  o r  o th e r re so u rc e s  from  th e ir  co n te x t of d is c o v e ry ; o r  the 
+use . of e xca va tio n  tools o r  te ch n iq u e s (s u c h  as b lo w e rs , a i r l i f t s ,  
+su c t io n , e t c . )  to exp o se  re so u rc e s  w h ich  a re  b u rie d  in th e  seabed o r 
+lake  o r r iv e r  bottom s. S ta n d a rd s  fo r  a rch aeo lo g ica l r e c o v e ry , 
+re co rd in g  and re p o rt in g  of u n d e rw a te r s ite s  sh a ll be m ainta ined  u n d e r 
+an e xca va tio n  p e rm it. A ll re co ve re d  re so u rce s  sh a ll be m apped, 
+docum ented and c o n se rv e d .
+(2 ) Pe rm it C h a r a c te r is t ic s .
+(a )  D u ratio n  - T h e  Bo ard  may issu e  a perm it fo r  a pe riod  of one (1 ) 
+y e a r  upon re v ie w  and ap p ro va l o f a pe rm it ap p lica t io n . Pe rm its may 
+be renew ed upon p ro p e r reap p lica t io n  (u n d e r  312 CMR 2 .1 2 ) .
+(b )  E x c lu s iv i t y  - A p e rm it g iv e s  th e  perm ittee th e  so le use  of the 
+g ran te d  s ite  fo r  the p u rp o ses  sp e c ifie d  in the perm it to the e xc lu s io n  
+of all o th e r p e rso n s .
+( c )  Num ber of Pe rm its - No m ore than  one exca va tio n  perm it may be 
+held b y  a p e rm ittee  at an y  g ive n  tim e , and a tota l of no more than  two 
+perm its may be held b y  a pe rm ittee  at an y  g ive n  tim e.
+(d )  Perm it A re a  - T h e  s iz e  of th e  perm it area  sh a ll re f le c t  
+c ircu m sta n ce s  at th e  s it e , in c lu d in g  w o rk in g  co nd itio ns and 
+an tic ip a te d  a rch aeo lo g ica l re so u rc e s . T h e  perm it a rea  sh a ll c o v e r  as 
+sm all and w e ll-d e fin e d  a g e o g rap h ic  e x te n t as th e  B o a rd  deems 
+reaso nab le  and a p p ro p ria te  fo r  th e  a c t iv it y  to  be co n d u cte d . In 
+d e te rm in ing  th e  s ize  of a p e rm itted  a re a , th e  B o a rd  sh a ll c o n s id e r two 
+ca te g o rie s of sh ip w re c k  s ite s :
+1. D isc re te  - A d is c re te  s ite  has c le a r ly  d e fin ed  s ite  lim its , e .g .  
+a s in g le  ve sse l w h ich  is la rg e ly  in ta c t ; and
+2 . Am orphous - An am orphous sh ip w re c k  s ite  is  c h a ra c te r iz e d  b y  
+s in g le  o r m u ltip le  sh ip w re c k s  w h ich  a re  b roken  u p , sc a tte re d  o r 
+la rg e ly  b u r ie d .
+W here p e rm its a re  Issu e d  fo r  an am orphous s it e , th e  maximum 
+perm it area  sh a ll be one (1 )  n au tica l m ile s q u a re . A s s ite  co nd itio ns 
+v a r y ,  th e  Bo ard  sh a ll use  its  d is c re t io n  in d e te rm in in g  perm itted  area 
+s ize  and a c t iv it ie s  on a c a se -b y -c a s e  b a s is . In no case  sh a ll a 
+pe rm ittee  be g ran te d  an exp an s io n  of a s ite  u n le ss  th e  Bo ard  is 
+p re sen te d  w ith  dem on strab le  p roo f th a t asso c ia ted  a rchaeo log ica l 
+re so u rce s  a re  p re se n t in th e  so u g h t fo r  a rea  and th a t  th e  exp an s io n  
+would be ju s t if ie d .
+(e )  B u f fe r  Zones - T h e  Bo ard  sh a ll e s ta b lish  a 0 .2  n au tica l m ile 
+b u ffe r  zone aro und  each p e rm it a re a . T h e re  sh a ll be a 0 .4  n au tica l 
+m ile b u ffe r  zone between ad jace n t pe rm it a re a s .
+6
+24
+312 CM R : B O A R D  OF U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+2 .0 8 : continued
+(3 ) C o n flic t in g  C la im s . I f  th e re  a re  more than one ap p lica tio n  to the 
+same re so u rce  o r to re so u rc e s  in c lo se  p ro x im ity , p r io r it y  sh a ll be g iven  
+to th e  f i r s t  pe rso n  to f ile  a com plete a p p lica t io n . A p r io r it y  p re fe re n c e  
+may be lo st b y :
+(a )  fa i lu re  to su b s ta n t ia l ly  com ply w ith  ap p lica tio n  re q u ire m e n ts ;
+(b )  fa i lu re  to ab ide b y  th e  la w s , re g u la t io n s , o r co nd itio ns 
+g o v e rn in g  th e  a p p lic a n t's  o r p e rm ittee 's  a c t iv it ie s ;
+( c )  chang e of: c irc u m sta n c e s  in d ic a t in g  the- in a b ility  o f the 
+a p p lica n t/p e rm itte e  to com p eten tly  u n d e rta k e  th e  a c t iv it ie s ;
+(d )  po tentia l damage to the re s o u rc e ; o r
+(e )  o th e r sp ec ia l c irc u m sta n c e s  as de term ined  b y  th e  B o a rd .
+2 .0 9 : Pe rm ittee  A c t iv it ie s  and R e sp o n s ib ilit ie s
+. CD , G e n e ra l S ta n d a rd s  fo r  a ll P e rm its . Pe rm ittees sh a ll be exp ected  to 
+pe rfo rm  all e lem ents of the w o rk  p lan  ' as ap p ro ved  b y  th e  B o a rd , 
+n o t ify in g  th e  Bo ard  in w r it in g  and im m ediate ly of a n y  chang e a ffe c t in g  
+the ap p lica tio n  o r re so u rc e  (s u c h  as id e n t it y , s e c u r it y , p h ys ica l 
+c o n d it io n s ,, u n a n tic ip a te d  f in d s , e t c . )  Pe rm ittees sh a ll a lso  be exp ected  
+at a ll tim es to p ro te c t th e  re so u rc e s  from  d e s tru c t io n  and lo ss . 
+Pe rm ittees ' a c t iv it ie s  sh a ll be in- co n fo rm ity  w ith  a ll ap p lica b le  la w s , 
+re g u la tio n s  and p e rm it co n d it io n s .
+(2 )  A d d itio n a l S ta n d a rd s  fo r  E xc a v a t io n  A c t iv i t ie s .
+(a )  In t ro d u c t io n . B ecau se  e xca va tio n  a c t iv i t ie s , b y  d e fin it io n , 
+d e s tro y  th e  reco rd  le ft  b y  tim e , th e  perm ittee  has a re s p o n s ib ility  to 
+m ainta in  high s ta n d a rd s  fo r  e xca va tio n  and c o n se rva tio n  and s ta y  in 
+ongoing co n ta ct w ith  the B o a rd .
+(b )  S ta n d a rd s  fo r Perm ittees^  Th e -p e rm itte e  s h a ll :
+1 . A s se s s  the ad eq u acy  of h is / h e r  q u a lif ic a t io n s  fo r  the dem ands
+of the p ro je c t , and m in im ize in ad eq u ac ie s b y  a c q u ir in g  ad d itio n a l 
+e x p e r t is e , b y  b r in g in g  in asso c ia te s  w ith  th e  needed
+q u a lif ic a t io n s , o r  b y  m o d ify in g  th e  scope of th e  p ro je c t ;
+2 . Be  w ell in form ed about re le v a n t p re v io u s  re s e a rc h ;
+• 3 . Deve lop a p ro je c t p lan w h ich  sp e c if ie s  th e  o b je c t iv e s  of th e
+p ro je c t , ta k e s  into  acco u n t p re v io u s  re le v a n t r e s e a rc h , em ploys a 
+su ita b le  m ethodology, and p ro v id e s  fo r  use of th e  re so u rc e  
+c o n s is te n t w ith  th e  o b je c t iv e s  of th e  p ro je c t ;
+4 . E n s u re  th e  a v a ila b il ity  of ad equate s ta f f  and su p p o rt fa c il it ie s  
+to c a r r y  th e  p ro je c t to com p le tion , and of ad equ ate  c u ra to r ia l and 
+co n se rva tio n  fa c il it ie s  fo r  a r t i f a c t s ,  o th e r o b je c ts , and re c o rd s ; 
+and
+5 . Follow  h is / h e r  p ro je c t p lan  e xc e p t to  th e  e x te n t th a t u n fo rse en  
+c irc u m sta n c e s  w a r ra n t  its  m o d ifica tio n . T h e  perm ittee  sh a ll 
+c o n su lt  w ith  th e  B o a rd  in o rd e r  to m odify  s ig n if ic a n t ly  th e  
+re se a rc h  p la n .
+( c )  A rch aeo lo g ica l S ta n d a rd s .
+1 . I f  a r t i fa c ts  o r  o th e r o b jec ts  a re  co lle c te d , a system  fo r  
+id e n t ify in g  and re co rd in g  th e ir  p ro ve n ie n ce s  sh a ll be m a in ta in ed ;
+2 . U n co llec tab le  e n t it ie s  su ch  as en v iro n m en ta l d a ta , d iv e r 's  
+o b s e rv a t io n s , depositional s t r a ta , and th e  l ik e , sh a ll be fu l ly  and 
+a c c u ra te ly  reco rd ed  b y  a p p ro p ria te  m eans, and th e ir  locations 
+no ted ;
+3 . I f  f ra g ile  specim ens a re  u n co ve red  o r removed from  th e ir  
+d epositiona l c o n te x ts , th e  p e rm ittee  sh a ll p ro v id e  a p p ro p ria te  
+co n se rv a tio n  s e rv ic e s  in o rd e r  to p re s e rv e  o r m inim ize 
+d e te r io ra tio n  of th e  sp ec im en s;
+4 . T h e  m ethods em ployed in data co llection  sh a ll be fu l ly  and 
+a c c u ra te ly  d e sc r ib e d . S ig n if ic a n t  s t ra t ig ra p h ic  and asso c ia tio na l 
+re la t io n sh ip s  among a r t i f a c t s ,  o th e r sp ec im en s , and c u ltu ra l and 
+en v iro n m en ta l fe a tu re s  sh a ll a lso  be fu l ly  and a c c u ra te ly  re c o rd e d ;
+5 . A ll re c o rd s  sh a ll be in te llig ib le  to the B o a rd ;
+7
+n
+D
+312 CM R : B O A R D  O F U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+2 .0 9 : continued
+6 . D u rin g  rem o va l, a n a ly s is  and s to rag e  of specim ens and reco rd s  
+in the la b o ra to ry , the perm ittee  sh a ll ta k e  p re ca u tio n s  to e n su re  
+th a t c o rre la t io n s  between th e  specim ens and th e  f ie ld  re c o rd s  a re  
+m ain ta in ed , so th a t p ro v e n ie n c e , co n te x tu a l re la t io n sh ip s  and the 
+lik e  a re  not co n fu se d , o b scu re d  o r lo s t ;
+7 . T h e  Perm ittee  s h a ll , in the p u b lic  in te re s t , d issem in ate  the
+re su lt s  of h is / h e r  w o rk  w ith in  one y e a r  of th e  p ro je c t com pletion 
+d a te . ; :
+8 . V io la tio n  o f th ese  s ta n d a rd s  is g ro u n d s fo r  revo catio n  o f a 
+p e rm it.
+(3 ) R e p o rt in g .
+(a )  M aintenance of R e c o rd s . A perm ittee  is re q u ire d  to keep ,
+m a in ta in , and make a va ila b le  to th e  Bo ard  d e ta iled  and a c c u ra te
+reco rd s  o f a ll a c t iv it ie s , in c lu d in g  re c o n n a is sa n c e , e x c a v a t io n , 
+a r t ifa c t  r e c o v e ry , co n se rva tio n  and re so u rc e  d isp o s it io n . Pe rm ittees 
+sh a ll keep the Bo ard  ap p rise d  of a ll re so u rc e s  d isco v e re d  or 
+re c o v e re d , m aking m onth ly  re p o rts  d u r in g  p e rio d s of f ie ld
+in v e s t ig a t io n .. T h e  Board  , m ay , in  a d d it io n , re q u ire  p e rio d ic  w ritte n  
+o r o ra l re p o rts  of p ro je c t a c t iv i t ie s , and may m ake su ch  req u irem en ts 
+a cond ition  of th e  p e rm it. F a ilu re  to p ro v id e  re p o rts  o r  o th e r
+in form ation  as req u ested  and w ith in  the re q u ire d  time may be th e  
+b a s is  fo r  te rm inatio n  of th e  p e rm it o r  re fu sa l to renew  sa id  p e rm it.
+<b ) A n n u a l R e p o r ts . Pe rm ittee  a c t iv it ie s  sh a ll be conducted  w ith  
+the o b je c t iv e  of d issem in atin g  th e  know ledge ga ined  by the 
+in v e s t ig a t io n . T h e  perm ittee  sh a ll be re sp o n s ib le  fo r  f i l in g  a 
+ty p e w r it te n  A n n u a l R ep o rt no la te r  th t i j^ fh ir t y  (3 0 ) d a ys  p r io r  to the 
+perm it e xp ira t io n  d a te . R e p o rts -# sh a ll in c lu d e  re le v a n t m aps, 
+docum ents, d ra w in g s  and p h o to g ra p h s . Te n  cop ies of the A nnual 
+R ep o rt sh a ll be f ile d  w ith  the B o a rd . A t a m inim um , A n n u a l R ep o rts  
+sh a ll in c lu d e :
+1. In d ica tio n  of com pliance w ith  th e  p ro je c t p lan  o r , w h e re  th e re  
+have  been ch an g es in the p la n , reaso n s fo r  su ch  c h a n g e s .
+2 . An update of any  chang es in in fo rm ation  co n ta ined  in the 
+ap p lica t io n , su ch  as th e  p ro je c t b u d g e t, p e rso n n e l and 
+o rg an iza tio n a l c h a r t ,  e tc .
+3 . A  d e sc rip t io n  of th e  a re a .
+4 . A d e ta iled  sum m ary of th e  p ro je c t a c t iv it ie s  d u r in g  th e  
+p reced in g  y e a r , in c lu d in g  a d e sc rip t io n  and ju s t if ic a t io n  of th e  
+p ro jec t p la n , as w ell as m ethodologies and re se a rc h  te ch n iq u e s 
+u se d .
+5 . An ap p ro ved  map of th e  p e rm it a rea  show ing  w h e re  f ie ld  
+in v e s t ig a tio n s  w ere  co n d u cted .
+6 . A s ite  map show ing re la t iv e  locations o f a n y  reco ve red  
+a r t ifa c ts  and the re s u lt s  of an y  te s t in g  (rem ote o r  o th e rw is e ) .
+7 . A d e sc rip t io n  of the known and exp ected  a rchaeo log ica l 
+re so u rc e s .
+8 . An in v e n to ry  and cata log  of a n y  re co ve re d  a r t i f a c t s ,  in c lu d in g  
+a d e sc rip tio n  of th e  lo ca tio n , and th e  co n te xtu a l and s t ru c tu ra l  
+c h a ra c te r is t ic s  of each re co ve re d  a r t i f a c t , and an acco u n tin g  of 
+th e  p re se n t cond ition  of su ch  f in d s .
+9 . A com plete l is t in g  of so u rc e s , in c lu d in g  in d iv id u a ls , re co rd s
+and l i te r a t u r e , w h ich  w ere  co n su lted  d u rin g  th e  f ie ld
+in v e s t ig a t io n .
+10. Ph o tog rap hs an d /o r sk e tch e s  o f s ig n if ic a n t  fe a tu re s .
+11. A d e sc r ip t io n  of the a r t i fa c t  c o n se rva tio n  p rogram .
+12. A n y  h y p o th e se s , co n c lu s io n s  o r in s ig h ts  w a rra n te d  b y  the 
+w o rk  com pleted .
+( c )  P ro je c t Com pletion R e p o rt . When th e  Bo ard  d ecid es th e  p ro jec t 
+is com plete , th e  perm ittee  sh a ll subm it to th e  B o a rd  a co m p reh en s ive  
+ty p e w r it te n  re p o r t , sy n th e s iz in g  all th e  m ateria l of p re v io u s  re p o r ts , 
+re co u n tin g  the h is to ry  of th e  p ro je c t , in d ic a t in g  th e  f in a l r e s u lt s  of 
+the w o rk , and g iv in g  a com plete acco u n tin g  and in v e n to ry  of all
+8
+a--
+2 6
+312 CM R : B O A R D  O F U N D ER W A T ER  A R C H A E O L O G IC A L  R E S O U R C E S
+09 : continued
+a r t i f a c t s .  A com plete se t of all p ro je c t d ocum entation , in c lu d in g  all 
+f ie ld  n o te s , lo g s , m aps, p la n s , p h o to g ra p h s , and d ra w in g s  generated  
+d u rin g  th e  re s e a rc h , f ie ld  te s t in g , e x c a v a t io n , la b o ra to ry  and 
+co n se rva tio n  a c t iv it ie s  of th e  p ro je c t sh a ll be subm itted  to the Board  
+fo r  ap p ro va l and re te n tio n  p r io r  to the p ro je c t com pletion d a te .
+(4 ) S ite  S u p e rv is io n .
+( a )  B o a rd  Option-. T h e  B o a rd  m ay re q u ire  o n -s ite  su p e rv is io n  b y  an 
+a rch ae o lo g is t o r o th e r s u p e rv is o ry  p e rso n n e l in cases when th e  
+h is to r ic a l s ig n if ic a n c e  o r m onetary  va lu e  of a s ite  in d ica te s  th a t 
+su p e rv is io n  is n e c e s sa ry  fo r  the p re s e rv a t io n  and p ro te ctio n  of th e  
+re s o u rc e . W here su p e rv is io n  is in d ic a te d , th e  Bo ard  sh a ll de term ine  
+th e  leve l of o n -s ite  invo lvem en t and leve l o f p ro fe ss io n a l e x p e r t is e  
+re q u ire d  of th e  P ro je c t A rch a e o lo g is t o r  o th e r s u p e rv is o ry  p e rso n n e l 
+based on th e  n a tu re  of th e  s ite  and th e  a r t i f a c t s ,  and co n d itio n s o r 
+p rob lem s en co u n te red  o r a n t ic ip a te d .
+(b )  R e sp o n s ib ilit ie s  of P ro jec t A rc h a e o lo g is t . Fo r e v e r y  p ro je c t 
+w he re  th e  Bo ard  re q u ire s  a P ro jec t A rc h a e o lo g is t , it is  th e  P ro jec t 
+A rc h a e o lo g is t 's  re s p o n s ib ility  to see th a t p ro fe ss io n a l a rchaeo lo g ica l 
+s ta n d a rd s  a re  m ainta ined  th ro u g h o u t th e  co u rse  of th e  p ro je c t .
+( c )  D u ties of P ro jec t A rc h a e o lo g is t . S p e c if ic a lly  th e  P ro je c t 
+A rch a e o lo g is t s h a ll :
+1 : D eve lop  a re se a rc h  d esig n  and a p p ro p ria te  p ro ce d u re s  fo r  its  
+im p lem entation ; .
+2 . S u p e rv is e  e xca va tio n  w o rk  on s ite ;
+3 . E n s u re  th a t adequate re c o rd s  a re  m ainta ined  d u rin g  all 
+te s t in g , e x c a v a t io n , and la b o ra to ry  p ro c e d u re s ; and
+4 . M aintain  co n ta ct w ith  the B o a rd , o ffe r in g  both v e rb a l and 
+w r it te n  re p o rts  of a ll s ig n if ic a n t  deve lopm ents as well as p e rio d ic  
+re p o rts  of all p ro je c t a c t iv it ie s .
+(d )  Minimum Q u a lif ica t io n s  of P ro je c t A rc h a e o lo g is t . Minimum q u a li­
+f ic a t io n s  of a P ro je c t A rch ae o lo g is t a re :
+1. A g ra d u a te  d e g ree  o r e q u iv a le n t e xp e r ie n c e  in a rc h a e o lo g y , 
+a n th ro p o lo g y , h is to r y , o r  a c lo se ly  re la te d  f ie ld ;
+2 . D em onstrated  a b il it y  to c a r r y  re se a rc h  to com p le tion , u s u a lly  
+ev id en ced  b y  tim ely  com pletion o f th e s e s , re se a rc h  re p o r ts , o r 
+s im ila r  d o cum ents;
+3 . A t lea s t 15 m onths of p ro fe ss io n a l e xp e r ie n c e  an d /o r 
+sp ec ia lized  t ra in in g  in a rch aeo lo g ica l f ie ld , la b o ra to ry , o r  l ib r a r y  
+re s e a rc h , a d m in is tra t io n , o r  m anagem ent, in c lu d in g  a t lea s t one 
+y e a r  of m aritim e a rch aeo lo g y  e x p e r ie n c e  a n d /o r  sp e c ia lize d  t ra in in g  
+in th e  k in d  of a c t iv it y  th e  in d iv id u a l p roposes to p ra c t ic e ; and
+4 . D iv in g  c e r t if ic a t io n  from  one of th e  recogn ized  national 
+ag e n c ie s .
+(5 ) S e c u r i t y . P r im a ry  re sp o n s ib ility  fo r  se c u r in g  th e  p e rm itted  s ite  
+and all re co ve re d  o r d isco v e re d  re so u rc e s  re s ts  w ith  th e  p e rm ittee . 
+S u b je c t to a p p ro p r ia t io n , th e  B o a rd  may p ro v id e  up to a to ta l o f two 
+m onths of s e c u r it y  p ro tectio n  upon re q u e st b y  the p e rm ittee . I f  
+p ro tection  is  re q u ire d  fo r  more than  two m onth s, th e  perm ittee  sh a ll 
+th e re a fte r  pay  fo r  th e  reaso nab le  co sts  of su ch  p ro te c t io n . T h e  Bo ard  
+may e n te r in to  c o n tra c tu a l a rran g e m en ts w ith  law en fo rcem ent a g e n c ie s , 
+o f f ic e rs  of th e  Commonwealth o r its  s u b d iv is io n s , a n d /o r o th e r s e c u r it y  
+ag ents to se cu re  th e  p u b lic 's  in te re s t  in u n d e rw a te r s ite s .
+(6 ) S u b c o n tra c t in g . A perm ittee  may su b c o n tra c t  the e n t ire  p e rm it o r 
+an y  p o rtion  th e re o f upon ap p ro va l of th e  B o a rd . T h e  o r ig in a l pe rm ittee  
+and su b c o n tra c to r  sh a ll rem ain re sp o n s ib le  fo r  o p e ra tio n s d u r in g  the 
+period  of su b c o n tra c to r 's  a c t iv it ie s . T h e  perm ittee  m ain ta ins u ltim ate 
+re sp o n s ib ility  fo r  all n e c e s sa ry  com m unications w ith  th e  B o a rd .
+9
+Ä  i
+312 CM R : B O A R D  O F U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+2 .1 0 : Perm it S u sp e n s io n . M o d ifica tio n , R evocation  o r N onrenew al
+A perm it may be m od ified , su sp e n d e d , revo ked  o r not renew ed fo r  
+c a u se , in c lu d in g  b u t not lim ited to , p re se n ta tio n  o r d is c o v e ry  of new 
+e v id e n c e , v io la tio n  of the law o r of th ese  re g u la t io n s , v io la tio n  of an y  of 
+th e  term s o r co n d itio n s of the p e rm it, o b ta in in g  the p e rm it by 
+m is re p re se n ta tio n  o r fa i lu re  to d isc lo se  all re le v a n t f a c t s , lack  of 
+a c t iv i t y ,  o r a c t iv it y  th a t  je o p a rd ize s  u n d e rw a te r a rchaeo log ica l 
+re so u rces ..
+(1 )  S u sp e n s io n . I f ,  In th e  B o a rd 's  ju d g m e n t, co n tin u ed  a c t iv it y  
+jeo p a rd ize s  u n d e rw a te r a rchaeo log ica l re so u rc e s , th e  Bo ard  may su sp en d  
+a p e rm it. T h e  Bo ard  may vo te  to su sp e n d  a perm it w ith  good cause  
+w itho u t f i r s t  ho ld ing  a h e a r in g , b u t upon su sp e n sio n  and w ith in  fo u rteen  
+d a y s , sh a ll a ffo rd  th e  perm ittee an o p p o rtu n ity  fo r  an a d ju d ic a to ry  
+h e a rin g  as d e fin ed  in 312 CMR 2 .1 4 . O nce no tice  of su sp e n sio n  has been
+.. . se rv e d  on th e  p e rm ittee , a l l . re co n n a issan ce  o r exca va tio n  a c t iv it y  u n d e r
+th e  perm it sh a ll cease im m ed iate ly , and perm ittee  sh a ll act so as to 
+p re s e rv e  and p ro te c t a ll u n d e rw a te r a rchaeo lo g ica l re so u rc e s  asso c ia ted  
+w ith  the perm itted  a c t iv i t y .
+(2 )  M o d ifica tio n . A f te r  o p p o rtu n ity  to be heard  at a p u b lic  m eeting , 
+th e  Bo ard  may m odify a pe rm it fo r  c a u se . T h e  Bo ard  sh a ll p rom ptly  
+n o t ify  the perm ittee  of a n y  m od ifica tions and th e ir  c a u se .
+(3 ) Revocation  o r  Non re n e w a l.' In  the e ve n t th a t th e  Bo ard  in ten d s to 
+re vo k e  o r re fu se  to renew  a p e rm it , th e  B o a rd  sh a ll show cau se  fo r  
+revo catio n  o r nonrenew al and sh a ll a ffo rd  th e  perm ittee  an o p p o rtu n ity  
+fo r  an a d ju d ic a to ry  h ea rin g  as d e fin ed  in 312 CMR 2 .1 3 .
+2 .1 1 : S ite  In sp ectio n s
+T h e  Bo ard  o r its  au th o rized  ag ents may u n d e rta k e  s ite  in sp ectio n s  to 
+m onitor com pliance w ith  laws and re g u la tio n s  and p e rm its , to p ro v id e  
+g u id an ce  on a c t iv it ie s , to in sp e c t and account fo r  reco ve red  re so u rc e s , 
+an d /o r to v e r i f y  the ad eq u acy  of a r t i fa c t  p re s e rv a t io n  and s e c u r it y  
+’ p ro g ram s.
+T h e  perm ittee  sh a ll allow  m embers of th e  Bo ard  o r th e ir  au th o rized  
+re p re se n ta t iv e s  (up on  p resen ta tio n  of c re d e n t ia ls )  to
+(a )  E n te r  upon and in sp e c t th e  p e rm itted  s ite ;
+(b )  In sp e c t re c o rd s  re q u ire d  u n d e r th e  te rm s and co nd itio ns of the 
+p e rm it;
+( c )  H ave a c c e s s , a t reasonab le  t im e s , to a n y  a rchaeo log ica l 
+re so u rc e s  in th e  p o ssess io n  of o r sto red  b y  th e  perm ittee o r h is /h e r  
+a g e n ts ; and
+(d )  In sp e c t equ ipm ent used in th e  re co n n a is sa n ce  o r e xca va tio n  of 
+th e  p e rm itted  s ite .
+2 .1 2 : Perm it Renew al
+Perm its sh a ll be renew ed y e a r ly ,  su b je c t to an y  chang es in pe rm it 
+te rm s th e  Bo ard  deems a p p ro p r ia te . In th e  e ve n t of com peting perm it 
+ap p lica tio n s at a sp e c if ic  s ite , the Bo ard  sh a ll g iv e  p re fe re n c e  in the 
+is su a n ce  of a pe rm it fo r  su ch  s ite  to p e rso n s c u r re n t ly  p e rm itted  to 
+co n d u ct a c t iv it ie s  at th e  s it e , if  th e  perm ittee  is in fu ll com pliance w ith  
+th e  te rm s and co nd itio ns of th e  p e rv io u s ly -h e ld  p e rm it, th ese  reg u la tio n s  
+and p e rt in e n t la w s . Pe rm ittees se ek in g  re ls su a n c e  of p e rm its  sh a ll 
+subm it an ap p lica tio n  no sooner than  60 d a ys  no r la te r  than  t h ir t y  (3 0 ) 
+d a ys  p r io r  to th e  e xp ira t io n  of th e  e x is t in g  p e rm it. T h e  ap p lica tio n  sh a ll 
+in c lu d e  all th e  In fo rm ation  sp e c ifie d  in 312 CMR 2 .0 6  and a copy of the 
+A n n u a l R e p o rt .
+2 .1 3 : R eso u rce  D isp ositio n
+T h e  fo llow ing  a re  th e  g enera l p r in c ip le s  g o v e rn in g  th e  d isp o s it io n  of
+10
+-* <-»q
+n O
+312 CM R : B O A R D  O F U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+13: continued
+reco ve red  re s o u rc e s , in c lu d in g  iso lated  f in d s . A s each p ro je c t is 
+u n iq u e , the Bo ard  may is su e  sp e c if ic  g u id e lin e s  as ap p ro p ria te  b e fo re  a 
+p ro je c t ’ s com pletion d a te . In  a ll c a s e s , the Commonwealth and the 
+perm ittee  sh a ll act in su ch  a w ay as to p re s e rv e  and p ro te c t ail 
+re co ve red  re so u rc e s  u n til f in a l d isp o s it io n .
+(1 ) T im in g ,
+(a )  B ecau se  both th e  m onetary  and h is to r ic  va lu e  of in d iv id u a l 
+. re co ve re d  a r t ifa c ts  a re  depend ent upon the e n t ire  assem blage from  a
+s it e , re so u rc e s  sh a ll not be d isp o sed  of u n til a f te r  th e  p ro je c t 
+com pletion d a te , i . e .  a ll e x c a v a t io n , c o n se rv a t io n , and re p o rt in g  have  
+. been com pleted to th e  B o a rd 's  s a t is fa c t io n , u n le ss  o th e rw ise
+determ ined  b y  th e  B o a rd .
+(b )  Pe rm ittee  sh a ll d isp o se  of re so u rc e s  w ith in  one y e a r  of th e  
+p ro je c t com pletion d a te , u n le ss  ex ten d ed  b y  th e  Bo ard  w ith  the 
+.a p p ro va l of the S e c re ta ry  of A d m in is tra t io n  and F in a n c e , o r  u n le ss  
+th e  perm ittee  be d e sig n a te d  th e  perm anent cu sto d ian  of th e  re so u rc e s  
+of an y  p o rtio n  th e re o f . In  o rd e r  to re q u e st an e x te n s io n  fo r  th e  
+period  fo r  d isp o s it io n , th e  perm ittee  sh a ll subm it a w r itte n  re q u e st at 
+le a s t two. m onths p r io r  to th e  e x p ira t io n  o f th e  d isp o s it io n  p e rio d .
+(2 ) D is t r ib u t io n  P e rc e n ta g e . T h e  va lu e  of re co ve re d  re so u rc e s  sh a ll be 
+d is tr ib u te d  at the p ro p o rtio n  of 75% to th e  perm ittee  and 25% to the 
+Com m onwealth. T h e  d is tr ib u t io n  may be made in actu a l re co ve re d  
+re so u rc e s  o r the f a i r  m ark e t v a lu e , at th e  e lection  of th e  Bo ard  and w ith  
+the ap p ro va l of th e  S e c re ta ry  of A d m in is tra t io n  and F in a n c e . T h is  
+e lection  sh a ll be made w ith in  s ix  m onths of th e  p ro je c t com pletion d a te . 
+W here the Bo ard  e lec ts  to claim  re co ve re d  re s o u rc e s , it  sh a ll make its  
+se lection  of re so u rc e s  on th e  b a s is  of th e ir  u n u su a l, u n iq u e , o r  h is to r ic  
+va lu e  and sh a ll en d eavo r to re sp e c t an y  s ta ted  p re fe re n c e s  of the 
+perm ittee as to th e  d isp o s it io n  of those re so u rc e s .
+(3 ) P r io r it y  P u rc h a s e . I f  th e  perm ittee  e lec ts  to d isp o se  o f the 
+re so u rce s  o r is  den ied perm anent c u s to d ia n sh ip , th e  Comm onwealth and 
+m useums w ith in  th e  Comm onwealth have  the r ig h t  of f i r s t  p u rc h a se  of the 
+assem blage of re co ve re d  re so u rc e s  fo r  s ix  m onths fo llow ing  th e  p ro je c t 
+com pletion d a te . D u rin g  th is  pe riod  th e  Comm onwealth o r m useums In 
+th e  Comm onwealth may m ake p ro p o sa ls  to th e  Bo ard  fo r  th e  c u ra t io n , 
+c o n se rva tio n  and d is p la y  of th e  re co ve re d  re s o u rc e s . O n ly  p ro p o sa ls  fo r  
+the e n t ire  assem blage o f re co ve re d  re so u rc e s  sh a ll be c o n s id e re d . W here 
+th e re  a re  two o r more p ro p o sa ls , th e  B o a rd  sh a ll se le c t th e  c u ra to r ia l 
+f a c i l it y  th a t d em on stra tes th e  b e st c a p a b ility  fo r  th e  c u ra t io n , 
+c o n se rv a t io n , re se a rc h  and d is p la y  o f th e  assem b lag e . I f  the 
+Commonwealth e x e rc is e s  its  r ig h t  of p r io r it y  p u rc h a s e , it  sh a ll pay  75% of 
+the a p p ra ise d  va lu e  of th e  co llectio n  to th e  p e rm itte e . Sa id  p u rc h a se  
+sh a ll be made and com pleted su b je c t  to  a p p ro p r ia t io n . I f  a museum 
+e x e rc ise s  its  r ig h t  of p r io r it y  p u rc h a s e , it  sh a ll pay  fo r  th e  re so u rc e  at 
+the a p p ra ise d  v a lu e , w ith  75% going to th e  p e rm itte e , 25% to the 
+Com m onwealth .
+(4 ) Pe rm ittee  D isp o s ito n . A f t e r  th e  in it ia l s ix  month period  fo llow ing  
+th e  p ro je c t com pletion d a te , th e  perm ittee  may e lect to d isp o se  of h is /h e r  
+sh a re  (o r  p a rt  th e re o f) of th e  re s o u rc e s . Pe rm ittee sh a ll be gu ided  by 
+the d isp o sit io n  s ta n d a rd s  o u tlin ed  be low , o r  sp e c if ie d  b y  the B o a rd , and 
+sh a ll com plete d isp o sit io n  w ith in  one y e a r  of th e  p ro je c t com pletion date 
+u n le ss  th e  d isp o sit io n  pe rio d  is  e xten d ed  b y  th e  B o a rd . T h e  perm ittee  
+may re ta in  c u sto d ia n sh ip  o r a sh a re  In th e  cu sto d ia n sh ip  of th e  re so u rc e s  
+p ro v id e d  th e  perm ittee  s a t is f ie s  th e  B o a rd  of h is / h e r  com petence as a 
+re sp o n s ib le  cu sto d ian  in th e  p u b lic  in te re s t  (se e  "D e f in it io n s : 
+M u se u m ").
+(5 ) R e so u rce  V a lu a t io n . U n le ss  o th e rw ise  s t ip u la te d , va lu a tio n  is 
+determ ined o n ly  by th e  h is to r ic a l va lu e  of th e  re so u rce  and Its  fa ir
+v a lu e . P ro iec t e xp e n se s  a re  not be be inc lud ed  in th e  va lu a tio n
+11
+29
+312 C M R : B O A R D  OF U N D ER W A TER  A R C H A E O L O G IC A L  R E S O U R C E S
+2 .1 3 : con tin ued
+of a re s o u rc e , e xce p t th a t 75% of th e  reasonab le  e xp e n se s  fo r  a r t ifa c t  
+c o n se rv a t io n , in c lu d in g  re sto ra tio n  b u t not r e c o n s t ru c t io n , can be 
+deducted  from  the fin a l sa le  p r ic e  o r  f in a l de term in ation  o f f a ir  m arket 
+v a lu e . T h e  Bo ard  sh a ll employ one o r any  com bination of th e  fo llow ing  
+m ethods to determ ine the va lu e  of th e  assem blage o r any  p a r t :
+(a )  E x p e r t  V a lu a t io n . T h e  Bo ard  may re q u ire  th a t an ind epen dent 
+va lu a tio n  be u n d e rtak e n  to de term ine  th e  va lu e  of th e  assem blage and 
+it s  in d iv id u a l-p ie c e s . Su ch  va lu a tio n  sh a ll be m ade-at th e  p e rm ittee 's 
+e xp e n se  b y  an e x p e rt  ap p ro ved  b y  th e  B o a rd , fo llow ing  w ritte n  
+g u id e lin e s  su p p lied  b y  the B o a rd .
+(b )  Bo ard  V a lu a t io n . T h e  Bo ard  may ap po in t o r e n te r  into 
+c o n tra c tu a l a rran g e m en ts w ith  an e x p e r t  fo r  the de term in atio n  of the 
+v a lu e  o r to a s se s s  va lu a tio n s  made on b eh a lf of th e  perm ittee  o r  o th e r 
+p a r t ie s .
+( c )  .De m inim is .V a lu a t io n ■ With the ap p ro va l of th e  S e c r e t a ry , the 
+Bo ard  may w a ive  the Com m onwealth's in te re s t  if  th e  de term ined  va lu e  
+of re so u rc e s  from  a p ro je c t a rea  is  le ss  than  $1000 (one th ousand  
+d o l la r s ) .
+C6) D ispo sitio n  S ta n d a rd s  and P ro c e d u re s .
+(a )  W h ereve r p o ss ib le , re so u rc e s  sh a ll be d isposed  of as an 
+assem blage w ith  su p p o rtin g  docum entation .
+(b )  W h ereve r p o ss ib le , re so u rc e s  ¿h a ll be d isp o sed  of at an 
+ap p ro p ria te  c u ra to r ia l fa c i l it y  o r  museum w h ich  has c o n se rv a t io n , 
+c u ra t io n , d is p la y  and re se a rc h  fa c i l it ie s .
+( c )  T h e  Bo ard  m ay, at an y  tim e p r io r  to f in a l d isp o s it io n , e x e rc is e  
+its  a u th o r ity  o v e r  re so u rce s  if  th e re  is a th re a t  to th e ir  p ro te c t io n .
+(d )  R eso u rces  sh a ll not be rem oved from  the Comm onwealth p r io r  to 
+f in a l d isp o s it io n , u n le ss o th e rw ise  allowed b y  th e  B o a rd .
+(e )  A ll o ffe rs  fo r re so u rce  d isp o s it io n  sh a ll be f ile d  w ith  the Board  
+and held  fo r  a minimum of ten (1 0 ) w o rk in g  d a ys  fo r  p u b lic  
+in sp e c tio n . T h e  o f fe r  sh a ll in c lu d e  th e  name of th e  potentia l b u y e r , 
+th e  amount of th e  o f fe r , and th e  p lan s fo r  c o n se rva tio n  and d isp la y  of 
+th e  re so u rc e .
+• ( f )  T h e  perm ittee sh a ll in fo rm  the Bo ard  in w r it in g  as to the fin a l
+d isp o sit io n  of an y  re so u rc e  w ith in  ten (1 0 ) w o rk in g  d a ys  th e re o f.
+(g )  T h e  Commonwealth sh a ll re c e iv e  its  in te re s t  in th e  re so u rc e s  ( i f  
+a n y ) w ith in  n in e ty  (9 0 ) w o rk in g  d a ys  of d isp o s it io n .
+2 .1 4 : A d ju d ic to ry  H e a rin g s
+T it le  to u n d e rw a te r a rchaeo lo g ica l re so u rc e s  located w ith in  the in lan d  
+and coasta l w a te rs  of th e  Commonwealth is  in th e  Com m onwealth . In  the 
+eve n t of a den ia l b y  th e  Bo ard  of a p e rm it a p p lica t io n , th e  ap p lica n t is 
+not a ffo rd e d  an o p p o rtu n ity  fo r  a d ju d ic a to ry  h e a r in g . In  th e  e ve n t of 
+m o d ifica tio n , th e  perm ittee is not a ffo rd e d  an o p p o rtu n ity  fo r  
+a d ju d ic a to ry  h e a r in g . When a d ju d ic a to ry  h e a rin g s  a re  held as s t ip u la te d  
+in 312 CMR 2 .1 0 , th e y  sh a ll be condu cted  in com pliance w ith  M .G .L .  
+c . 3 0 A , s s .  10 - 13. An appeal o f a f in a l d ecis ion  b y  th e  Bo ard  in an 
+a d ju d ic a to ry  h ea rin g  is re v ie w ab le  u n d e r M .G .L .  c . 3 0 A , s . 14.
+2 .1 5 : Exem ptions
+(1 ) Iso la ted  F u n d s . In cooperation w ith  th e  d iv in g  com m unity and in 
+o rd e r  to enco urag e  re p o rtin g  of u n d e rw a te r a rchaeo lo g ica l re s o u rc e s , the 
+B o a rd , w ith  the ap p ro va l of th e  S e c re ta ry  of A d m in is tra t io n  and F in a n c e , 
+may w a ive  its  r ig h ts  to ju r is d ic t io n  o v e r iso lated  f in d s . Iso la ted  f in d s  
+sh a ll be rep o rted  to th e  Bo ard  and an o p p o rtu n ity  sh a ll be p re se n te d  fo r 
+the Bo ard  to exam ine th e  f in d . I f  th e  iso lated  f in d  is  not of m ajor 
+h is to r ica l v a lu e , the Board  may re lin q u ish  a ll r ig h t , t it le  and in te re s t  in 
+th e  f in d  (in c lu d in g  its  r ig h t  to 25% of the f a i r  m arke t va lu e  of th e  
+a r t i f a c t . )
+12
+: z o
+312 C M R : B O A R D  O F U N D E R W A T E R  A R C H A E O L O G IC A L  R E S O U R C E S
+2 .1 5 : continued
+(2 ) Exem pted S i t e s . W h ere , in the B o a rd 's  ju d g m en t, a s h ip w re c k , 
+because  of its  lo ca tio n , co n d it io n , h is to ry  and re so u rc e  v a lu e , is  best 
+le ft in th e  p u b lic  domain and a va ila b le  to all d iv e r s ,  it  may d e c la re  the 
+s ite  exem pt from  its  ju r is d ic t io n . T o  add a s ite  to th e  exem pted s ite  l i s t ,  
+anyone may p re se n t a w r it te n  p e tition  to the B o a rd , g iv in g  th e  location 
+of the re s o u rc e , sum m ariz ing  its  h is to r y , and s ta t in g  w h y  th e  re so u rce  
+shou ld  be exem p ted . T h e  B o a rd  sh a ll allow n in e ty  (9 0 ) d a ys  fo r  
+in te re s te d  p a rt ie s  to comment on th e  p roposed  exem pted s it e s , and s h a l l , 
+t h e re a f te r , vo te  on the re q u e sts  at a m eeting of th e  B o a rd . A l is t  of 
+exem pted s ite s  and th e ir  ap p ro x im ate  locations sh a ll be m ainta ined  by 
+and a va ila b le  from  the D ire c to r .
+2 .1 6 : P u b lic  M eetings and H e a rin g s
+. . . . . . .  T h e  B o a rd  sh a ll hold m eetings as re q u ire d  to co n d u ct its  b u s in e s s .
+T h e  Bo ard  may hold a p u b lic  h e a rin g  if  it  is  in the p u b lic  in te re s t  to do 
+so o r at th e  re q u e st of an a p p lica n t o r pe rm ittee  as p ro v id e d  b y  law . 
+T h e  D ire c to r  sh a ll p re s id e  at m eetings and h e a rin g s  of th e  B o a rd . T h e  
+D ire c to r  sh a ll be e lec te d  b y  the B o a rd  m em bers at the la s t m eeting of the 
+ca le n d a r y e a r  to s e rv e  fo r  one y e a r  b e g in n in g  at th e  n e x t m eetin g . T h e  
+D ire c to r  sh a ll be th e  p re s id in g  o f f ic e r  b u t have  no ind ep en d en t a u th o r ity  
+u n le ss  sp e c if ic a lly  voted b y  th e  B o a rd . To  act in the ab sence  of the 
+D ire c to r , the B o a rd  sh a ll e lect a D ep u ty  D ire c to r  whose term  sh a ll be 
+co term inous w ith  th a t of th e  D ire c to r .
+•»
+2 .1 7 : * O th e r A c t iv it ie s  of th e  Board
+It  is the d u ty  and re sp o n s ib ily  of th e  Bo ard  to en to u ra g e  the 
+d is c o v e ry  and re p o rt in g  o f and to p ro te c t and p re se rv ®  h is to r ic a l , 
+s c ie n t if ic  and a rchaeo lo g ica l re so u rce s  and in fo rm ation  about u n d e rw a te r 
+re s o u rc e s . T h e  B o a rd  may engage in an y  a c t iv it ie s  w h ich  it  f in d s  would 
+fu lf i l l  th is  o r  an y  o th e r s ta tu to ry  o b lig a tio n .
+R E G U L A T O R Y  A U T H O R IT Y
+312 CM R 2 .0 0 : M .G .L .  c .  6 , s s .  179 - 180.
+13
+of (JHossacijitsefis 52
+jlecrsiaru of jetais
+3 1
+^ s g u l a t i o n  F i l i n g  a n d  P u b l i c a t i o n
+1. REGULATION CHAPES ITUM3ER. AND HEADING: 651 CMR 6.00 Ombudsman Program
+IS ffi O? AGENCE: DEPARTMENT OF ELDER AFFAIRS
+3« READABLE LANGUAGE SUMMARY: State the general purposes and requirements of this 
+regulation as wall as the persons, organisations and businesses affected.
+These regulations establish standards for the administration of the Statewide 
+Long-Term Care Ombudsman Program. They also establish procedures for the 
+designation of local Ombudsman-Programs, community groups offering legal services 
+and community groups offering free advocacy assistance and certification of their 
+representatives for access to consenting residents of long-term care facilities 
+at certain hours pursuant to the statute.
+A TRUE CQgY ATTEST j
+MICHAEL JOSEPH CONNOLLY j
+1 SECRETARY OF STATE jjDATE / / j ^ L E R K  Ç  j
+4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: A* GraY »' Jr- General Counsel
+Department of Elder Affairs ”
+address• 38 Chauncy Street, Boston, MA 02111 Telephone 727-7750
+5. STATUTORY AUTHORITY:__M.G.L. C.19A § 27 through 35
+T k z  Z zg u ù zC io n à  QjLvjLbJLon u iiZ L  c o m p tie z  t h z  fa tio u U n g  6 and 7:
+S. PUBLICATION: Massachusetts Register Number ______ 497______ Data 12/6/85
+Code of Massachusetts Regulation Volume 16 Page 
+7, EFFECTIVE DATS: nprpmhpr fi. igRS
+STATEMENT OF FISCAL EFFECT FILED YES X NO
+< > o
+« ><c
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+651 CMR 6 .0 0 : S T A T E W ID E  LONG T ER M  C A R E  OMBUDSM AN PRO GRAM
+Section
+6 .0 1 : Scope and Pu rp o se
+6 .0 2 : D e fin it io n s  , . . . . . . .  ,
+6 .0 3 : Fu n ctio n s  and R e sp o n s ib ilit ie s  of th e  D ep artm ent in th e  A d m in is tra t io n  ot 
+th e  S ta te w id e  Long Te rm  C a re  Ombudsman Program  
+6 .0 4 : Fu n ctio n s  and R e sp o n s ib ilit ie s  of th e  Local Ombudsman Program s
+6 .0 5 : A p p ea ls P ro ced u re s
+6 .0 6 : D esig natio n  of Local Ombudsman Prog ram s
+6 .0 7 : T e rm in a tio n  of Local Ombudsman Program  D esignation
+6 .0 8 : C e r t if ic a t io n  of Local Ombudsman Program  D ire c to rs  and Local Ombudsmen 
+6 .0 9 : A cce ss  T o  Long T e rm  C a re  F a c ilit ie s  B y  th e  S ta te  Long T e rm  C a re
+O m budsm an , H is /H e r  D e s ig n e e (s ) , o r Local Ombudsmen 
+6 .1 0 : Id e n t if ic a t io n  of Com m unity G ro u p s O ffe r in g  Legal S e rv ic e s  fo r  A c c e ss  to
+L o n g  T e rm  C a re  F a c ilit ie s  . ,
+6 .1 1 : A ppo intm ent of R e p re s e n ta t iv e s  of Com m unity G ro u p s O ffe r in g  Legal
+S e rv ic e s  fo r  A cc e ss  ,  . ,
+6 .1 2 : Id e n t if ic a t io n  of Com m unity G ro u p s O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e  fo r  
+A cc e ss  to Long T e rm  C a re  F a c il it ie s  „
+6 .1 3 : C e r t if ic a t io n  of R e p re s e n ta t iv e s  of Com m unity G ro u p s O ffe r in g  f r e e
+A d vo c a cy  A s s is ta n c e  ' . _  . , ■
+6 .1 4 : A cc e ss  T o  Long T e rm  C a re  F a c ilit ie s  b y  Com m unity G ro u p s O ffe r in g  Legal 
+S e rv ic e s  and F re e  A d vo cacy  A s s is ta n c e  .
+6 .1 5 : Com p laint and Problem  R eso lu tio n  P ro ce d u re s  fo r  th e  S ta te w id e  Long Te rm  
+C a re  Ombudsman Program
+6 .1 6 : N otice to F a c i l i ty  of A c tio n s  and F in d in g s  of Ombudsman
+6 .1 7 : In te ra g e n c y  A g reem ent • _  . , _
+6 .1 8 : F in a n c ia l and A d m in is tra t iv e  R e sp o n s ib ilit ie s  of Local Ombudsman Prog ram s 
+6 .1 9 : T ra in in g  R eq u irem en ts fo r  Ombudsmen and R e p re s e n ta t iv e s  of Communi y  
+G ro u p s O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e  
+6 .2 0 : P r iv a c y  and C o n fid e n t ia lity  R eq u irem en ts 
+6 .2 1 : N o n -D isc rim in a tio n  In - S e rv ic e  D e liv e ry
+6 .2 2 : N o n -D isc rim in a tio n  in Em ploym ent 
+6 .2 3 : P ro tectio n  of C lie n ts  
+6 .2 4 : A f f irm a t iv e  A ction  
+6 .2 5 : W a ive rs
+6 .0 1 : Scope and Pu rp o se
+651 CMR 6 .0 0  is prom ulgated  u n d e r th e  a u th o r ity  of M .G .L .  c .  19A , 
+s .  3 4 . T h e y  e s ta b lish  re q u ire m e n ts  n e c e s sa ry  and ap p ro p ria te  to th e  
+A d m in is tra t io n  of th e  S ta te w id e  Long Te rm  C a re  Ombudsman P ro g ram , 
+in c lu d in g  b u t not lim ited to th e  d e s ig n a tio n , re d e s ig n a tio n , and 
+te rm inatio n  of d esig n atio n  of Local Ombudsman P ro g ra m s, and th e  
+re c e ip t , in ve s t ig a tio n  and re so lu t io n , th ro u g h  a d m in is tra t iv e  a c t io n , o r 
+b y  r e f e r r a l  to an ap p ro p ria te  ag en cy  o r o rg an iza tio n  of com p la ints made 
+b y  o r on b e h a lf o f R e s id e n ts  of Long Te rm  C a re  F a c i l i t ie s . T h e y  also  
+e s ta b lish  c r i t e r ia  and p ro c e d u re s  fo r  th e  c e r t if ic a t io n  of Local 
+Ombudsmen fo r  A cce ss  to co n se n tin g  R e s id e n ts  of Long T e rm  C a re  
+F a c il it ie s  at c e rta in  h o u rs  p u rs u a n t to th is  s ta tu te . P ro ce d u re s  fo r  the 
+id e n tif ic a tio n  of Com m unity G ro u p s O ffe r in g  Legal S e rv ic e s  and 
+Com m unity G ro u p s O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e  and 
+re p re se n ta t iv e s  of both g ro u p s fo r  A cc e ss  to co n se n tin g  R e s id e n ts  of 
+Long T e rm  C a re  F a c ilit ie s  a t c e rta in  h o u rs  a re  se t fo r th . P e rm iss ib le  
+and p ro h ib ite d  a c t iv it ie s  fo r  th o se  g a in in g  A c c e ss  p u rs u a n t  to M .G .L .  
+c . 19A , s s .  29 o r 30 a re  a lso  se t fo r th .
+6 .0 2 : D e fin it io n s
+A s used in 651 CMR 6 .0 0 , u n le ss  th e  c o n te x t re q u ire s  o th e rw ise , 
+th e se  te rm s sh a ll have the fo llow ing  m ean ing s:
+A c c e s s . T h e  r ig h t  to e n te r an y  F a c i l i ty  to :
+1
+V «-* O
+» M  >
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 2 : con tin ued
+(a )  seek  re s id e n t 's  co n se n t to com m unicate p r iv a te ly  and  w ith o u t 
+re s t r ic t io n  w ith  an y  R e s id e n t ,
+(b )  com m unicate p r iv a te ly  and w ith o u t re s t r ic t io n  w ith  an y  R e s id e n t 
+who co n se n ts to th e  com m unication ,
+( c )  e n te r the ro o m (s) o f an y  R e s id e n t who c o n se n ts , and
+(d )  o b se rve  a il common a re a s  of the F a c i l i t y .
+A c t . A n y  action  o r d ecis ion  made by an o w n e r, em ployee o r ag en t o f a 
+Long Te rm  C a re  F a c i l i t y , o r  b y  a g o vern m en t a g e n c y , o r  an y  cond ition  
+w ith in  a Long Te rm  C a re  F a c i l i t y  w h ich  a ffe c ts  th e  p ro v is io n  of s e rv ic e  
+to a R e s id e n t th e re in .
+A d m in is tra t iv e  A c t io n . A n y  action taken  to re so lve  is su e s  th ro u g h  
+negotiation and m ediation w ith in  a F a c i l i t y .
+A d m in is tra to r . A pe rso n  lice n se d  u n d e r M .G .L .  c .  112, s s .  108 - 117 
+who a d m in is te rs , m anages, s u p e r v is e s , oh is  in g e n e ra l a d m in is tra t iv e  
+ch a rg e  of a n u rs in g  home w h e th e r o r not su ch  in d iv id u a l has an 
+o w n e rsh ip  in te re s t  in su ch  home and w h e th e r h is / h e r  fu n c tio n s  and 
+d u tie s  a re  sh a re d  w ith  one o r more in d iv id u a ls , o r  a su ita b le  and 
+...% re sp o n s ib le  pe rso n  who a d m in is te rs , m anag es, su p e rv is e s  o r is  in 
+g enera l a d m in is tra t iv e  c h a rg e  of a r e s t  home as fu r th e r  d e fin ed  in the 
+R u le s  and R eg u la tio n s fo r  th e  lice n s in g  of Long Te rm  C a re  F a c ilit ie s  of 
+th e  D ep artm ent of P u b lic  H e a lth , as from  tim e to time amended (105 CMR 
+•150.002 et se g . ) . .  > «•
+A re a  A g en cy  on A g in g . An ag ency  d e sig n ate d  b y  th e  D ep artm ent to 
+deve lop  and a d m in is te r  th e  a rea  p lan  fo r  a co m p reh en s ive  and 
+coo rd inated  system  of s e rv ic e s  fo r  E ld e r ly  P e rso n s w ith in  a g e o g rap h ic  
+area d esig n ated  b y  th e  D ep artm en t.
+C e r t i f ic a t io n . T h e  p ro ce ss  b y  w h ich  a p e rs o n (s )  asso c ia te d  w ith  a Local 
+Ombudsman P ro g ram , o r r e p re s e n ta t iv e (s )  o r  m em b er(s) of a Com m unity 
+G roup  O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e  is p e rm itted  A c c e ss  to 
+co n se n tin g  R e s id e n ts  of Long Te rm  C a re  F a c ilit ie s  p u rs u a n t to M .G .L .  
+c .  19A , s s . 29 and 3 3 , at reaso nab le  h o u rs , in c lu d in g  at le a s t th e  hours 
+of ten o ’c lo ck  ante  m erid ian  to e ig h t o ’c lo ck  post m e rid ia n , in c lu s iv e , 
+each d ay  as p ro v id e d  in th e se  re g u la t io n s . T h is  p ro ce ss  in c lu d e s :
+(a )  Fo r O m budsm an:
+1 . T h e  D esignation  of th e  Local Ombudsman Program  b y  the 
+D epartm ent to c o v e r  a p a r t ic u la r  g eo g rap h ic  a re a .
+2 . T h e  c e r t if ic a t io n  o f Local Ombudsman T ra in e e s  as Local 
+Ombudsmen and Local Ombudsman Program  D ire c to r  T ra in e e s  as 
+Local Ombudsman Program  D ire c to rs  upon s a t is fa c to ry  com pletion 
+of a t ra in in g  p ro g ram .
+(b )  Fo r R e p re s e n ta t iv e s  o f Com m unity G ro u p s O ffe r in g  F re e
+A d v o c a cy  A s s is ta n c e :
+1 . T h e  id e n tif ic a t io n  o f th e  Com m unity G ro u p  O ffe r in g  F re e  
+A d vo ca cy  A s s is ta n c e  b y  th e  D ep artm ent to be p e rm itted  A c c e ss  to
+’ a F a c i l i t y ; and
+2 . T h e  c e r t if ic a t io n  of re p re se n ta t iv e s  o f th e  id e n tif ie d  
+Com m unity G ro u p  O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e  fo r  A c c e ss  
+upon s a t is fa c to ry  com pletion of a t ra in in g  p ro g ram .
+Com m ercial Pu rp o se  o r  A f fe c t . A c t iv it ie s  w h ich  in c lu d e  th e  fo llo w in g :
+(a )  a d v e r t is in g , prom oting o r  se llin g  a p ro d u c t , goods o r s e rv ic e s ;
+(b )  engag ing  in a n y  illeg a l o r  f ra u d u le n t  a c t iv it ie s ;
+( c )  p ro se ly t iz in g  fo r  re lig io u s  o r p o lit ica l p u rp o se s ;
+(d )  engag ing  in union o rg a n iz in g  a c t iv it ie s  d ire c te d  to th e  s ta f f  of 
+a n y  Long Te rm  C a re  F a c i l i t y .
+Com m unity G roup  O ffe r in g  F re e  A d vo c a cy  A s s is t a n c e . A n o n -p ro fit  
+o rg an iza tio n  o r u n in co rp o ra te d  asso c ia tio n  w h ich  is  not an o rg an iza tio n
+2
+; u
+651 CM R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 2 : con tin ued
+re sp o n s ib le  fo r  lice n s in g  o r  c e r t i f y in g  Long T e rm  C a re  F a c ilit ie s  o r an 
+a ff i l ia te  o r ag ent of an asso c ia tio n  of Long T e rm  C a re  F a c il it ie s .
+Com m unity G roup  O ffe r in g  Legal S e r v ic e s . A n o n -p ro fit  o rg an iza tio n  o r 
+u n in co rp o ra ted  associa tion  w h ich  meets th e  fo llow ing  re q u ire m e n ts :
+(a )  its  p r im a ry  p u rp o se  in v is it in g  R e s id e n ts  of Long Te rm  C a re  
+F a c ilit ie s  is to p ro v id e  fre e  Legal S e rv ic e s  on b e h a lf of R e s id e n ts  to 
+p ro te ct th e  h e a lth , s a fe ty , w e lfa re , o r  r ig h ts  of such  R e s id e n ts  
+w itho u t engag ing  in a Com m ercial P u rp o se  o r A f fe c t ;
+(b )  it is  not an o rg an iza tio n  re sp o n s ib le  fo r  lice n s in g  o r c e r t ify in g  
+Long Te rm  C a re  F a c ilit ie s  o r an a ff i l ia te  o r ag en t o f an asso c ia tio n  of 
+Long Te rm  C a re  F a c i l i t ie s ; and
+(c )  it  is an o rg an iza tio n  th a t  has a Leg a l S e rv ic e s  p rogram  w h ich  is 
+p ro v id in g  o r has th e  c a p a c ity  to p ro v id e  fre e  Legal S e rv ic e s  to 
+R e s id e n ts  of Long T e rm  C a re  F a c i l i t ie s .
+C o m p la in ts . O b se rv a t io n s  b y  o r re p o rts  to a Local O m budsm an , Local 
+Ombudsman Program  D ire c to r , o r  th e  o ffice  of th e  S ta te  Long T e rm  C a re  
+Ombudsman b y  a C om p la inant of a n y  A c t , p ra c t ic e  o r  om ission co n ce rn in g  
+a Long Te rm  C a re  F a c i l i t y ,  o rg an iza tio n  o r g o vern m en t ag en cy  w h ich  may 
+a d v e rs e ly  a ffe c t  the h e a lth , s a fe ty , w e lfa re , r ig h t s ,  o r  q u a lity  o f life  of 
+a R e s id e n t o f th e  F a c i l i t y .
+C o m p la in an ts . R e s id e n t (s )  of Long T e rm  C a re  F a c i l i t ie s , in d iv id u a l( s )  
+a c tin g  on th e ir  b e h a lf o r  an y  in d iv id u a l, o rg an iza tio n  o r g o vern m en t 
+a g e n c y , in c lu d in g  th e  re p re se n ta t iv e s  of th e  S ta te  Long T e rm  C a re  
+Ombudsman Program  th a t  h ave  reason to b e lie ve  th a t a Long T e rm  C a re  
+F a c i l i t y , o rg an iza tio n  o r g o vern m en t ag en cy  has engaged in A c ts , 
+p ra c t ic e s  o r om issions th a t e ith e r  c o n s t itu te  v io la t io n s  o f a p p lica b le  
+s ta tu te s  o r  reg u la tio n s  o r th a t  may have  an a d v e rse  e ffe c t upon th e  
+h e a lth , s a fe ty , w e lfa re , r ig h t s ,  o r  q u a lity  of l i fe  o f R e s id e n ts  of su ch  
+Long Te rm  C a re  F a c il it ie s .
+D ep artm en t. T h e  M assach u se tts  D ep artm ent of E ld e r  A f f a i r s .
+D es ig n a tio n . See d e fin itio n  of C e r t if ic a t io n  at 651 CMR 6 .0 2 .
+D e s ig n e e . A n y  Local Ombudsman Program  D ire c to r  o r a member o f the 
+s ta f f  of th e  S ta te  Long T e rm  C a re  O m budsm an.
+E ld e r ly  P e rso n . An in d iv id u a l who is s ix t y  (6 0 ) y e a rs  of age o r o ld e r .
+G o vernm ent A g e n c y . A n y  fe d e ra l o r  sta te  ag en cy  re sp o n s ib le  fo r  the 
+ad m in is tra tio n  of b e n e fits  to th e  e ld e r ly . T h is  sh a ll in c lu d e , b u t not be 
+lim ited to , a n y  su ch  ag en cy  re sp o n s ib le  fo r  th e  ad m in is tra tio n  of 
+p ro g ram s a ffe c t in g  R e s id e n ts  of Long T e rm  C a re  F a c i l i t ie s .
+Legal R e p re s e n ta t iv e . A G u a rd ia n  appo inted  b y  a c o u rt  of com petent 
+ju r is d ic t io n  o r the h o ld er o f a v a lid  pow er of a tto rn e y  w ith  a u th o r ity  to 
+a c t on th e  m atter a t is s u e  as s p e c if ic a lly  se t fo rth  in th a t pow er of 
+a t to rn e y .
+Legal S e r v ic e s . Legal a d v ice  and re p re se n ta tio n  p ro v id e d  to an E ld e r ly  
+Person b y  an a tto rn e y  (an d  to th e  e x te n t fe a s ib le , co u n se lin g  and o th e r 
+a p p ro p ria te  a s s is ta n c e  b y  a p a ra le g a l, o r  law s tu d e n t u n d e r th e  
+su p e rv is io n  of an a t to r n e y ) . In c lu d in g  co u n se lin g  o r re p re se n ta tio n  b y  a 
+n o n - la w ye r w h e re  p e rm itted  b y  law .
+Local Ombudsman (A ls o  known as "S u b -S ta te  O m b u d sm an "). An in d i­
+v id u a l who is a sso c ia ted  w ith  a Local Ombudsman P ro g ram , and who is 
+c e r t if ie d  b y  th e  D ep artm ent p u rs u a n t to M .G .L .  c .  19A , s s .  29 and 3 3 , 
+651 CMR 6 .0 8 (2 ) ( b ) ,  o r  42 U . S .C .  3 0 2 7 (a ) (1 2 )  to p e rfo rm  th e  d u tie s  of 
+a Local Ombudsman u n d e r th e  Loca l Ombudsman P ro g ram .
+3
+'t ‘>5
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6.02: continued
+Local Ombudsman P ro g ra m . A p r iv a te  n o n -p ro fit  o rg an iza tio n  o r p u b lic  
+ag ency  w h ich  is  d es ig n ated  b y  th e  D epartm ent u n d e r M G . L .  c .  19A 
+s s .  29 and 33 , o r 42 U . S .C .  30 2 7 (a ) (1 2 ) in a Local O m b u d s m a n  Program  
+S e rv ic e  A re a , to ad voca te  on beha lf of Long Te rm  C a re  F a c il ity  R e s id e n ts  
+and re c e iv e , in v e s t ig a te  and re so lve  C om p la ints and Problem s th ro u g h  
+A d m in is tra t iv e  A c tio n .
+Local Ombudsm an Program  D ire c to r  (A ls o  kn own as S u b -S ta te  O m buds­
+man Program  S u p e r v is o r s ) . An in d iv id u a l em ployed b y  » Local 
+O m budsm an 'P rogram  as D ire c to r  w ith  th e  re s p o n s ib ility  fo r  th e  operation  
+of a Local Ombudsman Progam  and C e r t if ie d  as sucho b/  
+p u rs u a n t to M .G .L .  c . 19A , s s .  29 and 3 3 , 651 CM R 6 .0 8 (1 ) (b )  o r  ( c ) ,  
+o r  42 U .S .C .  3 0 2 7 (a ) (1 2 ) .
+Local Om budsm an Program  D ire c to r  T r a in e e . An in d iv id u a l em ployed by 
+a Local Ombudsman Program  as D ire c to r  who has not com pleted th e  
+req u irem en ts fo r  C e r t if ic a t io n  u n d e r 651 CMR 6 .0 8 (1  ) ( b )  o r  (o ) b “ t  has 
+re ce ive d  w r itte n  no tice  from  th e  S ta te  Long T e rm  C a re  Ombudsman 
+se tt in g  fo r th  h is / h e r  s ta tu s  as a Local Ombudsman Program  D ire c to r  
+T .ra in e e . . . . . .  ..............................
+Local Ombudsman Program  S e rv ic e  A re a . A g e o g rap h ic  area o f th e  
+Commonwealth w ith in  w h ich  a Local Ombudsman Program  is d es ig n ated  b y  
+. : th e  D ep artm ent to s e rv e .
+Local Ombudsman T r a in e e . An in d iv id u a l asso c ia te d  w ith  a Local 
+Ombudsman Program  who has not com pleted th e  req u irem en ts fo r  
+C e r t if ic a t io n  u n d e r 651 CM R 6 .0 8 (2 )  ( b ) .  « ^
+I ona  T e rm  C a re  F a c i l i ty  (a lso  re fe r re d  to as F a c il ity ! . A n y  f ®c , , ,^Y 
+su b je c t to lic e n su re  b y  th e  D ep artm ent of P u b lic  H ealth  p u rs u a n t to th e  
+p ro v is io n s  of M .G .L .  c .  111/ s .  71 .
+Prob lem . A q u estio n  o r s itu a tio n  b ro u g h t to th e  a tten tio n  of a 
+re p re se n ta t iv e  of th e  S ta te w id e  Long Te rm  C a re  Ombudsman Program  by 
+a C om p la inant w h e re , in th e  d is c re t io n  of th a t  re p re s e n ta t iv e , the 
+qu estion  o r s itu a tio n  is  a m inor one not ap p ro p ria te  fo r  f i l in g  as a 
+C o m p la in t. In  su ch  a case  th e  re p re se n ta t iv e  sh a ll obta in  an o ra l ra th e r  
+th an  w r it te n  co n se n t from  th e  R e s id e n t , th e ir  Leg a l R e p re s e n ta t iv e  o r
+th e  C om pla inant in o rd e r  to : . . •
+(a )  D isc lo se  th e  id e n t ity  of th e  R e s id e n t o r  C om p la inant in vo lve d  in 
+th e  Problem  to non-O m budsm an th ird  p a r t ie s ; and
+(b )  O bta in  in fo rm ation  as to whom th e  id e n t ity  of su ch  R e s id e n t o r 
+C om p la inant may be d isc lo se d  as se t fo r th  in M .G .L .  c .  19A , s .  3 1 .
+R eason to  B e lie v e . H a v in g  a b a s is  fo r  jud gm ent th a t  re s ts  on sp e c if ic  
+fa c ts  e ith e r  d ire c t ly  o b se rve d  o r ob ta ined  from  re lia b le  so u rc e s , and 
+th a t  su p p o rts  a b e lie f th a t  a p a r t ic u la r  a c t iv i t y ,  p ra c t ic e , o r  om ission 
+p ro b a b ly  took p lace  o r  a p a r t ic u la r  cond ition  p ro b a b ly  e x is t s .
+R e s id e n t . A n y  pe rso n  who is re c e iv in g  trea tm en t o r c a re  in a Long Te rm  
+C a re  F a c il ity  in c lu d in g , b u t not lim ited to , ap p lica tio n  o r ad m iss io n , 
+re te n tio n , co n fin em en t, pe riod  of re s id e n c e , t r a n s f e r ,  d is c h a rg e  and 
+in s ta n ce s  d ire c t ly  re la te d  to su ch  s ta tu s .
+S e c r e t a ry . T h e  S e c re ta ry  of th e  M assach u se tts  D ep artm ent of E ld e r  
+A f f a i r s .
+S ta te w ide Long T e rm  C a re  Ombudsman P ro g ram . The. p rogram  estab - 
+lish e d  u n d e r 42 U .S .C .  30 2 7 (a ) 112) and M .G .L .  c .  19A , s s .  27 - 35 
+w h ich  is d ire c te d  b y  th e  S ta te  Long T e rm  Care Ombudsman in th e  
+D ep artm ent fo r  th e  p u rp o se  of both d ir e c t ly ,  and b y  de legation  of 
+re sp o n s ib ility  to Local Ombudsman Prog ram s to :
+4
+;>6
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 . 02 : continued
+(a )  ad voca te  on b e h a lf o f Long T e rm  C a re  F a c i l i t y  R e s id e n ts ; and
+(b )  re c e iv e , in v e s t ig a te , and re so lv e  C om p la in ts and Problem s 
+th ro u g h  A d m in is tra t iv e  A c tio n .
+S ta te  Long Te rm  C a re  O m budsm an . An in d iv id u a l appointed b y  the 
+D ep artm ent u n d e r th e  a u th o r ity  of 42 U . S .C .  30271 a ) (1 2 ) and M .G .L .  
+c . 19A , s .  28 to d ire c t  the S ta te w id e  Long Lerm  C a re  Ombudsman
+Program  w hose tra in in g  and e x p e r ie n c e  q u a lify  him o r  h e r  to pe rfo rm  the
+d u tie s  of th e  o f f ic e .
+T it le  I I I .  T i t le  I I I  o f th e  O ld e r A m erican s A c t  of 1965, as amended 
+(42 U . S .C .  3021 e t s e q . ) se tt in g  fo r th  p ro v is io n s  fo r  g ra n ts  fo r  sta te  
+and com m unity p ro g ram s on a g in g .
+6 .0 3 : F u n c t io n s  and R e sp o n s ib ilit ie s  of th e  D ep artm ent in th e  A d m in is tra t io n  
+of th e  S ta tew id e  Long T e rm  C a re  Ombudsman Program
+(1 )  T h e  S e c re ta ry  s h a l l ,  su b je c t to ap p ro p ria tio n  o r th e  re c e ip t of
+fe d e ra l fu n d s , e s ta b lish  a S ta te w id e  Long T e rm  C a re  Ombudsman
+Program  in th e  D ep artm ent and ap p o in t a S ta te  Long T e rm  C a re
+O m budsm an.
+(2 ) T h e  fu n c tio n s  and re sp o n s ib ilit ie s  o f th e  D ep artm ent sh a ll in c lu d e , 
+b u t not be lim ited to  th e  fo llo w in g :
+(a )  E s ta b lish in g  a s t r u c t u r e  w ith in  th e  D ep artm ent to implem ent th e  
+S ta te w id e  Long T e rm  C a re  Ombudsman Prog ram  th ro u g h o u t the 
+Comm onwealth fu n d ed  b y  g ra n t o r c o n tra c t ;
+( b )  D e s ig n a tin g , re d e s ig n a t in g , and  te rm in a tin g  d esig n atio n  of Local 
+Ombudsman P ro g ra m s , in c lu d in g  d e sig n atio n  fo r  A c c e ss  to  Long Te rm  
+C a re  F a c ilit ie » *u n d e r  M .G .L .  c .  19A , s s .  29 and 3 0 ;
+( c )  H av ing  The c a p a c ity  to re c e iv e , in v e s t ig a te  and re so lve  a
+Com plaint o r Problem  in a F a c i l i t y ;
+(d )  P ro v id in g , th ro u g h  th e  o ffice  of th e  S ta te  Long T e rm  C a re  
+O m budsm an, t ra in in g  fo r  c e r t if ic a t io n  of Local Ombudsman and Local 
+Ombudsman Program  D ire c to r s ;
+(e )  Id e n t ify in g  Com m unity G ro u p s O ffe r in g  Leg a l S e rv ic e s  to perm it 
+A cce ss  by th e ir  re p re s e n ta t iv e s  to Long T e rm  C a re  F a c il it ie s  u n d e r 
+M .G .L .  c . 19A , s .  29 ;
+( f )  Id e n t ify in g  Com m unity G ro u p s O ffe r in g  F re e  A d vo ca cy
+A s s is ta n c e  and C e r t if y in g  th e ir  re p re se n ta t iv e s  fo r  A c c e ss  to  Long 
+T e rm  C a re  F a c il it ie s  u n d e r M .G .L .  c .  19A , s .  29 ;
+(g )  C o o rd in a tin g  w ith  th e  Local Ombudsman Prog ram s to p ro v id e  
+tra in in g  fo r  C e r t if ic a t io n  o f re p re se n ta t iv e s  of Com m unity G ro u p s 
+O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e ;
+(h )  P ro v id in g  th a t  com plete re c o rd s  sh a ll be m ainta ined  of 
+C om p la ints and Prob lem s re c e iv e d , ac tio n s ta k e n , f in d in g s  and 
+recom m endations in re sp o n se  to  su ch  C om p la in ts and Problem s and 
+o th e r a c t io n s , in c lu d in g  th e  F a c il it ie s ' re sp o n se s  to  C om p la in ts o r 
+P ro b lem s, f in d in g s  o r  recom m endations o f th e  Ombudsman o r  h is / h e r  
+D esignee  in it ia te d  ind ep en d en t o f a s p e c if ic  co m p la in t;
+( i )  E s ta b lish in g  a S ta te w id e  un ifo rm  re p o rt in g  sys te m  to co lle c t and 
+an a lyze  data re la t in g  to C o m p la in ts , P ro b lem s, and co n d itio n s in Long 
+T e rm  C a re  F a c il it ie s  fo r  th e  p u rp o se  o f id e n t ify in g  and re so lv in g  
+C om pla ints and P ro b lem s; w ith  p ro v is io n  fo r  su b m iss io n  of su ch  data 
+to th e  D ep artm ent of P u b lic  H e a lth , th e  sta te  ag en cy  re sp o n s ib le  fo r  
+lice n s in g  and c e r t i f y in g  Long T e rm  C a re  F a c i l i t ie s .
+( j )  M onito ring  th e  deve lopm ent and im plem entation of fe d e ra l, s ta te  
+and local s ta tu te s , re g u la t io n s , and p o lic ie s re g a rd in g  Long Te rm  
+C a re  F a c i l i t ie s ;
+( k )  P ro v id in g  in fo rm ation  to p u b lic  ag enc ies re g a rd in g  th e  prob lem s 
+of E ld e r ly  P e rso n s in Long T e rm  C a re  F a c i l i t ie s ;
+( l) P ro v id in g  o v e rs ig h t  to th e  reso lu tio n  o f C om p la in ts and Problem s 
+b y  Local Ombudsman P rog ram s and p ro v id in g  te ch n ica l a s s is ta n c e  to
+5
+«> l
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 3 : continued
+them in th e  im plem entation of p rogram  p o lic ie s  and p ro c e d u re s ;
+(m ) F a c ilita t in g  in te ra g e n cy  cooperation  in th e  e ff ic ie n t  p ro ce ss in g  
+of C om p la in ts and Problem s f ile d  p u rs u a n t to th e se  and o th e r 
+ap p lica b le  re g u la t io n s ; and
+(n )  C a r ry in g  out all o th e r a c t iv it ie s  c o n s is te n t w ith  th e  req u irem en ts 
+of 42 U .S .C .  3 0 2 7 (a ) (1 2 ) and M .G .L .  c . 19A , s s .  27 - 35 .
+6 .0 4 : Fu n ctio n s  and R e sp o n s ib ilit ie s  of th e  Local Ombudsman Prog ram s
+(1 )  T h e  re sp o n s ib ilit ie s  of a Local Ombudsman Program  sh a ll In c lu d e , 
+b u t not be lim ited to the fo llo w in g :
+(a )  H a v in g  th e  c a p a c ity  to r e c ru it  a s u ff ic ie n t  num ber of p e rso n s to 
+s e rv e  as Local Ombudsmen to th e  Long Te rm  C a re  F a c ilit ie s  w ith in  th e  
+Local Ombudsman Prog ram  S e rv ic e  A re a .
+(b )  C o o rd in a tin g  w ith  th e  D ep artm ent in Local Ombudsman 
+C e rt if ic a t io n  t r a in in g , o r  w h e re  ap p ro p ria te  u n d e r 651 CMR 6 .1 9  
+p ro v id in g  t ra in in g  to Local O m budsm en, 'an d  C e r t if ic a t io n  t ra in in g  to 
+Com m unity G ro u p s O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e .
+( c )  P o sse ss in g  th e  c a p a c ity  to p ro v id e  a le ve l of p rogram m atic 
+su p e rv is io n  w h ich  is  de term ined  b y  th e  D ep artm ent to  be a p p ro p r ia te .
+■ id ) ¡H av in g  th e  c a p a c ity  to re c e iv e , in v e s t ig a te , and re so lve  
+Com p laints and Problem s b y  A d m in is tra t iv e  A c tio n .
+(e )  M ain ta in ing  com plete re c o rd s  of C om p la in ts o r Problem s re c e iv e d , 
+action s ta k e n , and f in d in g s  and recom m endations made in resp o n se  to 
+su ch  C om p la in ts o r  P ro b lem s.
+( f )  R e p o rtin g  in fo rm ation  and data re la t in g  to C om p la in ts o r 
+Problem s and co n d itio n s in Long T e rm  C a re  F a c ilit ie s  to  th e  
+D epartm ent as re q u ire d  in 651 CM R 6 .1 5 .
+(g )  C o n tra c t in g  w ith  o r re c e iv in g  a g ra n t  from  an A rea  A g e n cy  on 
+A g in g  o r o th e r a g e n c y , o rg an iza tio n  o r  in d iv id u a l to implem ent and 
+m ainta in  th e  Local Ombudsman P ro g ram .
+(h )  R e p o rtin g  su ch  f is c a l and program m atic in fo rm ation  to the
+sp o n so rin g  A rea  A g e n cy ,o n  Ag irfg  as is re q u ire d  in 651 CMR 6 .1 8 .
+( i )  C onfo rm ing  to c o n f id e n t ia lity  req u irem en ts  se t fo rth  in 651 CMR
+6.2(5. *
+( j )  P u b lic iz in g  the e x is te n ce  and fu n c tio n  o f the Local Ombudsman 
+Program  and S ta te w id e  Long T e rm  C a re  Ombudsman P ro g ram .
+( k )  Pe rfo rm in g  all o th e r fu n c tio n s  de term ined  b y  th e  D ep artm ent to 
+be n e c e s sa ry  fo r  th e  ad m in is tra tio n  of th e  Local Ombudsman Pro g ram .
+( l) C om p lying  w ith  re g u la tio n s  and p o lic ie s deve loped  b y  the
+D ep artm ent to implem ent and m ainta in  th e  S ta te w id e  Long Te rm  C a re  
+Ombudsman P ro g ram .
+(m ) A s s ig n in g  each Local Ombudsman to v i s i t  R e s id e n ts  at one o r 
+more F a c ilit ie s  w ith in  th e  Local Ombudsman Program  S e rv ic e  A re a  on a 
+" re g u la r  b a s is " . Fo r the p u rp o ses  of th is  se c t io n , a re g u la r  b as is  
+m eans at lea s t once e v e ry  o th e r w eek a t a tim e w h ich  b e st m eets the 
+needs of (h e  p ro g ram , th e  R e s id e n ts , and th e  F a c i l i t y .
+(n )  A s s u r in g  th a t  each Local Ombudsman has id e n tif ic a tio n  as su c h .
+(o ) A s s u r in g  th a t  each Local Ombudsman com plies w ith  a ll ap p lica b le  
+p ro ce d u re s  fo r  g a in in g  A cc e ss  to F a c il it ie s  and fo r  in v e s t ig a t in g  and 
+re so lv in g  C om p la in ts and P ro b lem s.
+6 .0 5 : A p p ea ls P ro ced u re s
+(1 )  A p p lic a b i l i t y . T h e  D ep artm ent sh a ll p ro v id e  an o p p o rtu n ity  fo r  a 
+h ea rin g  in acco rd an ce  w ith  th e se  ru le s  and p u rs u a n t to th e  S ta n d a rd  
+A d ju d ic a to ry  R u le s  of P ra c t ic e  and P ro c e d u re , 801 CMR 1 .0 1 , 1 .0 2 ,
+1 .0 3 , and in p a r t ic u la r  to th e  In fo rm al R u le s , 801 CMR 1 .0 2 , and th e  
+M isce llaneous R u le s  801 CM R 1 .03  to :
+(a )  An ag en cy  o r  o rg an iza tio n  w h ich  has ap p lied  fo r  d esig n atio n  as a 
+Local Ombudsman Program  u n d e r  651 CM R 6 .0 6 (1 )  and has been 
+den ied su ch  d e s ig n a tio n ;
+(b )  A Local Ombudsman Program  w hose d esig n atio n  as su ch  is
+6
+o
+< > o
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 5 : con tin ued
+te rm inated  b y  th e  D ep artm ent u n d e r  651 CMR 6 .0 7 (1 )  o r  ( 2 ) ;
+Cc) A Local Ombudsman Program  D ire c to r  o r Local Ombudsman whose 
+ap p lica tio n  fo r  c e r t if ic a t io n  is  den ied b y  th e  D ep artm ent u n d e r 
+651 CMR 6 .0 8 (1 )  o r  (2 )  r e s p e c t iv e ly ;
+(d )  A Local Ombudsman Program  D ire c to r  o r Local Ombudsman who 
+is d e ce rt if ie d  by th e  D ep artm ent u n d e r 651 CMR 6 .0 8 (1  ) ( d )  o r  ( 2 ) ( c )  
+re s p e c t iv e ly ;
+(e )  An ag en cy  o r o rg an iza tio n  w h ich  has ap p lied  fo r  Id e n tif ica t io n  as 
+a Com m unity G ro u p  O ffe r in g  Legal S e rv ic e s  u n d e r 651 CMR 6 .1 0 (2 )  
+and has been den ied su ch  id e n tif ica tio n  u n d e r 651 CM R 6 .1 0 (3 ) ;
+( f )  A Com m unity G roup  O ffe r in g  Legal S e rv ic e s  whose id e n tif ica tio n  
+is  te rm inated  fo r cau se  b y  th e  D ep artm ent u n d e r 651 CMR 6 .1 0 ( 4 ) ( b ) ;
+(g )  A re p re se n ta t iv e  of a Com m unity G ro u p  O ffe r in g  Leg a l S e rv ic e s  
+whose appo intm ent fo r  A cc e ss  is  te rm inated  b y  th e  D ep artm ent u n d e r 
+651 CMR 6 .11 ( 3 ) ;
+(h )  An asso c ia tio n  o r o rg an iza tio n  w h ich  has ap p lied  fo r
+id e n tif ica tio n  as a Com m unity G ro u p  O ffe r in g  F re e  A d vo ca cy  
+A s s is ta n c e  u n d e r 651 CMR 6 .1 2  (2 )  and has been den ied  su ch
+id e n tif ic a tio n  u n d e r 651 CMR 6 .1 2  ( 3 ) ;
+( i )  A Com m unity G ro u p  O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e  whose
+■ •„ . id e n tif ic a tio n  is  te rm in a ted  fo r  cau se  b y  th e  D ep artm ent u n d e r
+651 CMR 6 .1 2 ( 4 ) ( b ) ;
+( j )  A  re p re se n ta t iv e  of a Com m unity G ro u p  O ffe r in g  F re e  A d vo ca cy  
+A s s is ta n c e  who has ap p lied  fo r  C e r t if ic a t io n  fo r  A cce ss  u n d e r 
+651 CM R 6 .1 3 (2 )  and has been d e n ied , su ch  C e r t if ic a t io n  b y  th e  
+D ep artm en t;
+( k )  A re p re se n ta t iv e  of a Com m unity G ro u p  O ffe r in g  F re e  A d vo cacy
+A s s is t a n c e  w hose C e r t if ic a t io n  fo r  A c c e ss  is  te rm in a ted  b y  the 
+" D ep artm ent u n d e r 651 CMR 6 .1 3 (3 ) .  •
+(2 )  N otice of A c t io n . U n le ss o th e rw ise  sp e c ifie d  in th ese  re g u la t io n s , 
+th e  D ep artm ent sh a ll g iv e  w r it te n  notice  o f su ch  action  to th e  
+o rg an iza tio n  o r in d iv id u a l se t fo rth  in 651 CMR 6 .0 5 (1 )  (a )  th ro u g h  ( k ) ,  
+whose id e n tif ic a tio n  p u rs u a n t  to M .G .L .  c . 19A , s . 29 has been denied 
+o r te rm inated  at lea s t f ifte e n  (1 5 ) c a le n d a r  d a ys  p r io r  to th e  e ffe c t iv e  
+date of su ch  a c t io n . Su ch  w r it te n  no tice  sh a ll s ta te  th e  g ro u n d s fo r the 
+proposed  a c t io n .
+(3 )  R ig h t to A p p e a l. Such  n o tice  sh a ll a d v ise  th e  a ffe c te d  a g e n c y , 
+o rg an iza tio n  o r in d iv id u a l th a t i t / ( s ) he m ay , w ith in  f ifte e n  (1 5 ) ca le n d a r 
+d a ys  of re c e ip t of th e  n o t ice , re q u e st an appeal of su ch  action  to the 
+D ep artm ent's H e arin g  O ff ic e r , p u rs u a n t to th e  S ta n d a rd  A d ju d ic a to ry  
+R u les o f  P ra c t ic e  and P ro c e d u re , 801 CM R 1.01 et s e q . ,  in s o fa r  as 
+in fo rm al h e a rin g s  a re  p e rm itte d .
+(4 )  C o n tin u atio n  o f D esig natio n  o r C e r t if ic a t io n  D u rin g  A p p e a l. T h e  
+d esig n atio n  o r  c e r t if ic a t io n  held b y  th e  ag en cy  o r in d iv id u a l sh a ll 
+co n tin u e  d u r in g  th e  p e n d en cy  o f th e  appeal su b je c t to an a d v e rse  
+d ec is io n  b y  th e  H earin g  O f f ic e r . An a g e n c y , o rg an iza tio n  o r in d iv id u a l 
+w h ich  has its  D esig natio n  o r  C e r t if ic a t io n  te rm inated  and does not 
+ap p e a l, o r  one w hose appeal is  not a ffirm ed  sh a ll p ro m p tly  s u r re n d e r  
+i t s / h is / h e r  id e n tif ic a t io n  c a r d ( s )  a n d /o r  w r it te n  n o t if ic a t io n (s )  p ro v id e d  
+u n d e r M .G .L .  c .  19A , s s . 29 and 30 to th e  S ta te  Long T e rm  C a re  
+O m budsm an.
+6 .0 6 : D esig natio n  o f Local Ombudsman Program s
+(1 )  G e n e ra l ly . An a g e n cy  o r o rg an iza tio n  sh a ll be perm itted  A cce ss  to 
+a Long Te rm  C a re  F a c i l i ty  fo r  th e  p u rp o ses  o f p e rfo rm ing  th e  d u tie s  of a 
+Local Ombudsman Program  u n d e r M .G .L .  c . 19A , s s . 27 - 35 a f te r  it  has 
+been d e sig n ate d  b y  th e  D ep artm en t. T h e  D ep artm ent sh a ll d e s ig n a te  and 
+re d e s ig n a te  as a Local Ombudsman Program  a p u b lic  a g e n cy  o r  p r iv a te  
+n o n -p ro fit  o rg an iza tio n  w h ich  has th e  c a p a c ity  of p e rfo rm in g  th e  d u tie s
+7
+:>9
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 6 : continued
+of th e  Local Ombudsman Program  as se t fo rth  in 651 CMR 6 .0 4 . T h e  
+D epartm ent sh a ll not d e sig n a te  any  ag en cy  o r o rg an iza tio n  re sp o n s ib le  
+fo r  lice n s in g  o r c e r t i fy in g  Long T e rm  C a re  F a c i l i t ie s , an asso c ia tio n  o r 
+an a ff i l ia te  o r  ag ent of an associa tion  of Long Te rm  C a re  F a c i l i t ie s , o r 
+any  ag ency  o r o rg an iza tio n  fo r w h ich  d esig n atio n  would c re a te  a c o n flic t  
+of in te re s t . To  th e  e x te n t p ra c t ic a b le , the D ep artm ent sh a ll d e s ig n a te  
+su ch  ag encies and o rg an iza tio n s  w h ich  have  been e s tab lish e d  b y  local 
+in it ia t iv e  fo r  th e  p u rp o ses  se t fo rth  in M .G .L .  c .  19A , s s .  27 - 3 5 . A 
+Local Ombudsman Program  may be an ag en cy  whose s in g le  p u rp o se  is  to 
+a d m in is te r p rogram s fo r  E ld e r ly  Pe rso n s o r a m u lti-p u rp o se  ag en cy  w ith  
+th e  a b ility  and c a p a c ity  to c a r r y  out th e  fu n c tio n s  of a Local Ombudsman 
+P ro g ram .
+(2 ) P ro ce d u re s  P r io r  to D e s ig n a tio n . P r io r  to d e s ig n a tin g  a Local 
+Ombudsman Program  th e  D ep artm ent s h a ll :
+(a )  R e q u ire  th a t th e  A rea  A g e n cy  on A g in g  fo r  each Local 
+Ombudsman Program  S e rv ic e  A re a  id e n t ify  p u b lic  ag enc ies and p r iv a te  
+n o n -p ro fit  o rg a n iza tio n s  w h ich  have th e  c a p a c ity  to c a r r y  out th e  
+re sp o n s ib ilit ie s  of its  Local Ombudsman P ro g ram .
+(b )  R e ce ive  from  th e  A rea  A g e n cy  on A g in g  an a s su ra n c e  th a t  it
+................  h a s : . . . . . .  • ■• • • • •
+1 . R e se rv e d  an ad equate am ount of T it le  I I I  fe d e ra l fu n d s  o r 
+o th e r fu n d s  u n d e r its  A rea  Plan fo r  an aw ard  to one o r  more Local 
+Ombudsman Prog ram s w ith in  each Local Ombudsman Program
+■ S e rv ic e  A re a  upon D e s ig n a tio n .
+2 . R eq u ested  and re ce ive d  p ro p o sa ls  fo r  a local Ombudsman 
+Program  from  a p p ro p ria te  ag enc ies o r o rg an iza tio n s  on a t r ie n n ia l 
+b a s is .
+3 . E va lu a te d  ag en c ies ap p ly in g  fo r  o r  c u r re n t ly  o p e ra tin g  as 
+Local Ombudsman' P rog ram s to  a s s u re  th a t th e y  have  th e  ca p a c ity  
+to co m p ly , o r  a re  com p ly ing  w ith  Local Ombudsman Program  
+s ta n d a rd s  and p ro ce d u re s  e s ta b lish e d  b y  the D ep artm en t, as well 
+as S ta te  and Fe d e ra l laws and re g u la t io n s .
+4 . R equ ested  d esig n atio n  from  th e  D ep artm ent of each Local 
+Ombudsman Program  it  in te n d s to fu n d  at the incep tion  of the 
+Local Ombudsman Program  and th e re a fte r  on an annual c y c le  to be 
+determ ined  b y  th e  D ep artm ent.
+(3 ) Fu n d in g  and D e s ig n a tio n . An A rea  A g e n cy  on A g in g  sh a ll aw ard  a 
+c o n t ra c t ( s )  o r  g r a n t ( s )  fo r  a Local Ombudsman Program  o n ly  upon 
+D esig natio n  of su ch  p rogram  b y  th e  D ep artm ent.
+(4 ) Method of D e s ig n a tio n . T h e  D ep artm ent m ay , in its  d is c re t io n , 
+d e s ig n a te  each Local Ombudsman Program  fo r  a pe rio d  not to exceed  one 
+y e a r . D esignation  sh a ll be made in w r it in g  b y  th e  D ep artm en t. 
+D es ig na tio n , may be renew ed a t th e  d is c re t io n  of th e  D ep artm en t, fo r  
+p e rio d s o f time not excee d in g  one y e a r .
+(5 )  Local Ombudsman Program  G eo g rap h ic  A r e a s . T h e  D ep artm ent 
+sh a ll d e s ig n a te  at le a s t one p u b lic  ag ency  o r  p r iv a te  n o n -p ro fit  
+o rg an iza tio n  to  ac t on b e h a lf of th e  D ep artm ent as a Local Ombudsman 
+Program  fo r  each Local Ombudsman Program  S e rv ic e  A re a . A Local 
+Ombudsman Program  may be d esig n ated  to c o v e r  a il o r  p a rt  of a Local 
+Ombudsman Program  S e rv ic e  A re a ; p ro v id e d  th a t w h e re  p a rt ia l co ve rag e  
+of a Local Ombudsman Program  S e rv ic e  A re a  is  d e s ig n ate d  b y  the 
+D ep artm en t, the A rea  A g e n cy  on A g in g  sh a ll m ake its  b e st e f fo r t  to fu n d  
+and gain  d esig n atio n  fo r  a Local Ombudsman Program  to c o v e r  gap a re a s . 
+T h e re  sh a ll be tw e n ty -s e v e n  (2 7 ) Local Ombudsman Program  S e rv ic e  
+A re a s  in c lu d in g  th e  fo llow ing  c it ie s  and to w n s :
+Region IA
+A d am s, A lfo rd , B e c k e t , C h e s h ire , C la rk s b u r g , D a lto n , Eg rem o n t,
+8
+40
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 6 : continued
+F lo r id a , G re a t B a r r in g to n , H a n co ck , H in sd a le , La n e sb o ro u g h , Le e , 
+L e n o x , M o n te re y , Mount W ash ing to n , New A s h fo rd , New M arlb o ro ug h , 
+N orth A d am s, O t is , P e ru , P it t s f ie ld , R ich m ond , S a n d is f ie ld , S a v o y , 
+S h e ff ie ld , S to c k b r id g e , T y r in g h a m , W ash in g to n , W est S to c k b r id g e , 
+W illiam stow n , W in d so r.
+Region IB
+A s h f ie ld , A th o l, B e rn a rd s to n , B u c k la n d , C h a rle m o n t, C o lra in , C o n w ay , 
+D e e rf ie ld , E r v in g , G i l l ,  G re e n f ie ld , H a w le y , H e ath , L e v e r e t t , L e y d e n , 
+M onroe, M antague, New Sa lem , N o rth f ie ld , O ra n g e , P e te rsh am , 
+P h ill ip s to n , R ow e, R o y a ls to n , S h e lb u rn e , S h u te s b u r y , S u n d e r la n d , 
+W a rw ick , W endell, W h ate ly .
+Region 1C
+A m h e rs t , B la n d fo rd , C h e s te r , C h e s te r f ie ld ,' C um m ington , Easth am p to n , 
+G o sh e n , G r a n v i l le , H a d le y , H a tf ie ld , H u n tin g to n , M id d le fie ld , 
+M ontgom ery, N ortham pton , Pe lham , P la in f ie ld , R u s s e l l , Southam pton , 
+S o u th w ic k , T o lla n d , W e stfie ld , W estham pton, W illia m sb u rg , W o rth ing to n .
+Region ID
+B e lc h e rto w n , C h ico p e e , G ra n b y , H o lyo k e , Lu d lo w , Sou th  H a d le y , W are. 
+Region I E
+Agaw am , B r im f ie ld , E a s t Longm eadow , H am pden, H o llan d , Longm eadow, 
+M onson, P a lm er, S p r in g f ie ld , W ales, West S p r in g f ie ld , W ilb raham . «
+Region IIA
+A sh b u rn h a m , A s h b y , A y e r ,  B e r l in , B o lto n , C lin to n , F it c h b u rg , 
+G a rd n e r , G ro to n , H u b b a rd sto n , L a n c a s te r , Le o m in ste r , L u n e n b u rg , 
+P e p p e re ll, P r in c e to n , S h i r le y , S t e r l in g , Tem p le to n , T o w n se n d ,
+W estm in ste r, W inchendon .
+Region I IB
+A u b u rn , B a r r e , B o y ls to n , G ra fto n , H a rd w ic k , H o ld en , L e ic e s te r , 
+M il lb u ry , New B r a in t re e , O akham , P a x to n , R u t la n d , S h re w s b u ry , West 
+B o y ls to n , W o rce s te r .
+Region 11C
+B e llin g h am , B la c k s to n e , B ro o k fie ld , C h a r lto n , D o u g la s , D u d le y , E a s t  
+B ro o k fie ld , F r a n k l in , H opedale , M edw ay, M endon, M ilfo rd , M ilv il le , 
+N o rth b r id g e , N orth  B ro o k fie ld , O x fo rd , S o u th b rid g e , S p e n c e r ,
+S t u rb r id g e , S u tto n , U p to n , U x b r id g e , W a rre n , W e b ste r , W est 
+B ro o k fie ld .
+Reg ion I HA
+B e v e r ly , E s s e x , G lo u c e s te r , H am ilton , Ip s w ic h , M a n ch e s te r , R o c k p o rt , 
+T o p s f ie ld , W enham.
+Region 11 IB
+D a n v e rs , M arb leh ead , M idd le ton , Pe ab o d y , Sa lem .
+Region 111C
+L y n n , L y n n f ie ld , N ah an t, S a u g u s , Sw am p sco tt.
+9
+•T
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 6 : con tin ued
+Region H ID
+C h e lse a , R e v e re , W in th ro p .
+Region H IE
+E v e r e t t , M alden, M edfo rd , M elrose , N orth R e a d in g , R e a d in g , Stoneham , 
+W ake fie ld .
+Region 111F
+C am b rid g e , S o m e rv ille .
+Region I I IG
+A c to n , A r l in g to n , B e d fo rd , B o xb o ro u g h , B u r l in g to n , C a r l is le , C o n c o rd , 
+H a rv a rd , L e x in g to n , L in c o ln , Littleton>  M a y n a rd , S to w , W ilm ington , 
+W in c h e ste r , W oburn .
+Region 111H
+Belm ont, B ro o k lin e , N eedham , N ew ton, W altham , W ate rto w n , W e lle s le y , 
+W eston.
+Region 111J
+A s h la n d , D o v e r , F ram ing h am , H o llis to n , H o p k in to n , H u d so n , 
+M arlb o ro u g h , N a t ic k , N o rth b o ro u g h , S h e rb o rn , S o u th b o ro u g h , 
+S u d b u ry , W ay land , W estbo roug h . «
+Region 111K
+C an to n , Dedham , F o xb o ro u g h , M edfie ld , M illis , N o rfo lk , N orw ood, 
+P la in v il le , S h a ro n , W alpole, W estwood, W rentham .
+Region 111 L
+B ra in t re e , C o h a sse t , H ingham , H o lb ro o k , H u ll, M ilton , N o rw e ll, Q u in c y , 
+R an d o lp h , S c itu a te , W eym outh.
+Region IV A
+A b in g to n , A v o n , B r id g e w a te r , B ro c k to n , C a r v e r ,  D u x b u r y , E a s t 
+B r id g e w a te r , E a s to n , H a lifa x , H a n o ve r , H an so n , K in g s to n , L a k e v il le , 
+M a rsh f ie ld , M idd leboro , Pem b roke , P lym o u th , P lym p to n , R o ck la n d ,
+S to u g h to n , W* areham , West B r id g e w a te r , W hitm an.
+Region IV B
+A tt le b o ro , B e r k le y , D ig h to n , Fa ll R iv e r ,  F re e to w n , M a n sfie ld , N orth 
+A tt le b o ro , N o rto n , R ayn h am , R eh o b o th , S e e k o n k , So m erse t , S w a n se a , 
+T a u n to n , W estp o rt.
+Region IV C
+A c h u s n e t , D artm o u th , F a irh a v e n , G o sn o ld , M arion , M attap o ise tt , New 
+B e d fo rd , R o ch e s te r .
+Region IV D
+B a rn s ta b le , B o u rn e , B re w s te r , C hatham , C h ilm a rk , D e n n is , E asth am , 
+E d g a rto w n , Fa lm outh , G ay  H ead , H a rw ic h , M ashpee, N a n tu c k e t , O ak 
+B lu f f s ,  O r le a n s , P ro v in c e to w n , S a n d w ic h , T i s b u r y ,  T r u r o ,  W e llf lee t,
+10
+42
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 6 : continued
+West T i s b u r y ,  Y a rm o u th .
+Region V
+A m e sb u ry , A n d o v e r , B i l le r ic a , B o x fo rd , C h e lm sfo rd , D ra c u t , D u n sta b le , 
+G eo rg e to w n , G ro v e la n d , H a v e rh il l , L a w re n c e , Lo w e ll, M errim ac , 
+M ethuen , N e w b u ry , N e w b u ry p o rt , N orth A n d o v e r , R o w le y , S a l is b u r y , 
+T e w k s b u r y , T y n g sb o ro u g h , W e stfo rd , West N e w b u ry .
+Region V IA
+H yd e P a rk , Sou th  Jam aica P la in , R o s lin d a le , W est R o x b u ry , West 
+M attapan .
+Region V IB
+A lls to n , B a c k  B a y , B r ig h to n , F e n w a y , Jam aica  P la in , N orth D o rc h e s te r , 
+P a rk e r  H il l , R o x b u ry , South  E n d .
+Region V IC
+Beacon H ill/W est E n d , C h a r le s to w n , C h in a to w n , Colum bia P o in t, 
+D o rc h e s te r , E a s t B o sto n , E a s t  M attapan , N orth E n d , Sou th  B o sto n .
+6 .0 7 : T e rm in a tio n  of Local Ombudsman Program  D esignation
+(1 ) T e rm in a tio n  fo r  C o n v e n ie n ce . A Local Ombudsman Program  may 
+te rm in a te  its  D esig natio n  w ith o u t cau se  upon p ro v is io n  o f w r it te n  notice  
+to th e  D ep artm ent at le a s t n in e ty  (9 0 ) ca le n d a r d a ys  b e fo re  th e  e f fe c t iv e  
+date  of su ch  te rm in a t io n . T h e  Local Ombudsman Program  sh a ll fo rw a rd  
+w r itte n  n o tice  of th is  te rm in a tio n  to th e  a p p rg p ria te  A re a  A g e n cy  on 
+A g in g  w ith in  th e  above m entioned tim e p e rio d .
+(2 ) T e rm in a tio n  fo r C ause
+(a )  In th e  even t th a t e ith e r  th e  D ep artm ent o r th e  Local Ombudsman 
+Program  fa ils  to com ply w ith  th e  p ro v is io n s  of the Local Ombudsman 
+Program  D esignation  in w hole o r  in p a r t , the o th e r p a rty  m ay , a f te r  
+sp e c ify in g  a n y  a lleged  b re a c h , d e fa u lt , o r  non-com pliance in w r it in g  
+to th e  o th e r p a r ty  and a f te r  a llow ing  a reaso nab le  tim e , b u t not le ss  
+th an  f if te e n  (1 5 ) c a le n d a r  d a ys  fo r  co rre c tio n  th e re o f , te rm in a te  th e  
+D esig natio n  b y  sen d in g  w r it te n  no tice  of te rm inatio n  w h ich  sp e c if ie s  
+th e  reaso n s fo r  te rm inatio n  to th e  o th e r p a r t y , a t le a s t f ifte e n  (1 5 ) 
+ca le n d a r d a ys  p r io r  to th e  e f fe c t iv e  date of te rm in a t io n . T h e  
+te rm in a tin g  p a r ty  sh a ll a lso  fo rw a rd  a w r itte n  no tice  o f te rm inatio n  to 
+th e  a p p ro p ria te  A re a  A g e n cy  on A g in g  w ith in  th e  above m entioned 
+tim e p e rio d .
+(b )  N o tw ith stan d in g  th e  p ro v is io n s  g o v e rn in g  ap p ea ls se t fo rth  in 
+651 CM R 6 .0 5 (3 )  and ( 4 ) ,  i f  th e  D ep artm ent d e te rm in es th a t a n y  
+action  o r  om ission on th e  p a r t  o f th e  Local Om budsm an Program  
+en d an g e rs  l i f e ,  h e a lth , and sa fe ty  of R e s id e n ts  o r  s t a f f  o f Long  Te rm  
+C a re  F a c i l i t ie s , it  sh a ll te rm in a te  th e  D esignation  b y  o ra lly  n o t ify in g  
+th e  Local Ombudsman Program  o f te rm inatio n  fo llow ed b y  th e  m ailing  
+o f w r it te n  n o t if ic a t io n , re tu rn  re c e ip t re q u e s te d , w ith in  se ven  (7 ) 
+c a le n d a r  d a ys  fo llow ing  th e  o ra l n o t if ic a t io n , se tt in g  fo rth  th e  reaso n s 
+fo r  te rm in a t io n . Te rm in a tio n  p u rs u a n t  to th is  su b se ctio n  sh a ll ta k e  
+e f fe c t  upon th e  o ra l n o t if ic a t io n . T h e  D ep artm ent sh a ll a lso  p ro v id e  
+o ra l and w r it te n  notice  to  th e  ap p ro p ria te  A re a  A g e n c y  on A g in g  
+w ith in  th e  above m entioned tim e p e rio d . T h e  D ep artm ent sh a ll 
+fo rw a rd  w ith  su ch  w r it te n  n o tifica t io n  a notice  th a t  th e  te rm in a ted  
+P rogram  sh a ll have th e  r ig h t  to  re q u e st an appeal of su ch  action  to 
+th e  D ep artm ent's H e arin g  O ff ic e r  w ith in  f ifte e n  (1 5 ) c a le n d a r  d a y s  of 
+re c e ip t of th e  w r it te n  te rm inatio n  n o tice . D esig natio n  of su ch  
+te rm in a ted  ag en cy  sh a ll not co n tin u e  d u rin g  th e  p e n d en cy  o f sa id  
+ap p e a l.
+11
+..1 1  *>
+651 CM R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 7 : continued
+(3 )  C o n tin u ity  of S e r v ic e s .
+(a )  Upon te rm ination  of a D esig natio n  th e  D ep artm ent sh a ll d e s ig n ate  
+a new Local Ombudsman Program  in a Local Ombudsman Program  
+S e rv ic e  A re a . T h e  D ep artm ent may do an y  of the fo llow ing  fo r  a 
+period  of up to one h u n d red  e ig h ty  (180 ) d a ys  fo llow ing  te rm ination  
+of D es ig n a tio n :
+1. R e q u ire  th e  A re a  A g e n cy  on A g ing  to act as th e  D esignated  
+Local Ombudsman P ro g ram , o r
+2 . A s s ig n  th e  re sp o n s ib ilit ie s  of th e  Local Ombudsman Program  to 
+an o th e r ag en cy  o r o rg an iza tio n  w ith  th e  ap p ro va l of th e  A rea  
+A g en cy  on A g in g , o r
+3 . E x te n d  the ag reem ent w ith  th e  te rm in a ted  a g e n c y , o r
+4 . Pe rfo rm  th e  re sp o n s ib ilit ie s  o f th e  Local Ombudsman P ro g ram .
+(4 ) Te rm in a tio n  of Fu n d in g  of a D esignated  Local Ombudsman P ro g ram .
+(a )  Upon te rm inatio n  of D esig natio n  of a Local Ombudsman Program  
+b y  the D ep artm en t, th e  A rea  A g e n cy  on A g ing  sh a ll te rm inate  the 
+fu n d in g  s ta tu s  of th e  Local Ombudsman Prog ram  fo r  th e  b a lance  of the 
+fu n d in g  p e rio d .
+(b )  A ppeal of su ch  te rm inatio n  o f fu n d in g  b y  an A re a  A g e n cy  on
+. - • >- A g in g  of a Local Ombudsman Prog ram  w h ich  has been te rm in a ted  by
+th e  D ep artm ent sh a ll be g o ve rn ed  b y  th e  A d ju d ic a to ry  R u le s of 
+P ra c t ic e  and P ro ce d u re s  in C la im s R e la t in g  to C o n tra c ts  and G ra n ts  
+Funded  U n d er T it le  I I I  O f th e  O ld e r A m erican s A c t of 1965, as 
+am ended. 651 CMR 9 .0 0  e t s e q .
+6 .0 8 : C e r t if ic a t io n  of Local Ombudsman Program  D ire c to rs  and Local Ombudsmen
+(1 )  Local Ombudsman Program  D ire c to r s .
+(a )  G e n e ra lly . No pe rso n  sh a ll be em ployed b y  o r asso c ia te d  w ith  a 
+Local Ombudsman Program  as D ire c to r  u n le ss  ( s )h e  has been C e r t if ie d  
+o r te m p o ra r ily  C e r t if ie d  b y  th e  D ep artm ent o r is  a Local Ombudsman 
+Program  D ire c to r  T ra in e e .
+(b )  C e r t if ic a t io n  R e q u ire m e n ts . In  o rd e r  to re c e iv e  C e r t if ic a t io n , a
+Local Ombudsman Program  D ire c to r  s h a l l : &
+1 . ‘ Meet th e  q u a lif ic a t io n s  of a Local Ombudsman Program  D ire c to r  
+as se t fo rth  in th e  S u b -s ta te  Ombudsman Program  P ro ced u re s  
+M anual.
+2 . S a t is fa c to r i ly  com plete an Ombudsman B a s ic  T r a in in g  Program  
+au th o rized  b y  th e  D ep artm ent as se t fo rth  in 651 CMR 6 .1 9 (1 )  and 
+(2) .
+3 . A g re e  to a tten d  on a re g u la r  b a s is  D ep artm ent sp onso red  
+D ire c to r 's  tra in in g /m e e tin g  s e s s io n s .
+4 . A g re e  to com ply w ith  a ll la w s , reg u la tio n s  and D epartm enta l 
+O p e ra tin g  S ta n d a rd s  g o v e rn in g  th e  S ta tew id e  Long T e rm  C a re  
+Ombudsman P ro g ram .
+( c )  T e m p o ra ry  C e r t i f ic a t io n . T h e  D ep artm ent m ay , in its  
+d is c re t io n , te m p o ra r ily  C e r t i f y  an in d iv id u a l as a Local Ombudsman 
+Program  D ire c to r  fo r  a pe rio d  not to exceed  t h i r t y  (3 0 ) d a y s . Su ch  
+te m p o ra ry  c e r t if ic a t io n  may o c c u r  be fo re  th e  com pletion of 
+C e r t if ic a t io n  req u irem en ts  in 651 CM R 6 .0 8 ( 1 ) ( b ) .
+(d )  D e c e rtif ic a tio n  R e q u ire m e n ts . T h e  c e r t if ic a t io n  of a Local 
+Ombudsman Program  D ire c to r  sh a ll co n tin ue  u n d e r M .G .L .  c .  19A , 
+s .  3 3 (a )  u n t i l :
+1 . D ed esig nation  b y  th e  D ep artm ent of th e  Local Ombudsman 
+Program  fo r  w h ich  ( s )h e  is  w o rk in g ; o r
+2 . (S )h e  is  no lo n g er em ployed b y  o r  a sso c ia te d  w ith  a Local 
+Ombudsman P ro g ram ; o r
+3 . (S )h e  has re ce ive d  a w r it te n  notice  of d e c e rt if ic a t io n  from  th e  
+D ep artm ent c it in g  a m ateria l fa i lu re  to com ply w ith  one o r  more of 
+th e  c e r t if ic a t io n  req u irem en ts  s ta ted  in 651 CMR 6 .0 8 (1  M b ) .
+(e )  C o n tin u ed  C e r t if ic a t io n  of D ire c to r s . Each  Local Ombudsman 
+Program  D ire c to r  who is C e r t if ie d  and ac tin g  as su ch  u n d e r th e
+12
+u
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 8 : continued
+Sta te w id e  Long T e rm  C a re  Ombudsman Program  (42 U .S .C .  
+30 27 (a ) (1 2 ) )  on th e  date of p rom ulgation  of th ese  reg u la tio n s  sh a ll 
+re ta in  such  C e rt if ic a t io n  fo r  th e  p u rp o ses  of M .G .L .  c .  19A , s s .  27 - 
+35 from  and a f te r  such  date u n til d e c e rt if ie d  b y  th e  D ep artm ent as se t 
+fo rth  in 651 CMR 6 .0 8 (1 )  ( d ) .
+(2 ) Local O m budsm en.
+(a )  G e n e ra l ly . No person  sh a ll be asso c ia ted  w ith  a Local 
+Ombudsman Program  as a Local Ombudsman u n le ss  ( s )h e  has been 
+C e r t if ie d  as su ch  b y  th e  D ep artm ent o r is a Local Ombudsman 
+T  ra in e e .
+(b )  C e r t if ic a t io n  R e q u ire m e n ts . T o  re c e iv e  C e r t if ic a t io n , a Local 
+Ombudsman s h a ll :
+1 . S a t is fa c to r i ly  com plete an Ombudsman B a s ic  T ra in in g  Program  
+au th o rized  b y  the D ep artm ent as se t fo rth  in 651 CMR 6 .1 9 (1 )  and 
+(2) .
+2;- A g re e  to com ply w ith  a ll la w s , re g u la t io n s , and D epartm enta l 
+O p e ra tin g  S ta n d a rd s  g o v e rn in g  th e  S ta te w id e  Long Te rm  C a re  
+Ombudsman P ro g ram .
+( c )  D e c e rtif ic a tio n  R e q u ire m e n ts . T h e  C e r t if ic a t io n  o f Local 
+Ombudsman sh a ll co n tin ue  u n d e r M .G .L .  c~ 19A , s .  3 3 (a )  u n t i l :
+1 . D ed esig nation  b y  th e  D ep artm ent of th e  Local Ombudsman 
+Program  fo r  w h ich  ( s )h e  is  w o rk in g ; o r
+2 . (S )h e  is no lo n g er a sso c ia ted  w ith  a Local Ombudsman 
+P ro g ram ; o r  ■■■*••
+3 . (S )h e  has re ce ive d  a w r it te n  notice of d e ce rt if ic a t io n  from  the 
+D ep artm ent c it in g  a m ateria l fa i lu re  to com ply w ith  one o r more of 
+the C e r t if ic a t io n  req u irem en ts sta ted  in 651 CMR 6 .0 8 (2 )  ( b ) .
+(d )  C o n tin ued  C e r t if ic a t io n  o f Local O m budsm an. Each  Local 
+Ombudsman who is C e r t if ie d  and a c tin g  as su ch  u n d e r th e  S ta tew id e  
+Long T e rm  C a re  Ombudsman Program  (42 U . S .C .  3027( a ) ( 1 2 ) )  on th e  
+date  of prom ulgation  of th e se  reg u la tio n s  sh a ll re ta in  su ch  
+C e r t if ic a t io n  fo r  th e  p u rp o ses  of M .G .L .  c .  19A , s s .  27 - 35 from  and 
+a fte r  su ch  date u n til d e ce rt if ie d  by th e  D ep artm ent as se t fo rth  in 
+651 CMR 6 .0 8 ( 2 ) ( c ) .
+6 .0 9 : A cc e ss  To  Long Te rm  C a re  F a c ilit ie s  b y  Long T e rm  C a re  O m budsm an, 
+H is /H e r  D e s iq n e e (s ) o r  Local Ombudsmen
+(1 )  S ta te  Long T e rm  C a re  Ombudsman o r H is /H e r  D e s ig n e e .
+(a )  A cc e ss  to F a c i l i t y . T h e  S ta te  Long T e rm  C a re  Ombudsman o r 
+h is /h e r  D esignee  sh a ll have  th e  r ig h t  of e n t ry  into  an y  Long Te rm  
+C a re  F a c i l i ty  w ith in  h is / h e r  Local Ombudsman Program  S e rv ic e  A rea  
+a t an y  tim e co n s id e red  n e c e s sa ry  and reasonab le  b y  h im /h e r fo r  th e  
+p u rp o se  o f :
+1 . In v e s t ig a t in g  and re so lv in g  C om p la in ts and Problem s th ro u g h  
+A d m in is tra t iv e  A c tio n ;
+2 . In te rv ie w in g  R e s id e n ts , w ith  th e ir  c o n se n t, in  p r iv a te ;
+3 . O ffe r in g  h is / h e r  s e rv ic e s  to  an y  R e s id e n t , in p r iv a te ;
+4 . In te rv ie w in g  em ployees o r ag en ts of th e  F a c i l i t y ;
+5 . C o n su lt in g  re g u la r ly  w ith  th e  F a c i l i ty  a d m in is tra t io n ; and
+6 . P ro v id in g  se rv ic e s  a u th o rize d  b y  law o r re g u la t io n .
+(b )  A cc e ss  to R e s id e n t R e c o rd s . T h e  S ta te  Long T e rm  C a re  
+Ombudsman o r h is / h e r  D esignee sh a ll h ave  acce ss  to  an y  R e s id e n t 's  
+re c o rd s , and to re co rd s  of an y  p u b lic  ag en cy  n e c e s sa ry  to th e  d u tie s  
+o f th e  o f f ic e , in c lu d in g  re c o rd s  on p a tie n t ab u se  co m p la in ts , 
+p ro v id e d , h o w e ve r , th a t th e  R e s id e n t o r h is  Legal R e p re s e n ta t iv e  has 
+g ive n  w r it te n  au th o riza t io n  to allow  su ch  access to th e  S ta te  Long 
+T e rm  C a re  Ombudsman o r  h is / h e r  D es ig n ee .
+(2 )  Local O m budsm an.
+(a )  G e n e ra lly .  A  Local O m budsm an , o r  a Local Ombudsman T ra in e e  
+accom panied b y  a Local Ombudsman Prog ram  D ire c to r , o r  a Local
+13
+4 5
+651 CM R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 9 : con tin ued
+O m budsm an, sh a ll be perm itted  A cc e ss  to an y  c o n se n tin g  in d iv id u a l 
+R e s id e n t of a Long Te rm  C a re  F a c i l i ty  d u r in g  th e  h o u rs of ten o 'c lock  
+an te  m erid ian  to e ig h t o 'c lo ck  post m e rid ia n , in c lu s iv e , each d a y , 
+p ro v id e d :
+1. T h a t  th e re  is no Com m ercial Pu rp o se  o r A f fe c t  to su ch  A c c e s s ; 
+and
+2 . I f  the p u rp o se  of the A cce ss  is to do an y  of th e  fo llo w in g :
+a . V is i t ,  ta lk  w ith  and m ake p e rso n a l and soc ia l s e rv ic e s  
+a va ila b le  to a ll R e s id e n ts ;
+b . In form  R e s id e n ts  of th e ir  r ig h ts  and en titlem en ts and th e ir  
+c o rre so o n d e n t o b lig a tio n s , u n d e r fe d e ra l and sta te  la w s , b y  
+means of ed ucationa l m ate ria ls  and d iscu ss io n  in g ro u p s and 
+w ith  in d iv id u a l R e s id e n ts ;
+(c> A s s is t  R es id en ts , in  a s s e r t in g  th e ir  legal r ig h ts  re g a rd in g  c la im s 
+fo r  p u b lic  a s s is ta n c e , m edical a s s is ta n c e  and soc ia l s e c u r it y  b e n e f its , 
+o r  a s s is t  R es id en ts  in action a g a in s t ag enc ies re sp o n s ib le  fo r  su ch  
+p ro g ram s, as w ell as in all o th e r m atte rs  in w h ich  R e s id e n ts  a re  
+a g g r ie v e d ;
+(d )  Engage in o th e r m ethods o f a s s is t in g , a d v is in g  and re p re se n tin g  
+R e s id e n ts  so as to e x te n d  to them fu ll  en joym ent o f th e ir  r ig h t s ;  o r 
+.■ (e )  In v e s t ig a te  and re so lve  C om p la in ts and Problem s th ro u g h  
+a d m in is tra t iv e  a c tio n .
+(3 )  V is it a t io n . T h e  S ta te  Long T e rm  C a re  O m budsm an , h is /h e r
+D es ig n e e , o r  a Local O m budsm an, sh a ll m ake so lic ite d  o r  u n so lic ited  
+v is i t s  to a R e s id e n t of a F a c i l i ty  in a cco rd an ce  w ith  th e  ap p licab le  
+req u irem en ts of M .G .L .  c . 19A , s s .  29 o r 3 0 . T h e  S ta te  Long T e rm  
+C a re  Ombudsman o r h is / h e r  D esignee o r a Local Ombudsman s h a ll :
+(a )  when e n te r in g  a F a c il ity  n o t ify  F a c i l i ty  s t a f f  of h is / h e r  p re se n ce  
+and sh a ll p ro d u ce  id e n tif ic a tio n  upon re q u e st b y  th e  s ta f f  of the 
+F a c i l i t y .
+(b )  be allowed to v is i t  common a reas  of th e  F a c il ity  and th e  doorw ay
+th re sh o ld s  of the room (s) of a R e s id e n t (s )  w ith o u t e sco rt b y
+p e rso n n e l of th e  F a c i l i t y . P r io r  to e n te r in g  th e  room of a
+R e s id e n t ( s ) , ( s )h e  sh a ll knock  on th e  door o r  door fra m e , id e n t ify  
+h im se lf/h e rse lf  and e xp la in  the p u rp o se  of th e  v i s i t .  (S )h e  sh a ll be 
+allowed to e n te r  in to  th e  room (s) of a R e s id e n t (s )  who has g iven  
+co n sen t o r a l ly , in w r it in g , o r  b y  a s ig n  of a ffirm a tio n  b y  the
+R e s id e n t . Such  e n t r y  sh a ll be w ith o u t e sc o rt b y  F a c i l i ty  p e rso n n e l. 
+T h e  r ig h ts  of o th e r R es id en ts  p re s e n t in th e  room sh a ll be re sp e c te d .
+(S )h e  sh a ll leave  th e  room (s) of a R e s id e n t (s )  i f :
+1 . T h e  R e s id e n t o r  h is / h e r  Legal R e p re s e n ta t iv e  s ta te s  o r 
+in d ica te s  th a t ( s )h e  does not w ish  to t a lk ;  o r
+2 . T h e  R e s id e n t o r h is / h e r  Legal R e p re s e n ta t iv e  re q u e sts  th a t 
+( s )h e  would lik e  to be v is ite d  a t an o th e r tim e.
+(4 )  Ombudsman Program  F i r s t  T im e A c c e s s . T h e  fo llow ing  p ro ce d u re s  
+sh a ll be fo llowed when a Local Ombudsman Program  se e ks  to in it ia te  f i r s t  
+tim e A c c e ss  to a Long T e rm  C a re  F a c i l i t y .  T h e se  p ro c e d u re s  sh a ll not 
+su p e rce d e  th e  r ig h t  to e n t ry  Into Long T e rm  C a re  F a c ilit ie s  b y  th e  S ta te  
+Long T e rm  C a re  Ombudsman o r  h is / h e r  D e s ig n e e (s ) a t a n y  time 
+co n sid e red  n e c e s sa ry  and reaso nab le  b y  th e  Ombudsman o r the 
+D e s ig n e e (s ) fo r  th e  p u rp o ses sta ted  in M .G .L .  c . 19A , s .  30 and 
+651 CMR 6 .0 9 ( 1 ) ( a ) .
+(a )  T h e  S ta te  Long Te rm  C a re  Ombudsman s h a l l , upon re q u e s t , 
+is su e  a w r itte n  in tro d u ctio n  to th e  Local Ombudsman Program  
+D ire c to r , id e n t ify in g  h im /h e r as su ch  and th e  s t a t u s , o peration  and 
+in te n t of th e  P ro g ram .
+(b )  T h e  D ire c to r  o f th e  Local Ombudsman Program  sh a ll attem pt to 
+a rra n g e  b y  te lep h o n e , a m eeting w ith  th e  A d m in is tra to r  o f th e  F a c il ity  
+to be v is ite d  b y  a Local Ombudsman on a re g u la r  b a s is .
+14
+ ̂ 4 P
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .0 9 : con tin ued
+1 I f  ( s )h e  is  u n ab le  to a r ra n g e  a m eeting in th is  m a n n e r , th e  
+Program  D ire c to r  sh a ll fo rw a rd  a le t te r  to the A d m in is tra to r , v ia  
+c e r t if ie d  m ail, re tu rn  re c e ip t req u ested  w h ich  sh a ll su g g e st a 
+reaso nab le  tim e and p lace  fo r  a m eeting a n d :
+a . En c lo se  a copy of M .G . L .  c . 19A , s s .  27 - 35 ;
+b . E x p la in  th e  o peration  and in te n t of th e  Local Ombudsman
+P ro g ram ; ,, . . . .  .
+c . Id e n t ify  th e  Local Ombudsman who sh a ll be v is it in g  the
+F a c il ity  on a re g u la r  b a s is ; , ,  . ,  . .
+d S u g g e st a m u tu a lly  ag re eab le  d a y ( s )  and t im e (s ) fo r  the 
+Local Ombudsman to v i s i t  the . F a c i l i ty  on a re g u la r  b a s is  at lea s t 
+once e v e ry  o th e r w e e k ;
+e E x p la in  th a t  it  may be n e c e s sa ry  fo r  th e  Local Ombudsman 
+to v is i t  th e  F a c i l i ty  a t a n y  time between ten  o c lo ck  ante 
+m erid ian  to  e ig h t o 'c lo ck  post m e rid ia n , in c lu s iv e  each d ay  to 
+c a r r y  out the p u rp o se s  of M .G .L .  c . 19A , s .  29.
+(5 )  A cc e ss  D e n ia l. . . .  „ . . . .
+(a )  I f  th e  A d m in is tra to r  has not resp onded  in good fa ith  to a le t te r  
+re q u e st in g  f i r s t  tim e access  w ith in  ten (1 0 ) c a le n d a r  d a ys  of th e  date
+..... on w h ich  it  w as m ailed b y  th e  Local Ombudsman Program  D ire c to r , 
+su ch  D ire c to r  sh a ll im m ediate ly n o t ify  th e  S ta te  Long Te rm  C a re  
+O m budsm an. Fo r th e  p u rp o ses  of th is  section  "re sp o n d in g  in good 
+fa ith "  m eans th e  A d m in is tra to r  of th e  F a c i l i ty  a r ra n g in g  to meet w ith  
+th e  Lo ca l Ombudsman Program  D ire c to r  w ith in  (2 0 ) c a le n d a r  d a ys  of 
+th e  date of h is /h e r  re c e ip t of sa id  le t te r . A fa i lu re  to  tim e ly  resp ond  
+o r a re sp o n se  not in good fa ith  b y  th e  A d m in is tra to r  sh a ll be 
+im m ediate ly rep o rte d  to the S ta te  Long T e rm  C a re  O m budsm an ; o r
+(b )  I f  th e  S ta te  Long T e rm  C a re  O m budsm an , h is / h e r  D e s ig n e e ,, o r  a
+Local Ombudsman is den ied  A cc e ss  to a F a c i l i t y ,  o r  den ied A c c e ss  to 
+an y  co n se n tin g  R e s id e n t , ( s )h e  s h a l l : . . ,
+1 . Reco rd  th e  tim e , p la c e , and c irc u m sta n c e s  o f su ch  den ia l ot
+A c c e s s\
+2 . A ttem pt to meet w ith  th e  F a c i l i ty  A d m in is tra to r  o r the
+re sp o n s ib le  person in c h a rg e ; __
+3 . P ro d uce  a copy of M .G .L .  c . 19A , s s . 27 - 35 and e xp la in  
+h is /h e r  r ig h ts  of e n t r y  u n d e r s . 30 to th a t  A d m in is tra to r , o r  if  
+none is p re s e n t , to th e  re sp o n s ib le  pe rso n  in c h a rg e  at th a t  tim e .
+4 I f  A cc e ss  is  not th en  g ra n te d , ( s )h e  sh a ll leave  th e  F a c i l i t y . 
+A  D esignee  sh a ll re p o rt th e  den ia l of A cc e ss  im m ediate ly to th e  
+S ta te  Long T e rm  C a re  O m budsm an . , ,, . . ,
+( c )  ' T h e  S ta te  Long T e rm  C a re  Ombudsman sh a ll in v e s t ig a te  and 
+attem pt to re so lve  th e  access is s u e . T h a t  fa i l in g , ( s )h e  * h a l’ l; 0™ P ;Y  
+w ith  th e  req u irem en ts of M .G .L .  c . 1 9 A . , s . 31 and 651 CMR 
+6 .1 5 ( 3 ) (b )3  re g a rd in g  en fo rcem ent of th is  s ta tu te .
+6 .1 0 : Id e n t if ic a t io n  of Com m unity G ro u p s O ffe r ing  Leg a l S e rv ic e s  fo r  A cce ss  
+to  Long T e rm  C a re  F a c ilit ie s
+(1 )  G e n e ra lly . A Com m unity G ro u p  O ffe r in g  Leg a l S e rv ic e s  sh a ll be 
+p e rm itted  A cc e ss  to a Long Te rm  C a re  F a c i l i ty  p u rs u a n t to th e  p ro v is io n s  
+o f M .G .L .  c . 19A , s .  29 a f te r  it  has been id e n tif ie d  b y  th e  D ep artm en t. 
+T h is  sh a ll not a ffe c t  an y  r ig h t  of A c c e ss  to  a F a c i l i ty  p ro v id e d  to su ch  a 
+g ro up  b y  o th e r law s o r re g u la t io n s .
+(2 )  A p p lica tio n  fo r  Id e n t if ic a t io n . Com m unity G ro u p s O ffe r in g  Legal 
+S e rv ic e s  sh a ll ap p ly  fo r  id e n tif ic a tio n  as fo llo w s :
+(a )  Subm it a w r itte n  re q u e st fo r  id e n tif ic a t io n  to th e  D ep artm en t, on 
+a form  p ro v id e d  b y  th e  D ep artm en t, u n d e r M .G .L .  c .  19A , s .  29 as a 
+Com m unity G ro u p  O ffe r in g  Legal S e rv ic e s  to  R e s id e n ts  of Long T e rm
+C a re  F a c i l i t ie s ;  ̂ .  . ,
+(b )  P ro v id e  in su ch  re q u e s t , fa c ts  s u f f ic ie n t  to d em on stra te  th e
+fo llo w in g :
+15
+■4\ t
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 0 : con tin ued
+1 T h a t  it  m eets th e  d e fin it io n  fo r  Com m unity G ro u p s O ffe r in g  
+Legal S e rv ic e s  in 651 CMR 6 .0 2 ;
+2 . T h a t  it  is  w illin g  to cooperate  w ith  th e  Local Ombudsman 
+Program  as w ell as o th e r g ro u p s s e rv in g  R e s id e n ts  of Long T e rm  
+C a re  F a c ilit ie s  in its  s e rv ic e  a re a , re g a rd in g  p o ss ib le  r e fe r ra ls  fo r  
+a d v ice  an d /o r re p re se n ta tio n ;
+3 T h a t  su ch  g roup  and its  re p re se n ta t iv e s  sh a ll com ply w ith  the 
+p ro v is io n s  of M .G .L .  c .  19A , s s . 27 - 3 5 , th e  re g u la tio n s  adopted 
+p u rs u a n t th e re to , w h e re  a p p lica b le , and a ll C anons and R u le s 
+g o v e rn in g  th e  p ra c t ic e  of law in th e  Com m onwealth;
+4 . T h a t  once id e n tif ie d  b y  th e  D ep a rtm en t, it  ag rees to ap po in t 
+and  m onitor its  re p re se n ta t iv e s  who sh a ll v i s i t  F a c i l i t ie s , and 
+d is t r ib u te  to its  re p re se n ta t iv e s  cop ies of th e  G ro u p  s w r itte n  
+id e n tif ica tio n  u n d e r th is  se c t io n ; and
+5 . T h a t  it  ag rees to fo rw a rd  a re p o rt to th e  D ep artm ent se tt in g  
+fo rth  its  a c t iv it ie s  u n d e r M .G .L .  c . 19A , s .  29 d u r in g  th e  
+p re v io u s  y e a r  on a fo rm at and a t a' time to be de term ined  b y  the 
+D ep artm ent. Su ch  re p o rt sh a ll p ro te c t th e  c o n f id e n t ia lity  of 
+R e s id e n ts  and C o m p la in an ts . It  sh a ll be used b y  th e  D ep artm ent 
+to meet its  re p o rt in g  req u irem en ts  u n d e r M .G .L .  c .  19A , 
+s s :  3 3 (b ) ,  ( e ) ,  and ( f ) .
+( 3 ) Method and D u ra tio n  of Id e n t if ic a t io n . T h e  D ep artm ent sh a ll 
+Id e n t ify  i  Com m unity G roup  O ffe r in g  Legal S e rv ic e s  fo r  A cc e ss  to 
+F a c ilit ie s  p u rs u a n t to M .G .L .  c . 19A , s .  29 b y  fo rw a rd in g  a w r itte n  
+n o tifica tio n  to su ch  G ro u p . Id e n t if ic a t io n  o f su ch  G ro u p  sh a ll co n tin u e  
+su b je c t to th e  te rm inatio n  p ro v is io n s  se t fo r th  in 651 CMR 6 .1 0 (4 ) .
+(4 )  T e rm in a tio n  of Id e n t if ic a t io n . . , *
+(a )  T e rm in a tio n  fo r  C o n v e n ie n ce . A Com m unity G ro u p  O ffe r in g  
+|_e g a | S e rv ic e s  may te rm in a te  its  id e n tif ic a t io n  fo r  A cc e ss  upon 
+p ro v is io n  of w r itte n  notice  to th e  D ep artm ent s ta t in g  th e  e ffe c t iv e  
+date of sa id  te rm in a tio n , b u t not le ss  than  n in e ty  (9 0 ) ca le n d a r d a ys  
+p r io r  to su ch  te rm in a tio n .
+(b )  Te rm in a tio n  fo r  C a u s e . In  th e  e ve n t th a t  th e  Com m unity G roup  
+O ffe r in g  Legal S e rv ic e s  fa ils  to com ply w ith  the te rm s of rts 
+id e n t if ic a t io n , in whole o r in p a r t , th e  D ep artm ent m ay , a f te r  
+sp e c ify in g  the a lleged  b re a c h , d e fa u lt  o r  non-com pliance in w r it in g  to 
+th e  o th e r p a rty  and a fte r  a llow ing  a reaso nab le  tim e , b u t not less 
+than  f ifte e n  (1 5 ) c a le n d a r  d a y s  fo r  c o rre c tio n  th e re o f , te rm in a te  th e  
+id e n tif ica tio n  b y  se n d in g  w r it te n  notice  of te rm in a tio n  w h ich  sp e c if ie s  
+the reaso n s fo r  te rm inatio n  to th e  Com m unity G roup  O ffe r in g  Legal 
+S e rv ic e s  a t lea s t f ifte e n  (1 5 ) ca le n d a r d a ys  p r io r  to th e  e ffe c t iv e  date
+of te rm in a tio n .
+6 .1 1 : A ppo intm ent of R e p re se n ta tiv e s  of Com m unity G ro u p s Of fe r in g  Leg a j 
+S e rv ic e s  fo r  A cce ss
+(1 )  G e n e ra l ly . A re p re se n ta t iv e  of a C om m unity G ro u p  O ffe r in g  Legal 
+S e rv ic e s  sh a ll be p e rm itted  A cc e ss  to a Long T e rm  C a re  F a c i l i ty  p u rs u a n t 
+to th e  p ro v is io n s  of M .G .L .  c .  19A , s .  29 a f te r  ( s )h e  p ro d u ce s a copy of 
+th e  G ro u p ’ s id e n tif ica tio n  and a form  o f p e rso n a l id e n t if ic a t io n . Such  
+G ro u p  id e n tif ic a tio n  sh a ll be in w r it in g  and d is t r ib u te d  to 
+re p re se n ta t iv e s  of th e  Com m unity G ro u p  O ffe r in g  Legal S e rv ic e s  b y  and 
+in th e  d is c re t io n  of th e  m anagem ent of su ch  G ro u p  su b je c t to the 
+p ro v is io n s  of 651 CM R 6 .1 1 (2 )  and ( 3 ) .
+(21 A ppo intm ent R e q u ire m e n ts . T o  become appo in ted  fo r  A cce ss  
+p u rs u a n t to M .G .L .  c .  19A , s .  29 , a re p re se n ta t iv e  of an id e n tif ie d  
+Com m unity G ro u p  O ffe r in g  Leg a l S e rv ic e s  s h a ll :
+(a )  Be an em ployee o r vo lu n te e r  a sso c ia te d  w ith  su ch  Com m unity 
+G ro u p  O ffe r in g  Legal S e rv ic e s ; o r
+16
+■t 45
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 1 : continued
+(b )  Be  an a tto rn e y  in good stan d in g  adm itted to th e  M assach u se tts  
+B a r  who is v o lu n te e r in g  h is / h e r  s e rv ic e s  to su ch  Com m unity G roup  
+O ffe r in g  Legal S e rv ic e s ; and
+(c )  A g re e  to such  Com m unity G roup  O ffe r in g  Legal S e rv ic e s  th a t 
+( s )h e  w ill com ply w ith  651 CMR 6 .1 0 ( 2 ) (b )2  and 3 .
+(3 ) Te rm in a tio n  of A p p o in tm en t. T h e  appo intm ent of a re p re se n ta t iv e  
+of a Com m unity G ro u p  O ffe r in g  Legal S e rv ic e s  sh a ll co n tin ue  u n d e r 
+M .G .L .  c .  19A , s .  29 u n t i l :
+(a )  Te rm in a tio n  b y  th e  D ep artm ent o f the id e n tif ic a tio n  fo r  A cc e ss  of 
+the Com m unity G ro u p  O ffe r in g  Legal S e rv ic e s  w ith  w h ich  ( s )h e  is 
+em ployed o r a s so c ia te d ; o r
+(b )  (S )h e  is  no lo n g er em ployed b y  o r a sso c ia te d  w ith  an id e n tif ie d  
+Com m unity G ro u p  O ffe r in g  Legal S e rv ic e s ; o r
+( c )  (S )h e  has re ce ive d  a n o tifica t io n  of te rm inatio n  o f h is / h e r  
+appointm ent fo r  A c c e ss  from  th e  D ep artm ent c it in g  a m ateria l fa i lu re  
+to com ply w ith  one o r  more id e n tif ic a tio n  req u irem en ts sta ted  in 
+651 CMR 6 .1 0 ( 2 ) (b )2  and 3 .
+6 .1 2 : Id e n t if ic a t io n  of Com m unity G ro u p s O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e  fo r  
+A cc e ss  to Long T e rm  C a re  F a c ilit ie s
+(1 ) G e n e ra lly . A  re p re se n ta t iv e  of a Com m unity G ro u p  O ffe r in g  F re e  
+A d vo cacy  A s s is ta n c e  sh a ll be perm itted  A c c e ss  to a Long T e rm  C a re  
+F a c i l i ty  fo r  th e  p u rp o se s  of p ro v id in g  fre e  a d vo ca cy  a s s is ta n c e  u n d e r 
+M .G .L .-  c .  19A , s .  29 a f te r  th e  Com m unity G ro u p  O ffe r in g  F re e  
+A d vo cacy  A s s is ta n c e  has been id e n tif ie d  b y  th e  D ep artm en t. T h is  sh a ll 
+not a ffe c t  a n y  r ig h t  of A c c e ss  to a F a c il ity  p ro v id e d  to su ch  a G ro u p  b y  
+o th e r law s o r re g u la t io n s .
+«
+(2 )  A p p lica tio n  F o r  Id e n t if ic a t io n . Com m unity G ro u p s O ffe r in g  F re e  
+A d vo cacy  A s s is ta n c e  sh a ll a p p ly  fo r  id e n tif ic a tio n  ’as fo llo w s :
+(a )  Subm it a w r it te n  re q u e st fo r  id e n tif ic a tio n  to th e  D ep artm en t, on 
+a form  p ro v id e d  by th e  D ep artm en t, u n d e r M .G .L .  c . 19A , s .  29 as a 
+Com m unity G roup  O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e  to R e s id e n ts  of 
+Long Te rm  C a re  F a c i l i t ie s ;
+(b )  P ro v id e  in sa id  re q u e st fa c ts  s u f f ic ie n t  to  dem onstrate  the 
+fo llo w in g :
+1. T h a t  it  m eets th e  d e fin it io n  fo r  Com m unity G ro u p s O ffe r in g  
+F re e  A d vo c a cy  A s s is ta n c e  in 651 CMR 6 .0 2 .
+2 . T h a t  it  sh a ll p ro v id e  ad equ ate  su p e rv is io n  to its
+re p re se n ta t iv e s  and asso c ia te s  c e r t if ie d  to v is i t  Long T e rm  C a re  
+F a c il it ie s .
+3 . T h a t  it  ag re e s  th a t  p r io r  to C e r t if ic a t io n  of it s  re p re se n ta t iv e s  
+fo r  A cc e ss  into  a n y  Long Te rm  C a re  F a c i l i ty  th a t th e y  sh a ll 
+s a t is fa c to r i ly  com plete a t ra in in g  program  p ro v id e d  th ro u g h  the 
+D ep artm ent.
+4 . Th 'at It  ag re es to cooperate  w ith  th e  Local Ombudsman 
+Program s and A re a  A g en c ie s on A g in g  located w ith in  th e  
+g e o g rap h ic  a rea  se rv e d  b y  i t .
+5 . T h a t  it  ag re e s  to fo rw a rd  a re p o rt to th e  D ep artm ent se tt in g  
+fo rth  its  a c t iv it ie s  u n d e r M .G .L  c .  19A , s .  29 d u r in g  th e  y e a r  on 
+a fo rm at and a t a tim e to be de term ined  b y  th e  D ep artm en t. Su ch  a 
+re p o rt sh a ll p ro te c t th e  c o n f id e n t ia lity  of R e s id e n ts  and 
+C o m p la in an ts . I t  sh a ll be used b y  th e  D ep artm ent to meet its  
+re p o rt in g  req u irem en ts  u n d e r M .G .L .  c . 19A , s s .  3 3 (b ) ,  ( e ) ,  and
+6 . T h a t  it  ag re es th a t  its  p u rp o se  in g a in in g  access to Long Te rm  
+C a re  F a c il it ie s  is to o n ly  pe rfo rm  th e  fu n c tio n s  se t fo rth  in M .G .L .
+c . 19A , s . 29 w ith o u t Com m ercial P u rp o se  o r  A f fe c t  o r  ch a rg e  fo r  
+its  s e rv ic e s .
+17
+'  49
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 2 : continued
+(3 )  Method and D u ra tio n  of Id e n t if ic a t io n . T h e  D ep artm ent sh a ll 
+id e n t ify  a Com m unity G roup  O ffe r in g  F re e  A d vo cacy  A s s is ta n c e  fo r 
+A cce ss  to F a c ilit ie s  p u rs u a n t to M .G .L .  c . 19A , s . 29 b y  fo rw a rd in g  
+w ritte n  n o tifica tio n  to su ch  G ro u p . Id e n t if ic a t io n  of su ch  G ro u p  sh a ll 
+co n tin ue  su b je c t to the te rm inatio n  p ro v is io n s  in 651 CMR 6 .1 2 (4 ) .
+(4 ) T e rm in a tio n  of Id e n tif ica t io n  of Com m unity G ro u p s O ffe r in g  F ree  
+A d vo ca cy  A s s is ta n c e .
+(a )  Te rm in a tio n  fo r  C o n v e n ie n ce . A Com m unity G ro u p  O ffe r in g  
+F re e  A d vo cacy  A s s is ta n c e  may te rm in a te  its  id e n tif ica tio n  fo r  A cce ss  
+upon p ro v is io n  of w ritte n  no tice  to th e  D ep artm ent s ta t in g  the 
+e ffe c t iv e  date  of sa id  te rm in a t io n , b u t not le ss  than  n in e ty  (9 0 ) 
+ca le n d a r d a ys  p r io r  to su ch  te rm in a tio n .
+(b )  Te rm in a tio n  fo r  C a u s e .
+1. In the eve n t th a t th e  Com m unity G ro u p  O ffe r in g  F re e  
+A d vo cacy  A s s is ta n c e  fa i ls  to com ply w ith  th e  term s of its  
+id e n t if ic a t io n , in whole o r in p a r t , '  th e  D ep artm ent m ay , a f te r  
+sp e c ify in g  an y  a lleg ed  b re a c h , d e fa u lt , o r  non-com pliance in 
+w r it in g  to th e  G ro u p  and a fte r  a llow ing  a reaso nab le  tim e , b u t not 
+le ss  than  f if te e n  (1 5 ) ca le n d a r d a y s  fo r  c o rre c tio n  th e re o f , 
+te rm in a te  . th e  id e n tif ic a tio n  b y  se n d in g  w r itte n  n o tice  of 
+te rm inatio n  w h ich  sp e c if ie s  th e  reaso n s fo r  te rm inatio n  to the 
+G roup  at lea s t f ifte e n  (1 5 ) c a le n d a r  d a ys  p r io r  to th e  e ffe c t iv e  
+date  of te rm in a t io n . T h e  D ep artm ent sh a ll a lso  fo rw a rd  su ch  a 
+w r it te n  no tice  of te rm in a tio n  to  th e  a p p ro p ria te  A re a  A g e n cy  on 
+A g in g  w ith in  th e  above m entioned time p e rio d .
+2 . I f  th e  D ep artm ent d e te rm in es th a t an y  non-com pliance w ith  the 
+te rm s of th e  id e n tif ica tio n  on th e  p a rt  of th e  Com m unity G roup  
+O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e  en d an g ers  l i f e , h e a lth ,*  and 
+sa fe ty  o f re c ip ie n ts  o r  a p p lica n ts  fo r  s e rv ic e s  u n d e r th e
+• id e n tif ic a tio n  it  sh a ll te rm in a te  th e  id e n tif ica tio n  b y  o ra lly
+n o t ify in g  th e  Com m unity G ro u p  O ffe r in g  F re e  A d vo cacy  A s s is ta n c e  
+of su ch  te rm inatio n  and th e  reaso ns th e re fo re . T h e  D epartm ent 
+sh a ll mail w r it te n  n o t if ic a t io n , re tu rn  re c e ip t re q u e ste d , se tt in g  
+fo rth  th e  reasons fo r  te rm inatio n  w ith in  seven  (7 ) ca le n d a r d a ys  
+fo llow ing  the o ra l n o t if ic a t io n . Te rm in a tio n  p u rs u a n t to th is  
+su b se ctio n  sh a ll ta k e  e ffe c t upon th e  o ra l n o t if ic a t io n .
+6 .1 3 : C e r t if ic a t io n  of R e p re s e n ta t iv e s  of Com m unity G ro u p s O ffe r in g  F re e  
+A d vo ca cy  A s s is ta n c e
+(1 ) R e p re s e n ta t iv e s  of Com m unity G ro u p  O ffe r in g  F re e  A d vo cacy  
+A s s is t a n c e .
+(a )  G e n e ra l ly . A person  em ployed b y  o r  a sso c ia ted  w ith  a 
+Com m unity G ro u p  O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e  sh a ll be 
+perm itted  A cc e ss  to  a Long T e rm  C a re  F a c i l i t y  u n d e r M .G .L .  c .  19A , 
+s .  29 a f te r  ( s )h e  has been C e r t if ie d  b y  th e  D ep artm en t.
+(2 )  C e r t if ic a t io n  R e q u ire m e n ts . T o  re c e iv e  C e r t if ic a t io n  a 
+re p re se n ta t iv e  of a Com m unity G ro u p  O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e  
+s h a ll :
+(a )  Be em ployed b y  o r asso c ia te d  w ith  an id e n tif ie d  Com m unity 
+G ro u p  O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e ;
+(b )  Be a re sp o n s ib le  pe rso n  o f a t le a s t e ig hteen  y e a rs  of ag e ;
+( c )  S a t is fa c to r i ly  com plete a T ra in in g  P rogram  a u th o rize d  b y  the 
+D ep artm ent as se t fo rth  in 651 CM R 6 .1 9 (8 ) .
+(d )  A g re e  to  com ply w ith  a ll s ta tu te s , re g u la t io n s , and D epartm enta l 
+p o lic ie s g o v e rn in g  re p re se n ta t iv e s  o f Com m unity G ro u p s O ffe r in g  F re e  
+A d vo ca cy  A s s is ta n c e .
+(3 ) D e c e rt if ic a t io n  R e q u ire m e n ts . T h e  C e r t if ic a t io n  of a re p re se n ta t iv e  
+of a Com m unity G ro u p  O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e  sh a ll co n tin ue  
+u n t i l :
+18
+50
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 3 : continued
+(a ) T e rm in a tio n  b y  th e  D ep artm ent of th e  id e n tif ica tio n  fo r  A cc e ss  of 
+the Com m unity G ro u p  O ffe r in g  F re e  A d vo ca cy  A s s is ta n c e  fo r  w h ich  
+( s )h e  is a r e p re s e n ta t iv e ; o r
+(b )  (S )h e  is  no lo n g e r s e rv in g  as a re p re se n ta t iv e  of an id e n tif ie d  
+Com m unity G ro u p  O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e ; o r
+(c )  (S )h e  has re ce ive d  a notice  of d e ce rt if ic a t io n  from  the 
+D epartm ent c it in g  a m ateria l fa i lu re  to com ply w ith  one o r more of the 
+C e r t if ic a t io n  re q u ire m e n ts  sta ted  in 651 CM R 6 .1 3 (2 ) .
+6 .1 4 ; A cc e ss  T o  Long T e rm  C a re  F a c ilit ie s  b y  Com m unity G ro u p s O ffe r in g  Legal 
+S e rv ic e s  and Com m unity G ro u p s O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e
+(1 ) An appo inted  re p re se n ta t iv e  of an id e n tif ie d  Com m unity G roup  
+O ffe r in g  F re e  Leg a l S e rv ic e s  o r  a C e r t if ie d  re p re se n ta t iv e  of a 
+Com m unity G ro u p  O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e  s h a ll :
+(a )  Be p e rm itted  A c c e ss  at reaso nab le  h o u rs , in c lu d in g  at least the 
+h o u rs of ten o 'c lo ck  ante  m erid ian  to 'e ight o’c lo ck  p o st m e rid ia n , 
+in c lu s iv e , each d a y , to an y  co n se n tin g  in d iv id u a l R e s id e n t of a n y  
+Long T e rm  C a re  F a c i l i t y ,  p ro v id e d :
+1. T h a t  th e re  is  no Com m ercial P u rp o se  o r  A f fe c t  to  su ch  A c c e s s ;
+■ ■ . . . . . . .  a n d . . ... ... . . . . .  . . . . .
+2 . I f  th e  p u rp o se  o f su ch  A cc e ss  is  to do a n y  of th e  fo llo w in g :
+a . V i s i t ,  ta lk  w ith  and m ake p e rso n a l, so c ia l, and legal 
+s e rv ic e s  a v a ila b le  to a ll R e s id e n ts ;
+b . In fo rm  R e s id e n ts  o f th e ir  r ig h ts  and en titlem en ts and th e ir
+co rre sp o n d e n t o b lig a tio n s u n d e r fe d e ra l and sta te  la w s , b y  
+m eans o f ed ucationa l m a te ria ls  and d iscu ss io n  in g ro u p s and 
+w ith  in d iv id u a l R e s id e n ts ; .
+c . A s s is t  R e s id e n ts  in a s s e r t in g  th e ir  legal r ig h ts - re g a rd in g  
+claim s fo r  p u b lic  a s s is ta n c e , m edical a s s is ta n c e , and soc ia l 
+s e c u r it y  b e n e f its , o r  a s s is t  R e s id e n ts  in action  a g a in s t ag encies 
+re sp o n s ib le  fo r  su ch  p ro g ra m s , as w ell as In o th e r m atte rs  in 
+w h ich  R e s id e n ts  a re  a g g rie ve d  and may in c lu d e  a d v is in g  
+l it ig a t io n ; o r
+d . Eng ag e  in o th e r m ethods of a s s is t in g , a d v is in g , and 
+re p re se n tin g  R e s id e n ts  so as to e x te n d  to them fu ll en joym ent 
+of th e ir  r ig h t s .
+(b )  Com ply w ith  th e  p ro ce d u re s  sta ted  below when se ek in g  A cc e ss  to 
+a R e s id e n t of a F a c i l i t y  p u rs u a n t  to M .G .L .  c .  19A , s .  29 .
+1. Su ch  a re p re se n ta t iv e  may m ake so lic ite d  o r u n so lic ite d  v is i t s  
+to a co n se n tin g  R e s id e n t o f a F a c i l i t y  in acco rd an ce  w ith  the 
+ap p lica b le  req u irem en ts  o f M .G .L .  c .  19A , s .  29 and 651 CMR 
+6 .1 4 .
+2 . When e n te r in g  a Long T e rm  C a re  F a c i l i t y , su ch  a 
+re p re se n ta t iv e  sh a ll n o t ify  F a c i l i ty  s t a f f  o f h is /h e r  p re se n ce  and 
+p ro d u ce  id e n tif ic a tio n  upon re q u e st b y  th e  s ta f f  of th e  F a c i l i t y .
+3 . Sufch re p re s e n ta t iv e  sh a ll be allowed to v is i t  common a re a s  of 
+the F a c i l i t y  and th e  doo rw ay th re sh o ld s  o f th e  ro o m (s) o f a 
+R e s id e n t (s )  w ith o u t e sc o rt b y  p e rso n n e l of th e  F a c i l i t y . P r io r  to 
+e n te r in g  th e  room o f a R e s id e n t (s )  th e  re p re se n ta t iv e  sh a ll knock  
+on th e  door o r  door fra m e , id e n t ify  h im se lf/h e rse lf  and e xp la in  the 
+p u rp o se  of th e  v i s i t .  T h e  re p re s e n ta t iv e  sh a ll be allowed to e n te r 
+into  th e  ro o m (s) o f a R e s id e n t (s )  who has g ive n  co nsen t o r a l ly , in 
+w r it in g , o r  b y  a s ig n  of a ffirm a tio n  b y  th e  R e s id e n t . Such  e n t ry  
+sh a ll be w ith o u t e sco rt b y  F a c i l i ty  p e rso n n e l. T h e  r ig h ts  of o th e r 
+R e s id e n ts  p re se n t in th e  room sh a ll be re sp e c te d . T h e  
+re p re se n ta t iv e  sh a ll leave  th e  ro o m (s) o f a R e s id e n t (s )  I f :
+a . T h e  R e s id e n t o r h is / h e r  Legal R e p re se n ta tiv e  s ta te s  o r 
+in d ic a te s  th a t ( s )h e  does not w ish  to t a lk ;  o r
+b . T h e  R e s id e n t o r  h is / h e r  Legal R e p re s e n ta t iv e  re q u e sts  th a t 
+( s )h e  would lik e  to be v is ite d  a t an o th e r tim e.
+19
+’  51
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 4 : continued
+4 . T h e  re p re se n ta t iv e  s h a l l , a t a ll tim es , re sp e c t the 
+c o n f id e n t ia lity  of all su ch  com m unications and sh a ll not su b je c t the 
+R es id en t to p h o to g ra p h in g , f i lm in g , v id e o ta p in g , o r aud io tap ing  
+w itho u t th e  w r it te n  p erm ission  o f th e  R e s id e n t o r h is  Legal 
+R e p re s e n ta t iv e .
+(2 )  A Com m unity G ro u p  O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e  is  s t ro n g ly  
+encourag ed  to cooperate  w ith  th e  Local Ombudsman Program  in the 
+re c e ip t , in v e s t ig a t io n , and re so lu tio n  of C om p la ints and Problem s 
+re g a rd in g  R e s id e n ts  w h e re  re p re se n ta t iv e s  of both ty p e s  of G ro u p s have 
+been C e r t if ie d  fo r  A cc e ss  and a re  v is it in g  th e  same f a c i l i t y ( ie s ) ; 
+p ro v id e d  th a t C om p la in ts o f R e s id e n t ab u se  u n d e r M .G .L .  c . I l l ,  
+s s .  72F - 72L sh a ll be re fe r re d  to th e  D ep artm ent o f P u b lic  H ealth  in the 
+a p p ro p ria te  m an n er.
+6 .1 5 : Com plaint and Problem  R eso lu tion  P ro ce d u re s  fo r  the S ta tew id e  Long 
+Te rm  C a re  Ombudsman Program
+(1 )  G e n e ra l ly . T h e  goal of th e  S ta te w id e  Long T e rm  C a re  Ombudsman 
+Program  is to m ainta in  o r im prove th e  q u a lity  of life  of R e s id e n ts  b y  the 
+re c e ip t , in v e s t ig a tio n  and reso lu tio n  of a C o m p la in t(s ) and P ro b le m (s ) 
+re g a rd in g  F a c i l i t ie s . T h e  S ta te  Long T e rm  C a re  Ombudsman o r  h is /h e r  
+D esignee  may in it ia te  h is / h e r  own in v e s t ig a tio n  of an y  Long T e rm  C a re  
+F a c i l i ty  in d ep en d en t of th e  re c e ip t of a sp e c if ic  Com p laint o r  Prob lem .
+(2 ) R ece ip t of a C o m p la in t(s ) and P ro b le m (s ) . A re p re se n ta t iv e  of the 
+S ta tew id e  Long Te rm  C a re  Ombudsman P ro g ram , in c lu d in g  th e  S ta te  Long
+. T e rm  C a re  O m budsm an , h is / h e r  D esignees and Local Ombudsmen sh a ll 
+re c e iv e  C om p la ints and Problem s o r may f i le  a Com p laint re g a rd in g  A c ts , 
+p ra c t ic e s , o r  om issions th a t  e ith e r  c o n s t itu te  v io la t io n s  of ap p lica b le  
+s ta tu te s  o r re g u la t io n s , o r  th a t may have  an a d v e rse  e ffe c t upon th e  
+h e a lth , s a fe ty , w e lfa re , o r q u a lity  of life  o f R e s id e n ts  of su ch  Long Te rm  
+C a re  F a c i l i t ie s . T h e  fo llow ing  p ro ce d u re s  sh a ll g o ve rn  the in ta k e  of 
+C o m p la in ts :
+(a )  T h e  D ep artm ent sh a ll have  the c a p a c ity  to  re c e iv e  C om p la ints 
+and Problem s d u rin g  re g u la r  b u s in e ss  h o u rs , Monday th ro u g h  F r id a y , 
+e xc lu d in g  sta te  h o lid a y s . Each  Local Ombudsman Program  sh a ll have  
+th e  ca p a c ity  to re c e iv e  C om p la in ts and  Prob lem s d u rin g  th e  re g u la r  
+b u s in e s s  h o u rs of sa id  p ro g ram , in c lu d in g  at lea s t M onday th ro u g h  
+F r id a y , e xc lu d in g  h o lid ays  d e sig n ate d  b y  th e  Bo ard  of D ire c to rs  of 
+th e  sp o n so rin g  ag en cy  of su ch  p ro g ram .
+(b )  A ll C om p la in ts and Problem s deve loped  o r re ce ive d  b y  the 
+D ep artm ent sh a ll be reco rd ed  and become p a rt  of a case  f i le ,  and sh a ll 
+in c lu d e , b u t not be lim ited to , in fo rm ation  se t fo rth  b y  th e  
+D ep artm ent.
+( c )  A ll C om p la ints and Problem s re ce ive d  b y  a Local Ombudsman 
+Program  sh a ll be t ra n s c r ib e d  onto fo rm s p ro v id e d  b y  th e  D ep artm en t, 
+and sh a ll in c lu d e , b u t not be lim ited to , th e  in fo rm ation  re q u ire d  b y  
+th e  D ep artm ent and sh a ll become p a r t  o f th e  case  f i le .
+(d )  Upon re c e ip t o f a C o m p la in t, a re p re se n ta t iv e  o f th e  S ta te w id e  
+Long T e rm  C a re  Ombudsman Program  s h a ll :
+1 . In fo rm  th e  R e s id e n t an d /o r C om p la inant ( i f  not th e  a ffec ted  
+R e s id e n t) th a t h is / h e r  id e n t ity  sh a ll not be d isc lo sed  u n le ss  such  
+C om pla inant o r R e s id e n t , o r  a Legal R e p re s e n ta t iv e  of e ith e r , 
+co n se n ts in w r it in g  to su ch  d is c lo s u re  and sp e c if ie s  to whom th e ir  
+id e n t ity  may be d is c lo se d .
+Su ch  d is c lo s u re  sh a ll be made w ith o u t th e  C om p la inant o r 
+R e s id e n t 's  co n se n t i f  o rd e red  b y  a c o u rt  of com petent ju r is d ic t io n  
+o r when d is c lo s u re  is  m andated b y  s ta tu te . (S u c h  as ca se s  of 
+a b u se , m istreatm ent o r n eg lect p u rs u a n t to M .G .L .  c .  111, 
+s s .  72F - 7 2 L ) .
+20
+52
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 ,1 5 : continued
+2 . I f  a C om p la inant is  a R e s id e n t , and th e  C om pla int in v o lv e s  the 
+h e a lth , s a fe ty , w e lfa re , r ig h t s , o r  q u a lity  of life  o f the 
+C o m p la in an t, re q u e st co n se n t o ra lly  from  the C om p la inant o r 
+h is / h e r  Leg a l R e p re se n ta tiv e  to in v e s t ig a te  and attem pt to re so lve  
+the C om plaint on h is / h e r  b e h a lf ;
+3 . I f  the C om pla inant is  not th e  a ffe c te d  R e s id e n t , and the 
+Com plaint in v o lv e s  th e  h e a lth , s a fe ty , w e lfa re , r ig h ts  o r q u a lity  of 
+life  of a p a r t ic u la r  R e s id e n t , re q u e st co n se n t o ra lly  from  the 
+C o m p la in an t, and th e  p a r t ic u la r  R e s id e n t o r h is / h e r  Legal 
+R e p re s e n ta t iv e , to th e  e x te n t p ra c t ic a b le , to in v e s t ig a te  and 
+attem pt to re so lv e  th e  Com plaint on th e  R e s id e n t 's  b e h a lf ;
+4 . R ev iew  th e  C om pla int and c o n su lt  w ith  th e  C om p la inant 
+re g a rd in g  p o ss ib le  m ethods of re so lu t io n ;
+5 . I f  su ch  co n se n t to p roceed  is not o b ta in ed , th e  R e s id e n t , o r 
+C o m p la in an t, if  not th e  a ffe c te d  R e s id e n t , sh a ll be p ro v id e d  w ith  
+in fo rm ation  a n d /o r  re fe r ra l so u rc e s  a p p ro p ria te  to enab le  them to 
+ad voca te  on t h e ir  own b e h a lf ;
+6 . T h e  Local Ombudsman sh a ll a ttem pt to v e r i f y  th e  fa c ts  
+in vo lve d  in th e  C om plaint b y  in v e s t ig a tio n  and co n ta ct in g  those 
+who may a lso  be a ffe c te d  b y  th e  C om pla int o r  in vo lve d  in Its 
+re so lu t io n ;
+7 . I f  th e  C om pla int is  found to be not ju s t i f ie d , th e  Local 
+Ombudsman sh a ll in form  th e  R e s id e n t o r C om p la inant of th is  fa c t  as 
+soon as p o ss ib le  a f te r  m aking su ch  a d e te rm in a tio n ;
+8 . A n y  Local Ombudsman may o b se rv e  A c t s , p ra c t ic e s  o r 
+om issions re g a rd in g  a Long T e rm  C a re  F a c i l i ty  w h ich  g e n e ra lly  may 
+a ffe c t  the h e a lth , s a fe ty , w e lfa re , r ig h ts  o r q u a lity  of life  o f a ll o r 
+a su b s ta n t ia l num ber of the R e s id e n ts  in th e  F a c i l i t y . I f  in th e  
+d is c re t io n  of th e  Local O m budsm an , su ch  o b se rv a tio n s  c o n s t itu te  a 
+Com p laint s itu a tio n  ( s )h e  may in v e s t ig a te  and attem pt to re so lve  
+th ese  C om pla ints w ith o u t th e  co n se n t of an in d iv id u a l R e s id e n t .
+(e )  Upon re c e ip t of a Prob lem , a re p re se n ta t iv e  of th e  S ta te w id e  
+Long Te rm  C a re  Ombudsman s h a ll :
+1 . In fo rm  th e  R e s id e n t an d /o r C om p la inant ra is in g  th e  Problem  ( i f  
+not th e  a ffe c te d  R e s id e n t) th a t h is / h e r  id e n t ity  sh a ll not be 
+d isc lo sed  u n le ss  su ch  R e s id e n t a n d /o r4 C om p la inant o ra lly  co n se n ts 
+to su ch  d is c lo s u re  and sp e c if ie s  to whom th e ir  id e n t ity  may be 
+d is c lo s e d , o r  a c o u rt  o rd e rs  su ch  d is c lo s u re .
+2 . R eso lu tion  of a ju s t if ie d  Problem  sh a ll be c a r r ie d  out b y  
+com pliance w ith  th e  p ro ce d u re s  se t fo rth  in 651 CMR 6 .1 5 (3 )  (a )  
+fo r  C om p la int re so lu t io n , and i f  n e c e s s a ry , b y  com pliance w ith  
+p ro ce d u re s  se t fo r th  in 651 CMR 6 .1 5 ( 3 ) ( b ) 1 ,  2 , and 5 .
+(3 )  R eso lu tion  of a J u s t if ie d  C o m p la in t.
+(a )  B y  a Local Ombudsman P ro g ram .
+1. R eso lu tion  E ffe c te d  b y  Local O m budsm an. If  a Local O m buds­
+man has Reasonab le  C au se  to B e lie v e  th a t a C om p la int o r  Problem  
+is ju s t i f ie d , and has obta ined  p e rm issio n  to  ac t as d e sc rib e d  in 
+651 CM R 6 .1 5 ( 2 ) (d )  o r  (e )  ( s )h e  sh a ll d is c u s s  th e  C om p la in t o r  
+Problem  w ith  th e  in d iv id u a l named b y  th e  F a c i l i t y  as th e  co n tact 
+p e rs o n . I f  th e  C om pla int o r  Problem  is re so lve d  w ith o u t fu r th e r  
+a c t io n , th e  Local Ombudsman sh a ll n o t ify  th e  R e s id e n t and th e  
+C om p la inant ( i f  not th e  a ffe c te d  R e s id e n t ) as soon as p o ss ib le  a f te r  
+re so lu tio n  o f th e  Com plaint o r  Prob lem .
+2 . R e fe r ra l to Local Ombudsman Program  D ire c to r  o r Legal 
+In te rv e n t io n  R e q u ire d .
+a . I f  a Local Ombudsman has R easonab le  C au se  to B e lie v e  th a t  
+a C om p la int o r  Problem  is ju s t if ie d  and ( s )h e  is  unab le  to 
+re so lve  th e  C om pla int o r  Prob lem , o r  if  A c c e ss  to th e  m edical 
+re c o rd s  of th e  R e s id e n t is  re q u ire d  in th e  in ve s t ig a tio n  of th e  
+C om p la in t o r  Prob lem , a Local Om budsm an sh a ll in form  h is / h e r  
+Local Ombudsman Program  D ire c to r  as soon as p o ss ib le  a f te r  
+m aking su ch  a d e te rm in a tio n . Su ch  D ire c to r  sh a ll w o rk  w ith
+21
+O kj
+651 CM R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 5 : continued
+th e  Local Ombudsman in th e  In v e st ig a t io n  and reso lu tio n  of th e  
+C om plaint o r Prob lem .
+b . Upon reso lu tio n  of su ch  a case  re q u ir in g  Local Ombudsman
+Program  D ire c to r  in vo lve m e n t, th e  Local Ombudsman Program  
+D ire c to r  sh a ll in form  th e  R e s id e n t o r th e ir  Legal
+R e p re s e n ta t iv e , and th e  C om p la inant ( i f  not th e  a ffected  
+R e s id e n t) of su ch  fa c ts  as soon as p o ss ib le  a f te r  re so lv in g  the 
+Com plaint o r Prob lem .
+c . I f  a f te r  in v e s t ig a t in g  the C om pla int o r Prob lem , a Local 
+Ombudsman b e lie ve s  th a t reso lu tio n  of th e  C om pla int o r Problem  
+may re q u ire  legal in te rv e n tio n  o r  re p re se n ta tio n  on b e h a lf of a 
+R e s id e n t ( s ) , ( s )h e  sh a ll in fo rm  h is / h e r  Local Ombudsman 
+Program  D ire c to r  of such  fa c t  as soon as p o ss ib le  a f te r  m aking
+' - su ch  d e te rm in a tio n . T h e  Lo ca l Ombudsman Program  D ire c to r
+sh a ll d ir e c t ly , o r  th ro u g h  th e  Local O m budsm an, attem pt to 
+obta in  th e  w r itte n  perm ission  of th e  R e s id e n t , o r th e ir  Legal 
+R e p re se n ta tiv e  p r io r  to re fe r r in g  th e  m atter to th e  R e s id e n t 's  
+A tto rn e y  ( i f  k n o w n ), o r  to a Com m unity G ro u p  O ffe r in g  Legal 
+S e rv ic e s .
+d . Upon r e fe r ra l  o f a legal problem  to th e  R e s id e n t 's  A tto rn e y
+. o r  a Com m unity G roup  O ffe r in g  Legal S e rv ic e s , th e  D ire c to r
+sh a ll re q u e st form al n o tifica tio n  from  th e  A tto rn e y  th a t a 
+reso lu tio n  has been e ffe c te d .
+e . I f  su ch  Com plaint o r  Problem  is re fe r re d  to  th e  R e s id e n t 's
+- ' - A tto rn e y  ( i f  k n o w n ), o r  to  a Com m unity G ro u p  O ffe r in g  Legal
+S e rv ic e s  and th e  C om plaint o r  Problem  is not re so lva b le  th ro u g h  
+th e se  m eans, th e  Local Ombudsman Program  sh a ll In form  the 
+R e s id e n t o r th e ir  Legal R e p re s e n ta t iv e , th e  C om pla inant ( i f  not 
+th e  a ffec ted  R e s id e n t ) and the O ff ic e  o f th e  S ta te  Long Te rm  
+C a re  Ombudsman of su ch  fa c ts  as soon as p o ss ib le .
+(b )  I f  No R eso lu tion  o f Com plaint o r  Problem  B y  A b ove  M ethods.
+1. R e fe r ra l to Local R e s o u rc e s . I f  a Local Ombudsman Program  
+is unab le  to re so lve  a Com plaint o r  Problem  d ire c t ly  o r  if  it is 
+in a p p ro p ria te  to re fe r  the case  fo r  legal in te rv e n tio n  as se t fo rth  
+In 651 CMR 6 .1 5 (3 ) ( a )2 ,  it  sh a ll n e x t attem pt to re so lve  the 
+Com plaint o r  Problem  w ith  the p erm ission  of th e  R e s id e n t , o r 
+h is / h e r  Legal R e p re s e n ta t iv e , w h e re  p ra c t ic a b le , b y  co n ta ctin g  
+local re so u rce s  a p p ro p ria te  in re so lv in g  th e  Com plaint o r  Prob lem . 
+Upon reso lu tio n  of such  a Com p laint o r  Prob lem , th e  Local 
+Ombudsman sh a ll in form  th e  R e s id e n t o r th e ir  Legal 
+R e p re s e n ta t iv e , th e  C om pla inant ( i f  not th e  a ffe c te d  R e s id e n t) and 
+th e  S ta te  Long T e rm  C a re  Ombudsman of su ch  fa c ts  as soon as 
+p o ss ib le .
+2 . R e fe r ra l to S ta tew id e  Long T e rm  C a re  Ombudsman P ro g ram .
+I f  a Local Ombudsman Program  is u n a b le , a f te r  in v e s t ig a t io n , to 
+re so lve  a Com plaint o r  Problem  d ir e c t ly ,  o r ,  in th e  opinion of the 
+Local Ombudsman Program  D ire c to r  if  it  is in a p p ro p ria te  to re fe r  
+th e  case  fo r  reso lu tio n  as se t fo rth  a b o ve , sa id  P rogram  sh a ll re fe r  
+th e  case  to th e  O ff ic e  o f th e  S ta te  Long T e rm  C a re  O m budsm an. 
+Su ch  O ff ic e  sh a ll w o rk  w ith  th e  Local Ombudsman Program  in a 
+tim e ly  m anner in the In v e st ig a tio n  and re so lu tio n  o f th e  Com plaint 
+of Prob lem . I f  th e  S ta te  Long T e rm  C a re  Ombudsman o r  h is /h e r  
+D es ig n e e , fo llow ing  in v e s t ig a t io n , d e te rm in es th a t a n y  A c t o f an y  
+Long Te rm  C a re  F a c i l i ty  may a d v e rs e ly  a ffe c t  th e  h e a lth , s a fe ty , 
+w e lfa re  o r r ig h ts  of an y  R e s id e n t of th e  F a c i l i t y , ( s )h e  sh a ll make 
+recom m endations fo r  th e  e lim ination o r c o rre c tio n  of su ch  A c t to 
+th e  A d m in is tra t io n  o f th e  F a c i l i ty  in v o lv e d . C e r ta in  C om p la ints se t 
+fo rth  in 651 CMR 6 .1 6  o th e r than  R e s id e n t a b u se , m is tre a tm e n t, o r 
+n eg lect u n d e r M .G .L .  c . I l l ,  s s .  72F - 7 2 L , w h ich  re q u ire  
+in ve s t ig a tio n  and th e  ta k in g  of a p p ro p ria te  action  b y  th e  S ta te  
+Long T e rm  C a re  O m budsm an, and In v o lv e  a re p o rt to an o th e r S ta te  
+o r Fe d e ra l ag ency  o r to th e  O ff ic e  of th e  A tto rn e y  G e n e ra l, sh a ll
+22
+54
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 5 : continued
+re q u ire  n o tifica t io n  to and a ffo rd  th e  r ig h t  to resp ond  b y  the 
+In v o lv e d  F a c il ity  p u rs u a n t to 651 CMR 6 .1 6 . Upon th e  reso lu tio n  
+of su ch  a C o m p la in t, the Local Ombudsman Program  sh a ll in form  
+th e  R e s id e n t o r th e ir  Legal R e p re s e n ta t iv e , and th e  C om pla inant 
+( i f  not the a ffec ted  R e s id e n t) of such  fa c ts  as soon as p o ss ib le .
+3 , R e fe r ra l to G o vernm ent and O th e r A p p ro p r ia te  A g e n c ie s . If  
+a Local Ombudsman Program  is u n a b le , a f te r  in v e s t ig a t io n , to 
+re so lve  a Com p laint in the m anner se t fo rth  ab o ve , sa id  Program  
+sh a ll re fe r  th e  Com plaint to th e  O ff ic e  of the S ta te  Long T e rm  C a re  
+Ombudsman w h ich  m ay , in its  d is c re t io n , re fe r  it  to th e  p ro p e r 
+g o vern m en t o r o th e r ap p ro p ria te  ag ency  fo r  in v e s t ig a tio n  and 
+re so lu t io n . A Local Ombudsman Program  sh a ll im m ediate ly r e fe r  a 
+C o m p la in t(s ) re g a rd in g  p o ss ib le  se rio u s  v io la t io n s  of m edical c a re , 
+n u rs in g  c a re , trea tm en t r u le s , o r  v io la t io n s  o f f i r e  sa fe ty  
+re g u la tio n s  to th e  S ta te  Long Te rm  C a re  O m budsm an , who sh a ll 
+im m ediate ly re p o rt it  to th e  D ep artm ent of P u b lic  H ealth  fo r  
+in v e s t ig a tio n  and re so lu t io n . In  a d d it io n , if  th e  Long T e rm  C a re  
+Ombudsman o r h is / h e r  D e s ig n e e (s ) d e term in e  th a t an A c t  o f an y  
+Long T e rm  C a re  F a c i l i t y  m ay co n st itu te  a v io la tio n  o f an y  
+a p p lica b le  Fe d e ra l o r  S ta te  s ta tu te  o r re g u la t io n , th e  S ta te  Long 
+T e rm  C a re  Ombudsman sh a ll re p o rt su ch  f in d in g s  and co n c lu s io n s  
+to th e  re g u la to ry  ag en cy  o r  ag en c ies h av in g  ju r is d ic t io n  to e n fo rce  
+sa id  s ta tu te  o r reg u la tio n  o r th e  O ff ic e  of th e  A tto rn e y  G e n e ra l. 
+C e r ta in  Com p laints se t fo rth  in 651 CMR 6 .1 6  o th e r than  R e s id e n t
+. . .a b u s e , m istreatm ent o r n e g le c t u n d e r M .G .L .  c .  111, s s .  72F - 
+7 2 L , w h ich  re q u ire  in v e s t ig a tio n  and ap p ro p ria te  action  b y  th e  
+S ta te  Long T e rm  C a re  O m budsm an , and in v o lv e  a re p o rt to an o th e r 
+S ta te  and Fe d e ra l ag ency  o r to th e  O ff ic e  of the A t to rn e y  G e n e ra l, 
+sh a ll re q u ire  no tifica tio n  to and a ffo rd  th e  r ig h t  to resp o nd  b y *th e  
+in vo lve d  F a c i l i t y  p u rs u a n t  to 651 CM R 6 .1 6 . Upon th e  reso lu tio n  
+o f su ch  a C o m p la in t, th e  Local Ombudsman Program  sh a ll in form  
+th e  R e s id e n t o r th e ir  Legal R e p re s e n ta t iv e , and th e  C om p la inant 
+( i f  not th e  a ffe c te d  R e s id e n t) of su ch  fa c ts  as soon as p o ss ib le .
+4 . R eso lu tion  of C om p la in ts of A b u se , M istrea tm ent o r N e g le c t.
+I f  an y  re p re se n ta t iv e  of th e  S ta te w id e  Long Te rm  C a re  Ombudsman 
+Program  has Reasonab le  C au se  to B e lie v e  th a t a R e s id e n t is 
+s u ffe r in g  from ab u se , m istreatm ent o r n eg lect as se t fo rth  in 
+M .G .L .  c . 111, s s .  72F - 7 2 L , ( s )h e  sh a ll com ply w ith  the 
+fo llo w ing  p ro ce d u re s  and sh a ll not com ply w ith  th e  Com plaint 
+reso lu tio n  p ro ce d u re s  se t fo r th  in 651 CM R 6 .1 5 (2 ) ,  ( 3 ) ,  and
+6 .1 6 .
+a . I f  R ep o rted  B y  A Local O m budsm an. I f  a Local O m buds­
+man has Reasonab le  C a u se  to b e lie ve  th a t  a R e s id e n t has been 
+ab u se d , m is trea ted  o r  n eg lected  as d e fin ed  b y  M .G .L .  c .  111, 
+s s .  72F - 7 2 L , th e  Local Ombudsman sh a ll im m ediate ly attem pt 
+to n o t ify  th e  Local Ombudsman Prog ram  D ire c to r  o r  in the 
+ab sence  of th e  Local Ombudsman Program  D ire c to r , th e  S ta te  
+Long T e rm  C a re  Ombudsman P ro g ram , of su ch  d e te rm in a tio n . 
+T h e  Local Ombudsman Program  D ire c to r  o r  th e  S ta te  Long Te rm  
+C a re  Ombudsman sh a ll im m ediate ly re p o rt su ch  d e te rm in atio n  to 
+th e  D ep artm ent o f P u b lic  H e a lth . I f  su ch  a re p o rt is  made by 
+th e  Local Ombudsman Program  D ire c to r , ( s )h e  sh a ll im m ediate ly 
+n o t ify  th e  O ff ic e  of th e  S ta te w id e  Long T e rm  C a re  O m budsm an . 
+I f  unab le  to n o t ify  th e  Local Ombudsman Program  D ire c to r  o r 
+th e  S ta te  Long T e rm  C a re  O m budsm an , th e  Local Ombudsman 
+sh a ll d ir e c t ly  and im m ediate ly re p o rt su ch  de term in atio n  to the 
+D ep artm ent o f P u b lic  H e a lth .
+Su ch  re p o rts  sh a ll in it ia l ly  be made o ra lly  and sh a ll be 
+fo rw a rd e d  in w r it in g  w ith in  48 h o u rs  th e re a f te r  to  th e  
+D ep artm ent o f P u b lic  H ealth  and th e  O ff ic e  of th e  S ta te w id e  
+Long T e rm  C a re  O m budsm an. T h is  re p o rt sh a ll co n ta in  th e
+23
+o o
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+name and sex of the abused R e s id e n t , th e  name and a d d re ss  of 
+the F a c il ity  in w h ich  ( s )h e  re s id e s ; th e  age of th e  R e s id e n t , if  
+known to th e  re p o r te r ; th e  name and a d d re ss  of th e  re p o rte r  
+and w h e re  sa id  re p o rte r  may be c o n ta c te d ; an y  in form ation 
+re la t iv e  to the n a tu re  and e x te n t o f the a b u se , m istreatm ent o r 
+n e g le c t,, and if  known to the re p o r te r , an y  in fo rm ation  re la t iv e  
+to p r io r  a b u se , m istreatm ent o r n eg lect of su ch  R e s id e n t , the 
+c ircu m sta n ce s  u n d e r w h ich  th e  re p o rte r  became aw are  of the 
+ab u se , m istreatm ent o r n e g le c t ; an y  o th e r in fo rm ation  w hich  the 
+re p o rte r  b e lie ve s  m ight be h e lp fu l in e s ta b lish in g  th e  cause  of 
+su ch  a b u se , m is tre a tm e n t, o r  n eg lect and th e  person  o r p e rso n s 
+re sp o n s ib le  th e re fo re ; and su ch  o th e r in fo rm ation  as may be 
+re q u ire d  b y  the D ep artm ent of P u b lic  H e a lth .
+. b . I f  R eported  B y  a D esignee  o r th e  S ta te  Long T e rm  C a re  
+O m budsm an. R e p o rts  of a lleged  a b u se , m is trea tm e n t, o r 
+n eg lect of a R e s id e n t u n d e r M .G .L .  c .  I l l ,  s s .  72F - 72L b y  a 
+D esignee o r th e  S ta te  Long T e rm  C a re  Ombudsman sh a ll be 
+made to th e  D ep artm ent o f E ld e r  A f fa ir s  and th e  D ep artm ent of 
+P u b lic  H e a lth . Su ch  re p o rts  Shall be made im m ed iate ly , 
+fo llow ed in w r it in g  w ith in  48 h o u rs  th e re a fte r  and sh a ll se t 
+fo rth  th e  in fo rm ation  con ta ined  in 651 CMR 6 .1 5 ( 3 ) (b )4 a .
+c .  C o n f id e n t ia lity .  Su ch  re p o rts  sh a ll be co n fid e n tia l and
+. ..sh a ll be g o ve rn ed  b y  th e  p ro v is io n s  and p e n a ltie s  conta ined  in
+M .G .L .  c . I l l ,  s .  7 2 L .
+5 . Docum entation of C o m p la in ts . Each  Local Ombudsman 
+Program  sh a ll re co rd  all C om p la in ts and Problem s on form s 
+p ro v id e d  b y  th e  S ta te w id e  Long T e rm  C a re  Ombudsman P ro g ram . 
+Each Local Ombudsman Program  D ire c to r  sh a ll fo rw a rd  a copy of 
+such  com pleted form s a n d , if  re q u e ste d , a n y  o th e r re le v a n t 
+in fo rm ation  in th e  case  f i le  to th e  S ta te w id e  Long Te rm  C a re  
+Ombudsman Program  on a m onth ly  b a s is . T h e  S ta te w id e  Long 
+T e rm  C a re  Ombudsman Program  sh a ll have  th e  r ig h t  of A cce ss  to 
+th e  case  re c o rd s , f i le s  and 'o ther.»  docum ents of each Local 
+Ombudsman P ro g ram . Each  Local Ombudsman Program  D ire c to r  
+¡s h a ll  p re p a re  a m onth ly  re p o rt on a fo rm at re q u ire d  b y  the 
+D epartm ent and subm it cop ies o f su ch  com pleted com p la int/p rob lem  
+• form s and m onth ly  re p o rts  to th e  D ep artm ent no la te r  than  ten 
+(1 0 ) ca le n d e r d a ys  a f te r  the c lose of each m onth . (S )h e  sh a ll 
+fo rw a rd  su ch  m onth ly  re p o rt w ith  p e rso n a l id e n t if ie r s  rem oved to 
+the ap p ro p ria te  A re a  A g en cy  on A g in g  at th e  end of each ca le n d a r 
+month if  th e  ap p ro p ria te  A re a  A g e n cy  so re q u e s ts . T h e  S ta te  
+Long T e rm  C a re  Ombudsman m ay , in h is / h e r  d is c re t io n , re q u ire  
+o th e r p e rio d ic  re p o rts  from  each Local Ombudsman Program  w hich  
+may in c lu d e , b u t not be lim ited to , id e n tif ic a tio n  of b a r r ie r s  to 
+e f fe c t iv e  resp o n se  to C om p la in ts and P ro b le m s, and p a tte rn s  of 
+s ig n if ic a n t  prob lem s re la tin g  to co nd itio ns a n d /o r  R e s id e n ts ' ca re  
+in Long T e rm  C a re  F a c ilit ie s  in its  s e rv ic e  a re a .
+6 .1 6 : N otice T o  F a c il ity  of A c tio n s  and F in d in g s  of Ombudsman
+Cl.) In  th e  e ve n t th a t  a C om p la in t re c e ive d  b y  a Local Ombudsman 
+Program  o th e r th an  a C om p laint of R e s id e n t a b u se , m istreatm ent o r 
+n eg lect u n d e r M .G .L .  c .  I l l ,  s s .  72F - 7 2 L  is  not re so lve d  th ro u g h  
+local A d m in is tra t iv e  A c t io n , and su ch  C om pla int is  rep o rte d  to th e  S ta te  
+Long T e rm  C a re  Ombudsman fo r  reaso n s o th e r than  s t a t is t ic a l , th e  S ta te  
+Long Te rm  C a re  Ombudsman sh a ll co n d u ct an in ve s t ig a tio n  and ta ke  
+a p p ro p ria te  action  u n d e r M .G .L .  c .  19A , s . 31 . I f  su ch  action sh a ll 
+in v o lv e  a re p o rt to  an o th e r sta te  o r  fe d e ra l a g e n c y , o r  to th e  O ff ic e  of 
+th e  A tto rn e y  G e n e ra l, th e  S ta te  Long T e rm  C a re  Ombudsman sh a ll n o t ify  
+th e  F a c i l i ty  in w r it in g  of h is / h e r  f in d in g s  and ac tio n s ta ke n  on the 
+C o m p la in t, i f  a n y , w ith in  f ifte e n  (1 5 ) d a ys  fo llow ing  th e  com pletion of 
+a c tio n s ta ken  b y  th e  O m budsm an, an o th e r s ta te  o r fe d e ra l a g e n c y , o r  th e  
+O ff ic e  of th e  A t to rn e y  G e n e ra l, w h ic h e v e r  comes la t e r . A s se t fo rth  in 
+M .G .L .  c .  19A , s .  3 1 , n o tifica tio n  to th e  in vo lve d  F a c i l i t y  o f f in d in g s
+24
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 6 : continued
+and actio n s sh a ll not d isc lo se  the id e n t ity  of a n y  C om pla inant o r R e s id e n t 
+of the in vo lve d  Long Te rm  C a re  F a c i l i ty  in an y  Com plaint u n le ss  the 
+C om pla inant o r R e s id e n t o r a Legal R e p re s e n ta t iv e  of e ith e r  co n se n ts in 
+w r it in g  to su ch  d is c lo s u re s  and sp e c if ie s  to whom the id e n t ity  may be 
+d isc lo se d .
+(2 ) Upon the re so lu tio n  of su ch  a C om p la int th e  Local Ombudsman 
+Program  sh a ll in form  the R e s id e n t o r  th e ir  Legal R e p re s e n ta t iv e , and the 
+C o m p la inan t, if  not the a ffe c te d  R e s id e n t , of su ch  f in d in g s  and actio n s 
+as soon as p o ss ib le .
+(3 )  T h e  Long T e rm  C a re  F a c i l i t y  w h ich  is  th e  su b je c t o f th e  Com plaint 
+sh a ll h ave  an o p p o rtu n ity  to resp o nd  in w r it in g  to the re p o rt rece ived  
+from  the S ta te  Long T e rm  C a re  Ombudsman w ith in  f ifte e n  (1 5 ) d a ys  
+fo llow ing  re ce ip t of su ch  n o t if ic a t io n .
+(4 )  A F a c i l i t y ’ s re sp o n se  sh a ll be a ff ix e d  'a s  a pe rm anent ap p en d ix  to 
+the S ta te  Long Te rm  C a re  O m budsm an's re p o rt  and sh a ll accom pany the 
+re p o rt in th e  e ve n t th a t  th e  re p o rt is su bm itted  to an y  o th e r a p p ro p ria te  
+person  o r ag en cy  w h ich  is  a u th o rize d  to re c e iv e  su ch  re p o r t .
+6 .1 7 : In te ra g e n c y  Agreem ent
+T h e  S e c re ta ry  sh a ll e s ta b lish  an in te ra g e n c y  ag reem ent among the 
+D ep artm ent of E ld e r  A f f a i r s ,  th e  D ep artm ent o f P u b lic  H e a lth , and the 
+O ff ic e  of the A tto rn e y  G en e ra l to e n su re  a co o p e ra tive  e f fo r t  in m eeting 
+the needs of the R e s id e n ts  of Long Te rm  C a re  F a c i l i t ie s . T h is  ag reem ent 
+sh a ll se t fo rth  p ro ce d u re s  b y  w h ich  th e  S ta te  Long Te rm  C a re  
+Ombudsman may re p o rt h is / h e r  f in d in g s  o r co n c lu s io n s  th a t an . A c t , 
+p ra c t ic e  o r  om ission o f a n y  Long Te rm  C a re  F a c i l i t y  may c o n s t itu te  a 
+v io la tio n  of any  ap p lica b le  fe d e ra l o r  s ta te  s ta tu te  o r reg u la tio n  to the 
+re g u la to ry  ag ency  o r ag en c ies h av in g  ju r is d ic t io n  to e n fo rce  M .G .L .  
+c . 19A , s s . 27 - 35 , o r  to th e  O ff ic e  of the A tto rn e y  G e n e ra l. I t  sh a ll 
+a lso  se t fo rth  p ro ce d u re s  fo r  th e  coo rd ination  among the above m entioned 
+ag encies d u rin g  th e  p e n d e n cy  of a n y  fu r t h e r  in v e s t ig a to ry  o r 
+en fo rcem ent ac tio n .
+6 .1 8 : F in a n c ia l and A d m in is tra t iv e  R e sp o n s ib ilit ie s  of Local Ombudsman Prog ram s
+Each  sp o n so rin g  ag en cy  of a Local Om budsm an Program  sh a ll e s ta b lish  
+f in a n c ia l and a d m in is tra t iv e  sy s te m s and p ro ce d u re s  w h ich  com ply w ith  
+th e  p ro v is io n s  con ta ined  in T it le  45 Code o f Fe d e ra l R eg u la tio n s  P a rt  74 
+(A d m in is tra t io n  of G ra n ts )  S u b -p a r t  H (S ta n d a rd s  fo r  G ra n te e  and Su b - 
+G ra n te e  F in a n c ia l M anagem ent S y s te m s) as w ell as req u irem en ts 
+deve loped  b y  th e  D ep artm ent and th e  Fe d e ra l G o vernm ent conta ined  in 
+th e  D ep artm ent’s S u b -s ta te  Ombudsman Program  P ro ce d u re s  M anual, 
+P rogram  In s t ru c t io n s , and  In fo rm ation  M em oranda.
+6 .1 9 : T ra in in g  R eq u irem ents fo r  Ombudsmen and R e p re s e n ta t iv e s  of Com m unity 
+G ro u p s O ffe r in g  F re e  A d vo c a cy  A s s is ta n c e
+(1 )  B a s ic  T ra in in g  F o r  Local Ombudsman T ra in e e s  and Local O m buds­
+man Program  D ire c to r  T r a in e e s . T h e  o ff ice  o f th e  S ta te  Long T e rm  C a re  
+Ombudsman sh a ll deve lop  and co n d u ct a b a s ic  C e r t if ic a t io n  t ra in in g  
+program  fo r  Local Ombudsmen and Local Ombudsman Program  D ire c to r s , 
+e xce p t as p ro v id e d  in 651 CMR 6 .1 9 (6 ) .
+(2 )  Exam ination  Fo r C e r t i f ic a t io n . T h e  o ff ic e  of th e  S ta te  Long Te rm  
+C a re  Ombudsman sh a ll d eve lop  a s ta n d a rd ize d  w r it te n  exam ination  w h ich  
+sh a ll m easu re  th e  s k i l ls  w h ich  a re  n e c e s sa ry  fo r  c e r t if ic a t io n  as a Local 
+O m budsm an.
+A re p re se n ta t iv e  of th e  S ta te w id e  Long T e rm  C a re  Ombudsman 
+Program  o r a C e r t if ie d  Ombudsman T r a in e r  sh a ll a d m in is te r  th e  exam  to 
+each Local Ombudsman Prog ram  D ire c to r  T ra in e e  and Local Ombudsman 
+T ra in e e  upon the com pletion of h is / h e r  b a s ic  t r a in in g .
+25
+651 C M R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+continued
+w ' l W U U S I I I d r
+Lo = „ Ombudsmen u n d ^ h f . / t V “ “  k  0 »
+I t : ™ : : r ^ r [ ° T r r  rii-~ -~ • e.«*
+Program  D ire c to r  t ra in in g  m eetings as o il  led h v  ° mbudsrTlan
+Long Te rm  C a re  Ombudsman A t t f n d a n r ? ,?  .  I , ° fflC e  of the S ta te  
+Ombudsman Program  D ire c to r  shall h r  a* su cb  m eetings b y  each Local 
+th e  red esig n atio n  o7 t h a t I S , / o l u d s n « ^  b y  th e  in
+o f su ch  Local Ombudsman P ro g ram  D ire c to r  ^  ^  th e  C e r t i f ic a t i° "
+T h e  A s T r a in e r s
+Ombudsman T r a in e r s  th o se  Local OmTiud3 ^  0 5 ,t,udsm an sh a ll c e r t i f y  as
+‘¿l is s s x . s s r
+•HC a re  ^O m bHudsm aSn. Seler,TS,m ed^ b VS th eP SoBf th e  FS ta tse  L*ong .Tme rm,
+ssatat insdfaarcdtoizrye dc ocmurprleitcioulnu mo f fiot7.   this rtterraa,innitno9a UDprSo,Tglarna m  ‘aAn!d 1 th ed esttearnmdianred s  tfoher
+c e rt if ic a t io n  A f  a n eadm b u d s m r T 'T ? a in L 0mbUL Sm| n̂ T r a in e r s . • Upon 
+D ire c to r  may p ro v id e  p o rtio n s o f Omh A 0“  ° ! T budsm an Program  
+TTer armin inC ga r,e  aOsm bduedtesrmmainn.e d  Aapppprroopprniaattee   bbVv   tth e,   On «ff". ce  Boaff Cthu e  CSetrattief i c aLot in°g"  
+.n<f s u p e rv is e s
+th e  D ep artm ent the names of Local Omh ml 6 ab° v e  shal1 P ro v id e  to 
+com pleted th e  tra in in q  the 0m budsm an T ra in e e s  who have
+C e rt if ic a t io n  b y  th e  D ep artm en t. am ination  and req u irem en ts fo r
+P ree  G ro u p s O ffe r in o
+f ra m in g  program  fo r  th e C e r t i f l S ^ A *  sh ^ ^ ^ ~ b I I i c  
+asso c ia ted  w ith  Com m unity G ro u p s O ffe r in g  P e rso n s em ployed b y  o r 
+w h ich  h ave  been d e sig n ate d  for A cc e ss  to L o ™  T As s i s t anc e  
+p u rs u a n t to M .G .L .  c .  19A « 70 t u - *-on?  , Te rm  C a re  F a c ilit ie s
+minimum gf ten (1 0 ) co n ta ct k a u r i  „< ' T h lS , t r a 'n in g  sh a ll in c lu d e  a 
+not be lim ited to th e  fo llow ing  su b je c t areas'^ Um Wh'Ch shal1 in c lu d e ' h u t 
+} ? {  ™ e s® rvices o f th e  D ep artm en t;
+Sc) P ro g ram ;
+Free  Advocacy in ts by
+reporting alPeged abuse ofAtesident*?9Ulat'°nS mcludin9 protocols for
+su ch  d esig n ated  S g ro u t s  P e k i n g  tP *b.° se emP |oVees o r  a sso c ia te s of 
+reaso nab le  time fo llo w ing  a w ritPen  r  " A " *  f ° r  A cc e ss  w ith in  a 
+t ra in in g  of seven  (7 )  o r  more in d iv id u a ls  th *  D ep artm ent fo r
+™ « S S i i i . b i ,  S  2S;s~" Pr°?,r,T °™>°" *i~ -
+of those Com m unity CroUp r e p is A n t a t i  *p° r  pro ,v ,d e  f ° r  su ch  tra in in g  
+h is /h e r  Local Ombudsman Program^ S e rv ic e  I r e A ^ V A e  d e r t if '+cation  ¡n 
+au th o rize  ,  e . r t .t ie d  O e ,b u d ,e ,,„  T r „ „ . r  S o i ^ S o t h i i l S ' S e l ' i
+26
+y
+o S’
+651 CM R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .1 9 : continued
+Program  S e rv ic e  A rea  to co n d u ct o r  p ro v id e  fo r  su ch  t ra in in g  w h e re  a 
+c e r t if ie d  Ombudsman T r a in e r  is  not a va ila b le  in th e  area w h e re  t ra in in g  
+is re q u ire d . T h e  c e r t if ie d  Ombudsman T r a in e r  sh a ll subm it th e  names 
+and a tten d an ce  re c o rd s  of th ose  p a rt ic ip a t in g  and a statem ent as to 
+w h e th e r the tra in in g  program  was s a t ifa c to r i ly  com pleted to the 
+D ep artm ent. S a t is fa c to ry  com pletion of su ch  tra in in g  program  sh a ll be 
+determ ined by a tten d an ce  and p a rt ic ip a tio n  at th e  t ra in in g  se ss io n s 
+w ith o u t exa m in a tio n . T h e  D ep artm ent sh a ll issu e  w r it te n  c e r t if ic a t io n  to 
+those in d iv id u a ls  who s u c c e s s fu lly  com plete the tra in in g  program  and are  
+o th e rw ise  e lig ib le  fo r  c e r t i f ic a t io n .
+6 .2 0 : P r iv a c y  and C o n fid e n t ia lity  R eq u irem en ts
+(1 ) G e n e ra lly . T h e  S ta te  Long T e rm  C a re  Ombudsman sh a ll be th e  
+custo d ian  of a ll re co rd s  m ainta ined  b y  th e  S ta te w id e  Long T e rm  C a re  
+Ombudsman P ro g ram , in c lu d in g , b u t not lim ited to , re c o rd s  and f ile s  
+co n ta in in g  Pe rso na l Data co n ce rn in g  C om p la in ts re g a rd in g  R e s id e n ts  of 
+F a c ilit ie s  held b y  th e  D ep artm ent o r d esig n ated  Local Ombudsman 
+P ro g ra m s. A s s u c h , re q u e s ts  fo r  th e  d is c lo s u re  of su ch  Pe rso na l D ata , 
+o th e r than  th a t o rd e re d  b y  a C o u r t , o r  a u th o rize d  b y  S ta tu te  o r 
+re g u la t io n s , sh a ll be ap p ro ved  o r d isap p ro ve d  b y  th e  S ta te  Long Te rm  
+C a re  Ombudsman o r h is / h e r  S ta te  O ff ic e  D es ig n e e , c o n s is te n t w ith  the 
+ru le s  se t fo rth  be low :
+(2 ) D isc lo su re  of Id e n t ity  of C om p la inant o r R e s id e n t . T h e  S ta te  Long
+.= T e rm  C a re  O m budsm an , h is / h e r  D es ig n e e , o r  an y  re p re se n ta t iv e  o f a
+Local Ombudsman Prog ram  sh a ll not d isc lo se  th e  id e n t ity  of an y  
+C om pla inant o r R e s id e n t of a F a c i l i t y ,  e ith e r  b y  name o r b y  the re lease  
+of s u ff ic ie n t  fa c ts  to allow  the C om p la inant o r R e s id e n t 's  id e n tity  to be 
+in fe r r e d , u n le ss  the C om p la inant o r R e s id e n t o r th e  Legal R e p re se n ta tiv e  
+of e ith e r  co n se n ts  in w r it in g  to su ch  d is c lo s u re  and sp e c if ie s  to whom th e  
+id e n t ity  may be d is c lo s e d . Su ch  d is c lo s u re  sh a ll be made w ith o u t the 
+C om p la inant o r R e s id e n t 's  co n se n t if  o rd e re d  b y  a c o u rt  of com petent 
+ju r is d ic t io n  o r when d is c lo s u re  is  m andated b y  s ta tu te . Su ch  as case s of 
+a b u se , m istreatm ent o r  n eg lect p u rs u a n t to M .G .L .  c . 111, s s . 72 - 
+7 2 L . )
+(3 ) A cc e ss  to R e s id e n t R e c o rd s . T h e  S ta te  Long Te rm  C a re  
+Ombudsman o r h is / h e r  D esig nee  sh a ll h ave  access  to an y  R e s id e n t 's  
+r e c o rd s , and to re c o rd s  o f an y  p u b lic  ag en cy  n e c e s sa ry  to the d u tie s  of 
+th e  o f f ic e , in c lu d in g  b u t not lim ited to . R e s id e n t m edical re c o rd s , and 
+re co rd s  on p a tie n t ab u se  co m p la in ts , p ro v id e d , h o w e ve r , th a t  the 
+R e s id e n t o r h is /h e r  Legal R e p re s e n ta t iv e  has g ive n  w r it te n  au th o riza t io n  
+to allow  su ch  acce ss  to the S ta te  Long T e rm  C a re  Ombudsman o r h is / h e r  
+D es ig n e e . A c o n se rv a to r  of a R e s id e n t ' may g iv e  w r itte n  au th o riza t io n  
+fo r  a ccess b y  th e  S ta te  Long T e rm  C a re  Ombudsman o r h is /h e r  D esignee 
+to th e  f in a n c iafel re c o rd s  of h is / h e r  w a rd .
+(4 )  C o n f id e n t ia lity  o f C om m un icatio ns. A re p re se n ta t iv e  of the 
+S ta te w id e  Long T e rm  C a re  Ombudsman Program  s h a l l ,  a t all tim es , 
+re sp e c t th e  c o n f id e n t ia lity  o f a ll com m unications w ith  a R e s id e n t w ith in  
+th e  S ta te w id e  Long T e rm  C a re  Ombudsman Program  and sh a ll not su b je c t 
+th e  R e s id e n t to p h o to g ra p h in g , f i lm in g , v id e o ta p in g , o r  aud io tap ing  
+w ith o u t th e  w r it te n  p e rm issio n  of th e  R e s id e n t o r h is / h e r  Legal 
+R e p re s e n ta t iv e .
+6 .2 1 : N o n -D isc rim in a tio n  In - S e rv ic e  D e liv e ry
+(1 ) A Local Ombudsman Program  sh a ll not d e n y  s e rv ic e s  to o r  o th e rw ise  
+d is c r im in a te  in th e  d e l iv e ry  o f s e rv ic e s  to an y  R e s id e n t on th e  b a s is  of 
+ra c e , c o lo r , re lig io n , s e x , ag e , national o r ig in , a n c e s t r y , p h y s ic a l o r 
+m ental h an d icap  o r b e cau se  su ch  a person  is a re c ip ie n t of fe d e ra l, 
+s ta te , o r  local p u b lic  a s s is ta n c e . A local Ombudsman Program  sh a ll 
+com ply w ith  a ll a p p lica b le  p ro v is io n s  o f :
+27
+59
+651 CM R : D E P A R T M E N T  O F E L D E R  A F F A IR S
+6 .2 1 : con tin ued
+(a )  T it le  V I  of th e  C iv i l  R ig h ts  A c t o f 1964 (42 U . S .C .  2000d et 
+s e q . ) ;
+(b )  Section  504 of th e  R e h ab ilita t io n  A c t of 1973 ( 29 U . S .C .  794) 
+and th e  reg u la tio n s p rom ulgated th e re u n d e r  (45 C F R  8 4 ) ; and
+(c )  M .G .L .  c . 151B , s . 4 (1 0 ) .
+6 .2 2 : N o n -D iscrim in a tio n  in Em ploym ent
+(1 ) A Local Ombudsman Program  sh a ll not d is c r im in a te  ag a in st an y  
+q u a lif ie d  em ployee o r a p p lica n t fo r  em ploym ent because of ra c e , c o lo r , 
+national o r ig in , a n c e s t r y , ag e , s e x , re lig io n , o r  p h y s ic a l o r mental 
+h a n d ica p . It  sh a ll com ply w ith  a ll a p p lica b le  p ro v is io n s  o f :
+(a )  T i t le  V I I  of th e  C iv i l  R ig h ts  A c ts  of 1964 (42 U .S .C .  2000e et 
+s e q . ) ;
+(b )  M .G .L .  c . 151B , s s .  4 (1 )  and (1 6 ) ;
+( c )  D ep artm ent of E ld e r  A f f a i r s ,  651 CMR 8 .0 0  - D isc r im in a tio n  
+Based  on Age in A g en c ie s and O rg a n iza tio n s  in R ece ip t of Fu n d s  from  
+th e  D ep artm ent of E ld e r  A f f a i r s ; and
+(d )  Section  504 of th e  R e h ab ilita t io n  A c t of 1973 29 U . S .C .  794) and 
+th e  re g u la tio n s  p rom ulgated  p u rs u a n t  th e re to  (45 C F R  8 4 ) .
+6 .2 3 : P ro tectio n  of C lie n ts
+A Local Ombudsman Program  sh a ll com ply w ith  th e  ap p lica b le  
+p ro v is io n s  o f th e  D ep artm ent of E ld e r  A f fa ir s '  R e g u la tio n s  G o ve rn in g  th e  
+P ro tection  of C lie n ts  Who A re  P a rt ic ip a t in g  In R e se a rch  P ro jec ts  
+(651 CMR 7 .0 0 ) .
+6 .2 4 : A f f irm a t iv e  A ction  •
+A Local Ombudsman Program  o r th e  ag en cy  w ith in  w h ich  it  is  a u n it 
+sh a ll have  in e f fe c t , m a in ta in , and ad h e re  to c u r re n t  A f f irm a t iv e  A ction  
+req u irem en ts as se t fo rth  in th e  G o v e rn o r 's  E x e c u t iv e  O rd e r  Num ber 
+227 , as am ended.
+6 .2 5 : W aivers
+(1 )  W a ive r - R eq u est By- S e c r e t a r y . T h e  S e c re ta ry  of th e  D ep artm ent 
+m ay, in h is  d is c re t io n , w a ive  one o r more of th e  req u irem en ts  of 
+651 CMR 6 .0 0  if  n e c e s sa ry  to p re s e rv e  th e  p u b lic  h e a lth , sa fe ty  o r 
+w e lfa re , and if  su ch  a w a iv e r  would not v io la te  a n y  a p p lica b le  fe d e ra l o r 
+sta te  law o r  re g u la t io n . Su ch  a w a iv e r  sh a ll c le a r ly  id e n t ify  th a t section  
+of th e  S ta tew id e  Long T e rm  C a re  Ombudsman Program  R eg u la tio n s to be 
+w a iv e d ; th e  co nd itio ns th a t have  made su ch  a w a iv e r  n e c e s s a ry ; th e  
+s tep s th a t have  been taken  to in s u re  th a t  fu tu re  w a iv e rs  w ill not be 
+n e c e s s a ry ; th e  co nseq uen ces to th e  Local Om budsm an Program  o r 
+a ffe c te d  R e s id e n ts  of not g ra n t in g  th e  w a iv e r  re q u e s t .
+(2 ) O th e r  W a iv e rs . A ll o th e r re q u e sts  fo r  w a iv e rs  sh a ll be made in 
+w r it in g  to th e  S e c re ta ry  b y  th e  P re s id e n t o f th e  B o a rd  of D ire c to rs  o r 
+C h ie f  E x e c u t iv e  O ff ic e r  o f th e  o rg an iza tio n  m aking su ch  a re q u e st and 
+sh a ll se t fo r th  th e  in fo rm ation  re q u ire d  in th e  second se n te n ce  o f 
+p a ra g ra p h  one ab o ve .
+R E G U L A T O R Y  A U T H O R IT Y
+651 CMR 6 .0 0 : M .G .L .  c . 19A , s .  34 .
+28
+#89
+1. REGULATION CHAPTER NUMBER AND HEADING: 830 CMR 62C.00 State Tax Administration 
+ 830 CMR 62C.67 Display of Certificates of Registration
+2. NAME OF AGENCY: Department of Revenue______________________________________________
+3. READABLE LANGUAGE SUMMARY: State the general purposes and requirements of this regulation 
+as well as the persons, organizations and businesses affected. Thig regu la tion  p rescrib es the
+manner in which vendors under the sales and use tax and operators under the room 
+occupancy taxes must display certificates of registration. In general the**regulation 
+requires the vendor or operator to display the certificate at his place of' business 
+so that the vendor's customers or operator's occupants are able to see and read it.
+4. . AGENCY CONTACT FOR ADDITIONAL INFORMATION: Kathleen King Parker. Chief
+Rulings 
+Address: 1 0 0  Cambr& idRgeeg ulSatrteieotn.s  BBousrteoanu. MA 0 2 2 0 4  Telephone 7 2 7 - 8 2 4 0 _______________________
+5. STATUATORY AUTHORITY: G|L- c - 14> s - 6( 1) ;  G-L- c - 62c> s - 3___________________
+The Regulations Division will complete the following 6. and 7.
+6. PUBLICATION: Massachusetts Register Number_____ 497_____________ Date_____ 12/ 6 /85________
+Code of Massachusetts Regulation Volume 19_____  Page ____________________
+7. EFFECTIVE DATE: ________December 6 , 1985_______________________________
+8. FISCAL EFFECT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that 
 on the public and private sector, for the first and second year, and a projection over the first five-year 
 period, or a statement of no fiscal effect:
-NONE
-Ito*.
-152
-106 CMR: 366.110 is amended by striking (A) (5) and inserting the 
-following in its place.
-(5) The acquisition of a licensed vehicle that is not
-fully excluded as an asset (see Section 363.140 (C)).
-106 CMR: 366.110 is further amended by striking (B) and inserting the 
-following in its place.
-(B) Failure to Report Required Changes
-If a household fails to report a required change and as a result 
-receives benefits to which it is not entitled, the worker must 
-establish a claim against the household in accordance with 
-Chapter 367. An individual's benefits shall not be terminated 
-for failure to report a change unless the individual is 
-disqualified in accordance with the fraud disqualification pro­
-cess.
-j..ô;î
-106 CMR: 366.320 is amended by striking the second paragraph of (B) through 
-(C) (7) and insert the following in its place.
-Households consisting entirely of SSI recipients are entitled to 
-a waiver of the face-to-face interview if the household is unable 
-to appoint an authorized representative. Pure SSI households 
-(i.e., consisting only of SSI applicants or recipients) which 
-complete the application for recertification at the SSA office, 
-shall not be required to appear at the Area/Branch Office for a 
-second office interview, although an out-of-office interview may 
-be conducted, if necessary.
-(C) Providing Verification
-The following verification requirements shall be met at 
-recertification. Verification that is submitted with a Monthly 
-Report, in the same month as the recertification, shall meet the 
-verification requirements for recertification. Additional veri­
-fication is not required unless the information provided is 
-questionable.
-(1) Gross Countable Income
-The amount of the household's gross countable monthly 
-income, as defined in Section 363.200, shall be verified 
-prior to recertification, unless the household is subject to 
-MR requirements. If all attempts to verify the gross count­
-able income are unsuccessful because a third party has 
-failed to cooperate, the worker shall determine the house­
-hold's gross countable monthly income based on the best 
-available information.
-Noncountable income shall be verified only if the infor­
-mation provided by the household is questionable (see 
-Section 361.620).
-(2) Alien Status
-Alien status shall be verified prior to recertification only 
-when the household reports a change in the alien status of a 
-household member'.
-(3) Utility Expenses
-Households must be informed of the difference between using 
-the standard utility allowance or the actual utility expen­
-ses, and the twelve (12) month change restriction on the 
-utility allowance.
-a. At-Initial Certification
-At initial certification, households that claim that 
-actual utility expenses are higner than the standard 
-utility allowance and that using the actual utility 
-allowance would result in an increased benefit level 
-must verify the utility expenses. When the actual uti­
-lity expenses are not verified in time to meet the
-1 o 4
-_____________106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy S.L. / s i F00q STAMP PROGRAM
-ADDITIONAL CERTIFICATION FUNCTIONS Chapter 365 
-Paae 366.320
-Rev. 11/85 (2 0f 3-
-thirty (30) day application processing standard, the 
-appropriate standard utility allowance shall be used m  
-determining the household's eligibility and benefi 
-level, provided the household is entitled to use the 
-standard (see 106 CMR 364.400(F).
-When the actual utility expenses are verified by a MRRB 
-or non MRRB household, the household's benefit level 
-shall be recalculated. This recalculation is not con­
-sidered a change in utility allowance since the house­
-hold claimed actual expenses at initial certification.
-Households that are entitled to claim the tel^Pbone 
-standard utility allowance, in accordance with 106 CMK 
-364.400(F)(1)(c), are not entitled to an increased 
-deduction for actual telephone costs that exceed the 
-telephone standard utility allowance.
-b. At Recertification
-Once the selection of the utility allowance has been 
-made, the household may not change between the standard 
-utility allowance and actual utility expenses unless:
-1-) a period of twelve (12) or more months has elapsed 
-from the date of initial certification or. the date of 
-the last utility allowance change; or
-2) the household or a sharing household moves.
-If a household, MRRB or non-MRRB, that is using actual 
-utility expenses fails to verify the expenses, the 
-appropriate standard utility allowance shall be used in 
-determining the household's eligibility and benefit 
-level. The benefit level shall be recalculated wnen^the 
-household provides the verification. This recalcunation 
-is not considered a change- in utility allowance.
-(4) Medical Expenses
-The amount of allowable medical expenses, including the 
-amount of reimbursement (e.g., by athird party insurer/,
-• shall be verified prior to recertification if their use 
-would result in a larger deauction. Other factors related 
-to the medical expenses, such as the type of service pro­
-vided or the eligibility of the person incurring tne cost, 
-shall be verified only if the information provioed by the 
-household is questionable.
-(5) Liquid Assets
-The current value of the household's countable liquid 
-assets, as defined in 106 CMR 363.100, shall be veriiied in 
-accordance with 363.130 prior to recertification.
-155
-106 CMR : DEPARTMENT 0F PUBLIC WELFARE
-Trans, by S.L. 751
-FOOD STAMP PROGRAM 
-ADDITIONAL CERTIFICATION FUNCTIONS Chapter 366 
-Rev. 11/85 (3 of 3) Page 366.320
-(6) Social Security Numbers
-The Social Security number (SSN), or the application for an 
-SSN, shall be verified in accordance with 106 CMR 
-362.500(A) or (B) for each household member for whom these 
-SSN requirements have not previously been met.
-If the household has verified the household member's appli­
-cation for an SSN and ninety (90) days have elapsed from the 
-date of application for the Food Stamp Program, the house­
-hold member is ineligible and shall be considered a 
-disqualified non-household member in accordance with 106 CMR 
-365.520 unless his or her SSN has been verified in accor- 
-. dance with Section 362.500(A).
-(7) Other Eligibility Factors
-All other eligibility factors, financial or nonfinancial,
-• shall- be verified prior to recertification when the informa­
-tion provided by the applicant is questionable and affects 
-the household's eligibility or benefit level. Other eligi­
-b i l i t y  factors include loans,- residency, household com­
-position, citizenship, student eligibility, circumstances 
-relative to work registration and certain deductible 
-expenses.
-Regulatory Authority: General Laws C. 18, s. 10
-156
-U L Ì T 2  U i H --------- = > - - *  n r  i & z s s s d z u s z L . :
-1537
-> C. '
-'5=Sr,r ru si
-REGULATION FILING AND PUBLICATION
-H IL x n iy C - 106 CMR: 501-300. 501.400. and, 
-1. R E G U L A T I O N  C H A P T E R  N U M B E R  A N D  H E A D  IN u. ---------------- ; -
-501.500 - Medical Assistance - Generai Pnlirips (S.L.749
-2. N A M E  O F  A G E N C Y :  --------D̂ PrirTmPnt Of PuM 1>
-•> READABLE LANGUAGE SUMMARY: State the pneral purposed raqmramenta of tins rnuUfcn 
-W ^lathe placet, otsaniaatione and buainestes atfectei . , A TRUE-COPY ATTEST
-as
-I '
-U  *
-See attached MICHAEL JOSEPH CCN?!OL
-J
-p'TE': ? : ir :<  _
-Pnlicv and Procedure Unit
-4. ■ AGENCY CONTACT FOR ADDITIONAL INFORMATION:
-Address; 1 AO Trennnt St.. Boston. MA 02111--------- _ _  Telephone 574-0403
-5. STATUATORY AUTHORITY: -------^Pfril ' r 1a «i.,l Q-------------- -------------------“
-The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: Massachusetts R„ egi.st_e_rv iN_u__mi_o_e_- ---S--u-p-p--l-e-m--e-n-t--a-l- - 4--9-7- ----Date 1 2 / 5 / 8 5 ___________ ____
-Code of Massachusetts Regulation Volume-------------  — — — ——
-7. EFFECTIVE DATE: --------- 12/̂ /S5----------------------—----------------------------
-8. FISCAL EFFECT STATEMENT Section^
-on the public and private sector, for the first and second year, ana p
-period, or a statement of no fiscal effect:
-Spp attached
-15?
-October 30, 1985
-Fiscal Impact Statement
-The changes in the verification requirements for Medicaid-only, as set forth 
-in the attached letter, will have minimal fiscal implications, which are 
-explained below.
-The change may result in additional costs of up to $246,000 annually because 
-it allows Medicaid-only applicants or recipients to receive retroactive 
-Medicaid benefits if their case:
-o was orginally denied or terminated due to the lack of verifications; 
-and
-o they submit all missing verfications within thirty calendar days 
-of the date of the denial notice or termination date.
-The period of retroactivity will not exceed 30 days, since retroactive 
-Medical Assistance may only be authorized back to the original date of 
-termination or denial. Based on information contained in the Department's 
-2290 closing report, it is projected that approximately 70 cases potentially 
-will be eligible for this retroactive coverage each month. As shown below, 
-this could result in additional Medicaid expenditures of up to $246,000 
-annually.
-$246,000' * = $180,000 $66,000
-Total Annual Cost cost of cost of 
-families elderly 
-L children * & disabled
-S180.000 60 X $250 X 12
-Cost of families Cases/mo. Avg. cost/ no. of 
-and children consisting case/month months
-of families 
-& children
-S66,000 10 x $550 x 12
-Cost of elderly Cases/mo. Avg. cost/ no. of 
-and disabled consisting case/month months
-of elderly 
-and disabled
-ioS
-106 CMR: 501.300 i s  amended by d e l e t i n g  the second paragraph o f  (E) and 
-i n s e r t i n g  the fo l lo w in g  in i t s  p l a c e .
-(E) Right  to Be A s s i s t e d  b,y Others
-The in d iv id u a l  provid ing  a s s i s t a n c e  may a c t  on b e h a l f  o f  an 
-a p p l i c a n t  or r e c i p i e n t  provided he meets  the d e f i n i t i o n  o f  a 
-r e p r e s e n t a t i v e  ( s e e  S e c t io n  501.500 (P P ) ) .
-106 CMR: 501.400 i s  amended by d e l e t i n g  the e n t i r e  S e c t io n  and i n s e r t i n g  
-the fo l low in g  as  501 .400 .
-501 .400 :  R e s p o n s i b i l i t e s  o f  A pp l ica n t s  and R e c ip i e n t s
-The a p p l i c a n t ,  r e c i p i e n t ,  or h i s  r e p r e s e n t a t i v e  sh a l l  
-coopera te  with the Department and s h a l l  provide  informat ion  
-n e ce s sa ry  to e s t a b l i s h  or ma inta in  e l i g i b i l i t y .  F a i l u r e  to 
-coopera te  in f u l f i l l i n g  h i s  r e s p o n s i b i l i t i e s  to  the Depart ­
-ment may r e s u l t  in the denial  or  t e rm inat io n  o f  a s s i s t a n c e .  
-R e s p o n s i b i l i t i e s  inc lude  the f o l l o w in g :
-(A) Reporting  Changes in Circumstances
-The a p p l i c a n t  or r e c i p i e n t  s h a l l  r e p o r t  promptly and 
-a c c u r a t e l y  to the Department any changes in c i rcum stances  
-t h a t  may a f f e c t  e l i g i b i l i t y .
-(B) Prov id ing  V e r i f i c a t i o n
-The a p p l i c a n t  or r e c i p i e n t  has the primary r e s p o n s i b i l i t y  
-f o r  prov id ing  a l l  o b ta in a b le  v e r i f i c a t i o n s  requ ire d  by the 
-Department. (See S e c t io n  5 0 2 .4 1 0 . )
-■ (C) Cooperat ing with Q ua l i ty  Control
-I f  the r e c i p i e n t ' s  c a se  i s  s e l e c t e d  f o r  review, he s h a l l  
-coopera te  with r e c p r e s e n t a t i v e s  o f  the Department 's  
-Q ua l i ty  Control D iv i s io n .
-159
-106 CMR: 501.500 i s  amended by d e l e t i n g  (KK) and i n s e r t i n g  the f o l low in g  
-as (KK) o f  501 .500 .
-(KK) Personal  Needs Allowance (PNA) Account
-The Personal  Needs Allowance (PNA) Account i s  an account admin­
-i s t e r e d  by a LONG-TERM CARE FACILITY on b e h a l f  o f  a r e c i p i e n t .  
-R eg u la t io n s  reg ard ing  the a d m in i s t r a t i o n  o f  PNA accounts  a re  
-conta ined  in 106 CMR: 4 5 6 .8 0 0 f f .
-106 CMR: 501.500 i s  amended by d e l e t i n g  (MM) and i n s e r t i n g  the fo l low in g  
-as  (MM) o f  501.500.
-(MM) P r o s p e c t iv e  E l i g i b i l i t y  Period
-The p r o s p e c t i v e  e l i g i b i l i t y  pe r iod  i s  a s p e c i f i e d  per iod  o f  s i x  
-months o f  e l i g i b i l i t y  f o r  community c a s e s  and one month o f  e l i ­
-g i b i l i t y  f o r  long-term care  c a s e s ,  e xc ep t  those  i d e n t i f i e d  in 
-106 CMR: 5 0 6 .620 (B ) .
-106 CMR: 501.500 i s  f u r t h e r  amended by d e l e t i n g  (PP) and i n s e r t i n g  the 
-f o l low in g  as  (PP) o f  501 .500.
-(PP) R e p r e s e n ta t i v e
-A r e p r e s e n t a t i v e  i s  (1) a person with w r i t t e n  a u t h o r i z a t i o n  by 
-an a p p l i c a n t  or r e c i p i e n t  to a c t  on h i s  b e h a l f ;  (2) a person 
-appo inted  by the co ur t  to  a c t  on b e h a l f  o f  an a p p l i c a n t  or r e c i p ­
-i e n t ;  (3) a person a c t in g  r e s p o n s ib ly  on b e h a l f  o f  a deceased  
-a p p l i c a n t  or  r e c i p i e n t ;  or (4) a spouse or member o f  the a p p l i ­
-c a n t ' s  or r e c i p i e n t ' s  immediate fam i ly  a c t in g  r e s p o n s ib ly  on 
-h is  b e h a l f .
-The r e p r e s e n t a t i v e  must be s u f f i c i e n t l y  aware o f  the a p p l i c a n t ' s  
-or r e c i p i e n t ' s  c i rcum stances  to assume l e g a l  r e s p o n s i b i l i t y  f o r  
-the accuracy  o f  s ta tem ents  made during the e l i g i b i l i t y  p r o c e s s .
-I f  the a p p l i c a n t  or r e c i p i e n t  i s  unable to provide  the w r i t te n  
-a u t h o r i z a t i o n ,  a determinat ion  o f  e l i g i b i l i t y  s h a l l  s t i l l  be made 
-with in  Departmental t i m e l i n e s s  s t a n d a r d s .  However, the w r i t te n  
-a u t h o r i z a t i o n  s h a l l  be submit ted a t  the e a r l i e s t  p o s s i b l e  oppor­
-tuni ty .
-Regula tory  A uthor i ty :  General Laws C. 18, s .  10
-1 G 0
-1538
-REGULATION FILING AND.PUBLICATION
-1 REGULATION CHAPTER NUMBER AND HEADING: 106 CMR: 502 .125 ,  5 0 2 .130 ,  502.140.-------
-‘ 502 .150 ,  502 .200 ,  502 .210 ,  502 .320 ,  502 .330 ,  502 .400 ,  5 0 2 . 4 1 0 , 5 0 2 . 4 2 0 ,  502.430, 502.440
-502.450.  502.500  - Medical A s s i s t a n c e  - Thp FTi p i h i 1 i f y P^nrpgc f S . L .  7491-------------------
-2. n a m e  OF AGENCY: ________Department o f Public W elfare----------------------------------- -— ------
-READABLE LANGUAGE SUMMARY: State the general purposes and requirements of this regulation 
-as well as the persons, organizations and businesses affected.__________________
-See attached
-4. AGENCY CONTACT FOR ADDITIONAL INFORMATION: P o l i c v  and P roce d u re  Unit
-Address- 180 Trenont S t . ,  Bos ton ,  MA 02111_________ Telephone _____574-0403
-a. STATUATORY AUTHORITY-: 1 aw* 0__L£_*__HL.
-The Regulations Division will complete the following 6. and t . 
-6. PUBLICATION: Massachusetts Register Number Supplemental 497 Date 12/5/85 
-Code of Massachusetts Regulation Volume_____5 Page ________ -
-EFFECTIVE DATE: ______ 1 2 / 9 / 8 5  _____________________
-8 . FISCAL EFFECT STATEMENT Section 5: Estimate the fiscal effect of this regulation including that 
-on the public and private sector, for the first and second year, and a projection over the firs, .ive-yea. 
-period, or a statement of no fiscal effect-.
-See a t t ach ed
-\ 161
-October 30, 1985
-Fiscal Impact Statempnr
-explained below. minimal fffiosrc arl  iimcapildic-°antiioyn- s,-  w«hi«ch^ ratrhe
-If ¿ ir  ¡¡SiSSiS S  up “S246'000
-Medicaid benefits if their case: recipients to receive retroactive
-0 was orginally denied „  terminated due „  ^  ^  rf
-0 d a t ^ ' f  S  Cale"dar days
-S a V a T ^ / t »  “ays. since retroactive 
-termination or denial. Based on inform*i-i baCk -° tne ori^inal °£te of 
-2290 closing report, it is projected that "aD^ COntained in the Department's 
-will be eligible for this 70 Cases Potentially
-this could result in additional m a • eacn month. As shown below"
-annually. additional Medicaid expenditures of up to S2A6.000
-5246,000"” i S180.000 S66.000 .
-Total Annual Cost cost of cost of 
-families elderly 
-& children & disabled
-S180.000 60 S250 12
-Cost of families 
-and children Cases/mo. Avg. cost/ consisting no. of case/month
-of families months
-& children
-S66.000 10 $550 12
-Cost of elderly Cases/mo. 
-and disabled Avg. cost/ consisting no. of case/month
-of elderly months
-and disabled
-’ 1 6 2
-106 CMR: 502:
-Chapter 502 is amended by adding a new Section 502.125 which 
-reads as follows.
-502.125: _ Responsibi1ity for Eligibility Determination
-s p r J i n n Vi h Ua1S and . 5 ami' l i e s . sha11 malce a p p l i c a t i o n  at the lo c a l  o f f i c e  
-e rv ing  the community in which they c u r r e n t l y  r e s i d e .
-n f f i r c t K% aPPllC! ni  subsecluent1y moves to an area  covered by another
-o f f  c f  ^ ? i er at r m in a t i0 K-?f  e l i 9i b i l i t ^ i s  made ,  the o r i g i n a l  
-. . .  ceT a re^ a ? n r e s p o n s i b i l i t y  fo r  completing the a p p l i c a t i o n  proc
-shail l !1-r,H°fflCeiSha11 C00perate with the original Sffice anS ' 
-shall assist the applicant when necessary. If the applicant is oeter-
-or in in ^  ] ¡ 5 5 - e ' L C2Se sha11 be e s t a b l i s h e d  and t r a n s f e r r e d  by the 
-m i c t i o n  HCe within ten ca lendar  days of  the e l i g i b i l i t y  d e t e r ­
-mination to the new o f f i c e .  J
-106 CMR: 502:
-S ! pî?'n 50? Is fu'"ther amended by striking 502.130, 502.140, and 
-502*150 d 1nsertlng the followin9 as 502.130, 502.140, and
-502.130: „Application Activities
-Application activities include the following:
-(A) Completion of Application Form
-th p han ï ï - iCaï 10n f ° rm Sha11 be accomPanied by a n o t ice  provid inq 
-list Sf ln s b r uct io ns  f o r  completion of the fSrm; a
-? forms of  documentation that  may be submitted to
-LapSp licant of t;hiea tla°vnaitlaeb2i“l:irteym enotfS ;w oraknedr  a assstiastteamnecnet. aa.isin Ihe
-JnîmaPPXhCant  iS  r eSpons ib le  f°r the f i l i n g  and completion of  the 
-c o m p l e t e d  Department sha11 ^ e r m i n e  i f  the a p p l i c a t i o n  i s
-(5) Date of Application
-ratinn^ic^ apl?1 icat ion is the date that a signed and dated appli- 
-iant fn wr!ce\ved at tbe aPPr0Pri ate local office. If an appli- 
-SSI withinethCath^St 1StanCe h3S Peen denied assistance for AFDC or 
-rfata ihe thlrty daMs Prior to the application for MA, the 
-for AFDC3or ^SIt10n ^  sha1  ̂ be the oate on which he applied
-' l f * V
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, oy S . L . 745
-MEDICAL ASSISTANCE
-THE ELIGIBILITY PROCESS Chapter 502
-Rev. 11/85_________________________________________________(2 of 2) Pane 502.130
-(C) Face to Face Interview
-The Department has the right to require face to face interviews 
-when aeemed necessary..
-(D) Request for Specific Verifications
-If all required verifications are not received with the completed 
-application form, the worker shall inform the applicant by means 
-of a written notice on a form prescribed by the Department of all 
-outstanding eligibility factors that must be verified. The 
-notice shall advise the applicant of the date by which the veri­
-fications must be received, the consequence of the failure to 
-provide the verification, and the procedures for obtaining an 
-'extension of time. The notice shall further advise the applicant 
-of-the-a-lternative verifications that may be submitted to satisfy 
-the requirement and shall contain a statement offering assistance 
-in obtaining acceptable documentation of the required 
-verifications.
-(E) Request for Social Security Number
-- An applicant shall be advised of the uses the Department will 
-make of his social security number.
-The worker shall request that the applicant furnish a social 
-security number for himself an-d for each person for whom 
-assistance is. requested. The number may be provided orally or by 
-display of any aocument containing the number. The Department 
-may use a number that has been proviaed by the applicant for use 
-in another Department program. If a number is not available, the 
-worker shall request that the applicant ascertain the numoer or 
-apply for a number and furnish it to the Department upon receipt, 
-either orally or by display of any document containing the 
-numoer. However, failure to provide a social security number 
-shall not render an applicant ineligible for Medical Assistance.
-The worker shall assist the applicant, if necessary, in 
-completing an application for a social s e c u r i t y  numoer.
-(F) Request for Health Coveraae Information
-The Medical Assistance Program pays for health care services only 
-when no other source of payment for the services is available.
-An applicant must provide information regarding any existing 
-health care coverage that is or may be available to any member of 
-the filing unit and must apply for any such coverage that is 
-available to him without aaditional cost.
-If all conditions of eligibility are met, the Medical Assistance 
-Program will proviae payment for covered services not met by any 
-other third party coverage.
-iuo omk: DcrMKiwtni Ur kuclil wtLrMKt
-T rans .  Dy S . L .  745 
-m e d i c a l a s s i s t a n c e
-THE ELIGIBILITY PROCESS Chapter 502
-Rev. 11/85________ _____________  Pane 502.140
-(G) Exploration of Eligibility
-- . The Department shall verify the existence and amount of all income 
-and assets, and the employment status of any individual in the 
-filing unit. The Department shall verify conditions of eligibil­
-ity from other government sources including, but not limited to, 
-the Department of Revenue and the Division of Employment Security 
-and shall verify the existence and amount of bank accounts by 
-contacting banks.
-502.140: Eligibility Determination
-Every application process shall be concluded by a determination of 
-eligibility as supported by the facts in the case record. The appli­
-cant shall be notified in writing of the approval or denial of his 
-application. If eligibility is approved, the notice to the applicant 
-shall include the effective date of-eligibility and the names of eli­
-gible recipients.
-If the worker, despite efforts required by subsection 502.410(b)(5) to 
-assist in obtaining verification, is unable to complete the applica­
-tion process solely because of the lack of verification required to 
-make a determination of eligibility, assistance shall be denied. . If 
-the applicant subsequently submits the required verifications within 
-thirty calendar days of the date of the denial notice, the worker shall 
-make a second determination- of eligibility based on the original date 
-of application. The determination shall be based on information sub­
-mitted during the initial application process and during the thirty 
-days subsequent to the denial notice. If the verifications 
-demonstrate that the applicant was eligible for all or any part of 
-this time period, the date of eligibility shall be established in 
-accordance with Section 502.160.
-If the applicant, or any other member of the-filing unit for whom 
-assistance is requested is determined ineligible, the applicant shall 
-be notified in writing of the denial. The notice shall include the 
-reason(s) for the denial, the specific regulation supporting the 
-denial, and an explanation of the right to appeal. If eliaibility is 
-denied due to excess income, the applicant shall be informed of the 
-amount of excess income and the requirements he must meet to establish 
-eligibility. If the adverse action is the result of the lack of veri­
-fications required to make a determination of eligibility, the written 
-notice shall contain a statement informing the applicant of the 
-. missing verification and that a second eligibility determination will 
-be made, based on the date of application, if all required verifica­
-tions are submitted within thirty calendar days of the date of the 
-denial notice.
-(A) Voluntary Withdrawal
-The applicant or representative acting on behalf of the applicant 
-may voluntarily withdraw his application. A représentâtive may 
-also withdraw an application for a deceased applicant. The 
-request to withdraw an application shall be made in writing, shall 
-be confirmed by a notice sent to the applicant, and shall be 
-recorded in the case record.
-1(55
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE
-Trans. Dy S.L. 749 
-MEDICAL ASSISTANCE 
-THE ELIGIBILITY PROCESS Chapter 502 
-Rev. 11/85_________ Paqe 502.150
-(B ) Inabi1ity to Locate
-Eligibility shall be denied when the worker has attempted to con­
-tact the applicant by mail and the mail is returned as undeliv­
-erable with no forwarding address, and other reasonable attempts 
-to locate the applicant have been unsuccessful.
-502.150: Time Standards for Eligibility Determination
-A determination of eligibility shall be made within Departmental 
-timeliness standards. In unusual circumstances, (e.g., delay on the 
-part of a third party or incapacity or illness of the applicant) the 
-time for determining eligibility shall be extended.
-A temporary Medicaid Eligibility Card may be issued in accordance 
-with Section 502.330.
-a a
-ir>r>
-106 CMR: 502.200 and 502.210 are amended by striking the entire 
-Sections and inserting the following as 402 200 and 
-502.210
-502.200: Redetermination Activities
-A redetermination is a review of a recipient's circumstances to 
-establish whether he remains eligible for benefits. A secondary pur­
-pose of the redetermination process is to detect fraud.
-Redetermination activities include the following:
-(A) The Completion of the Prescribed Redetermination Form
-Each redetermination form shall be accompanied by a notice pro­
-viding the recipient with instructions for completion of the 
-form; the date by which the form must be returned to the local 
-office; common documentation that may be submitted to satisfy 
-verification requirements; and a statement advising the recipient 
-of the availability of worker assistance. The recipient is 
-responsible for the completion of the form.
-The Department shall determine if the form is complete.
-(B) Face to Face Interview
-The Department may require face to face interviews as deemed 
-necessary.
-(C) Request for Specific Verifications
-If all required verifications are not received with the completed 
-redetermination form, the worker shall notify the recipient in 
-writing of all outstanding verifications that are required at 
-redetermination in accordance with Section 502.430. The notice 
-shall advise the recipient of the date by which such verifica­
-tions must be received; the consequence of the failure to provide 
-such verifications; and procedures for obtaining an extension of 
-time. The notice shall further advise the recipient of the 
-alternative verifications that may be submitted to satisfy the 
-requirement and shall contain a statement offering assistance in 
-obtaining acceptable documentation of the required verification.
-(D) Request for Social Security Number
-The worker shail request that a social security number be fur­
-nished or applied for as specified in Section 502.130(D).
-(E) Request for Health Coverage Information
-The Medical Assistance Program pays for medical services only 
-when no other source of payment for the services is available. 
-An applicant shall provide information on any existing health 
-care coverage that is or may be available to any member of the 
-filing unit.
-If all conditions of eligibility are met, the Medical Assistance 
-Program will provide payment at the rate prescribed by the Rate 
-Setting Commission for Medicaid covered services that are not
-met by any third party coverage.
-T} /
-106 CMR: DEPARTMENT 0F PUBLIC WELFARE
-Trans . Dy S.L.749 
-m e d i c a l a s s i s t a n c e
-THE ELIGIBILITY PROCESS Chapter 502 
-Rev. 11/85 Page 502.210
-502.210: Eligibility Redetermination
-Every redetermination process shall be concluded by an eligibility 
-decision that must be supported i.y r,i- f- ; - i . t'-= record.
-If the recipient's eligibility is to continue without interruption 
-written notice need not be sent. ’
-If the worker is unable to complete the redetermination because the 
-recipient has died, cannot be located or has not responded to the rede- 
-termination notice, assistance shall be terminated after proper
-The recipient must be notified in writing if eligibility is to be 
-terminated. The notice shall include the reason(s) for the termi­
-nation, the termination date, the specific regulations supporting ter­
-mination and an explanation of the right to appeal. If eligibility is 
-denied due to excess income, the applicant shall be informed of the
-amount of excess income and the requirements he must meet to establish 
-eligibility.
-If the worker, despite efforts required by subsection 502.410(B)(5) 
-lo assist in obtaining verifications, is unable to complete the rede- 
-termination process solely because of the lack of verifications 
-required to make a.determination of eligibility, assistance stall "be 
-terminated after proper notification including a statement of the 
-missing verification(s). If the recipient subsequently submits the 
-required verifications within thirty calendar days of the termination 
-date, the worker shall make a second determination of eligibility 
-based on the information submitted during the redetermination process 
-- *s we l ‘ as on information submitted within thirty calendar days of the 
-termination date. If the recipient is determined to be eliaible 
-assistance must be_authorized retroactive to the date of termination 
-provided the verifications demonstrate continuous eligibility or
-retroactive to the date all eligibility factors are met, whichever is 
-later.
-. ^  ttle recipient appeals an adverse action in which the sole issue
-is the lack of verifications and if the recipient subsequently pro- 
-vioes the required verifications during the appeal process, the 
-Department shall take action in accordance with Section 343.350(B) of 
-the Fair Hearing Regulations.
-(A) Voluntary Withdrawal
-The recipient may request at any time that eligibility be ter­
-minated If the request is made in writing, eligibility may be 
-terminated without advance notice. If the request is oral a 
-termination notice shall be mailed at least ten calenaar days in 
-advance of the proposed termination.
-± 6 8
-106 CMR:
-foliowingSin”n s eplace?t'*Uln9 ^  an<l ,nsert’ ri9 the
-(A> Changes in ri-......... 1
-« n  creP°rt t0 the ^ p a r t e n t  within
-his eligibility: The f n n f f r U  clrcumsta"C=s that may affect 
-that fraudulent acts of false rpnnrt60"1̂ 6^  sfla^  be advised 
-administration of the l Ü i M i d  p f o ï î a m V "  connection with the 
-Of up to 525,000, UP to « n e
-106 CMR:
-the following as ( A H l ^ a n d ° ? A ) A (3j2  ̂ 3nd ^  and inserting
-( V  ElhigibiltyacÎrd[ o ^ t h ^ w Î r k l ^ r e c e '3 Temporar^ Medicaid 
-the applicant or recipient" n e ^  !S lnfonnation that 
-tion; and Plent needs immediate medical atten-
-(3) the Medicaid Eligibility C a r d  n r t q
-lott, stolen, o A a s  no? £ t  been Card haS bse"
-106 CMR:
-following as by stnking (C) and inserting the
-porker Responsib-ilftioc
-G o o d X a H h S ( P S H ) l J e c i Î H s r ? f ’ t h n t / r e C 1 p ie n t  t0  the P r o j e c t  
-a referral fir a ^
-l.f >9
-106 CMR: 502.400, 502.410 502.420, 502.430, and 502.440 are amended by 
-striking the entire Sections and inserting the following as 
-the new 502.400, 502.410, 502.420, 502.430, and 502.440 Sections.
-502.400: Verifications
-Verification is the validation of oral or written statements by 
-annii of documentation, third party contacts and affidavits by the 
-appi!canteenpient in accordance with Section 502.440. Verification
-o r a t ' ^  eligibility or redetermination process« 
-a the time of changes affecting eligibility (See Section 502 430
-^ t a ^ n e d ^ h r o u o h ^ M r r i 100^  A11 documentati°n > *s well as informati or 
-Record? 9 th1rd party intacts, shall be made part of the case
-502.410: Responsibility for Verifications
-^  .Responsibilities of Applicants and Recipients
-I l t S£ab-iSh 1 9 1' hi ! i ty for MAT, the applicant or recipient must 
-eet.basic, categorical and financial eligibility factors The
-MAPDofi>v tn JeC1pi®nt must submit the verifications required by 
-policy to demonstrate that he meets these eligibility factors.
-for tïï,f e ï S 1P,<nt* °r hÎS re‘îreSe"tati''e r«-r«P0n,1bl.
-(1) obtaining the required verification(s);
-(2) contacting the worker if there is a delay or difficulty in
-obtaining the verification(s); y ln
-(3) to°£ht^nn?hln pro^ idir,9 the worker with information needed 
-Seeded* and*6 veriflcat1on(s> wben worker assistance is
-(4) signing collateral consent forms, if necessary.
-(B) Responsibilities of Workers
-The worker is responsible for the following:
-(1) identifying the eligibility factors that must be verified;
-(2) identifying and providing written notice of the specific 
-documents or the alternative documents, if applicable that 
-must be submitted to satisfy the eligibility factirs?’
-(3) a r s i n g  the applicant or recipient of the consequence of
-failure to provide verification(s); 4
-(4) rpm.^tîü9 2 a S 0 n verification(s) are needed when
-ooDbttaai?nn ttthÎep anvde ri°fJifceartiino9n ss ugangde;stions of where and how to 
-(5) assisting in obtaining required verification(s) when the
-obtain th a ^ a r e that the aPP^cant or recipient is unable to 
-a n the documentation for reasons beyond his control.
-IT O
-____________________ 106 CMR: DEPARTMENT OF PUBLIC WELARE
-1 rans. by S.L. 749 " ---------------------------- - ----
-MEDICAL ASSISTANCE
-THE ELIGIBILITY PROCESS Chapter 502
-Rev. 11/85------------------------ --------------------------- Page 502.420
-If the required documentation is not submitted and the worker is 
-unable to obtain such verification or to determine if the MA eligibi­
-lity factors have been met, assistance for the affected household 
-member(s) must be denied or terminated.
-502.420: Department's Right to Corroborate Statements
-The applicant or recipient shall be advised and shall acknowledge 
-in writing his understanding that all statements supporting the appli- 
-cation for benefits are subject to corroboration, including contacts 
-with collateral sources.
-502.430: Frequency of Verification
-Some -information, because it is not subject to change, need only be 
-verified once unless at a later date~questions are raised about the 
-current validity of the verification or unless the Department has 
-reason to believe that a change has or may have occurred for which 
-reverificationis required. Such information includes but is not 
-limited to the following: age; citizenship; alienage; application, for 
-^potential benefits; death; paternity;- pregnancy; principal earner sta- 
-. tus and work history; relationship; windfall/lump sum payments; and 
-transfer of assets. ►
-Information that is subject to frequent change must be reverified 
-at redetermination, at times-of reported changé, or whenever the 
-Department receives information that a change has, or may have 
-occurred that affects continued eligibility. Such factors include but 
-are not limited to bank deposits; personal needs allowance (PNA) 
-accounts; cash on hand; the continued .nature of a parent's absence; 
-court-ordered child-support payments; medical expenses; health 
-insurance coverage; incapacity; income; IRA's, Keogh's and pension 
-plans; securities; unemployment or underemployment; and work-related 
-expenses, i.e., dependent care.
-Other factors are subject only to occasional change and therefore 
-need only be reverified at the time of a reported chance or whenever the 
-Department has reason to believe that a change has or may have occurred 
-or which verification is required. Such information incluaes but is 
-not limited to, the cash surrender value of life insurance; thè fair 
-market and equity value of real estate and vehicles; living arrangement- 
-the reason for a parent's continued absence; temporary absence; residen­
-ce; joint ownership of assets; and inaccessibility of assets.
-Chapters 503, 504 and 505 contain information reoardin g specific 
-eligibility factors (including those not mentioned in thi s section); 
-the acceptable verification of those eligibility factors- and the fre-
-quency with which they must be. verified.
-The provisions of this section shall not apply whenever verifica­
-tion of an eligibility factor is required because the originally sub- 
-mi Lted documentation is missing or has been destroyed.
-“ 171
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. by S.L. 749
-MEDICAL ASSISTANCE
-THE ELIGIBILITY PROCESS
-Rev. 11/85 Chapter 502(1 of 2) Pace 502.440
-502.440: Methods of Verification
-The acceptable sources of verification are detailed in the sections of 
-these regulations where the eligibility requirement is stated. The 
-method of verification differs depending upon the nature of the infor­
-mation.
-If one method of verification is preferred to another, the preferred 
-method is stated. ^
-Method of verification include original documents, collateral con­
-tacts, and self-declarations.
-(A) Original Documents
-When the verification is an original document, a photocopy of the 
-document must be made, if possible.
-If the circumstances prevent the photocopying of a document and a 
-copy is not available, the worker must record in the case record 
-the date and source of the document, a summary o'f its contents- 
-and the date the sunmary was made. The applicant or recipient 
-must be permitted to keep the original document.
-(B) Collateral Contact
-Collateral contact is verbal or written confirmation of a house­
-hold's circumstances by a third party, and it may be used to 
-verify certain types of.information. The worker must obtain 
-written consent from the applicant or recipient for each contact 
-exceptas specified in subsection 502.130(F). If the applicant ’ 
-or recipient refuses to allow the Department to verify infor­
-mation by contacting a third party, assistance must be denied or 
-terminated unless the applicant/recipient proviaes alternative 
-verification.
-Statements from third parties may be accepted in person, throuah 
-the mail, and over the phone.
-The worker must evaluate the acceptability of the statement as 
-verification of the particular information.
-The worker must record the date on which the statement wa< mad*
-172
-___________________106 CHR: DEPARTMENT OF PUBLIC WELFARE____________________________
-Trans. by S.L.749
-MEDICAL ASSISTANCE
-THE ELIGIBILITY PROCESS Chapter 502
-Rev. 11/35_____________________________________________ (2 of 2) Page 502.44Q
-(C) Self-Declarations
-A self-declaration is a written statement of fact that may be 
-given by the applicant/recipient or by a third party who is famil­
-iar with the circumstances of the applicant/recipient.
-A self-declaration may be accepted as verification of the 
-following eligibility factors when the applicant/recipient has 
-taken all necessary steps to obtain the documentary evidence 
-required by Chapters 503, 504, and 505 and the original document 
-is not available: the continued nature of and reason for a 
-parent's absence, cash on hand, inaccessibility of joint bank 
-accounts and securities, unemployment of the prinicipal earner, 
-age, relationship, Canadian-born Indian status., paternity, health 
-insurance coverage, temporary absence and good cause for refusing 
-a bona fide offer or employment or training for employment.
-The self-declaration must be filed in the case record.
-✓
-173
-106 CMR: 502:
-Chapter 502 is amended by adding a New Section 502.450 which 
-reads as follows.
-502.450: Time Standards for Verifying Continued Eligibility
-The recipient is responsible for providing verification of those 
-eligibility factors that have not previously been verified as well as 
-those that are subject to variation in accordance with Section 
-502.430. The recipient is responsible for cooperating with the worker 
-in obtaining verif ication(s) of continued el.igibi lity, or, for pro­
-viding an acceptable reason for the unavailability of the 
-verification(s) within ten calendar days of the worker's request.
-The following are acceptable reasons for unavailability:
-(A) the verification is dependent -on a third party and the recipient 
-has taken all necessary steps on his/her part to obtain it;
-(B) illness or incapacity of the recipient or other family member has 
-delayed provision of the required verifications(s);
-(C) the recipient was not adequately informed of his responsibility 
-to provide the required verification(s);
-(P ) the recipient was not informed of the specific documents,
-including alternative -verification(s), required to verify the 
-eligibility factor; or
-(E) other circumstances beyond the control of the recipient.
-If one of the above situations applies, the recipient will be 
-informed of alternative verification methods, including self declara-. 
-tion, in accordance with Section 502.440 and allowed an additional ten 
-calendar days to meet his verification responsibility. The worker 
-shall also offer assistance in obtaining any requested documents 
-and/or shall use collateral contact as a means of verification in 
-accordance with subsection 502.440(C).
-If the benefits of any member of the assistance unit are terminated 
-due to the lack of verification(s) needed to make a determination of 
-eligibility, the recipient must be sent a written notice of adverse 
-action. (See Section 502.500: Notifications.) The written notice 
-* must contain a statement informing the recipient that a second eligi­
-bility determination will be made if the absent verifications and any 
-verifications required by changes in circumstances that have occurred 
-in the interim are submitted in the thirty calendar days following the 
-termination date. If the recipient is subsequently determined eli­
-gible, assistance is authorized retroactive to the date of termination 
-provided the verification(s) demonstrate continuous eligibility or 
-retroactive to the aate all eligibility factors are met, whichever is 
-1ater.
-174
-106 CMR: 502.500 is amended by striking the first and the third paragraph 
-and inserting the following to replace them.
-The a p p l i c a n t  or  r e c i p i e n t  s h a l l  be provided with w r i t t e n  n o t i c e  o f  
-any' a c t io n  to  be taken by the Department concerning any member o f  the 
-f i l i n g  u n i t  f o r  whom a s s i s t a n c e  has been r e q u es te d .
-If an adverse action is the result of the lack of verifications 
-needed to make a determination of eligibility, the written notice must 
-also contain a statement informing the applicant or recipient that a 
-second eligibility determination will be made based on the date of 
-application if all required verifications are submitted within thirty 
-calendar days of the date of termination or the date of the denial 
-notice.
-Regula tory  A utho r i ty :  General Laws C. 18, s .  10
-v u , u jlìli.; -TZZLLLtr m  J&ÌZ3 1539
-01
-REGULATION FILING AND .PUBLICATION
-1. REGULATION CHAPTER NUMBER AND HEADING: 106 CMR1___503._20q.-_ Medical Assistance^
-B a s i c  E l i g i b i l i t y  Requirements  ( S . L .  749) __________________________________________
-2. NAME OF A G EN C Y : Department o f  P u b l i c  We.lf.ara----------------------------------------- --- — —
-:j. R E A D A B L E  L A N G U A G E  S U M M A R Y :  State the general purposes and requirements of this regulation 
-as well as the persons, organizations and businesses affected.
-i A ¡.RUE CC.PY ATTEST-»
-|j ■ . •’ , / r  ' r. . -a- •
-/ ; J  w
-See a t t a c h e d a ^
-MICHAEL JOSEPH CONNOLLY 
-'i SECI.E7A3Y OF 17TE
-DATE '</ - ClET\ c  >
-4. AGENCY CONTACT FOR AD D ITIO NAL INFORMATION: Policv and Procedure Unit
-Address* 180 Trenont St.. Boston, MA 02111________ Telephone 574-0403
-5. STATUATORY AU TH O RITY : ______ '..aw*. C_____________1£_S___LC___________________________________
-The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: M^arhnsetts Register Number Supplemental 497 D ate L2/5/85__________
-Code of Massachusetts Regulation Volume_____ 5 Page ______ -_____________
-7. EFFECTIVE DATE: 12/<?/85__________________________________________
-S. FISCAL E F F E C T  S T A T E M E N T  Section 5: Estimate the fiscal effect of this regulation including that 
-on the public and private sector, for the first and second year, and a projection over the first five-year 
-period, or a statement of no fiscal effect:
-See attached
-October 30. 1985
-Fiscal Impact Statement
-The changes in the v e r if ic a t io n  requirements fo r  Medicaid-only, as set forth 
-in the attached le t te r ,  w i l l  have minimal f is c a l im plications, which are 
-explained below.
-The change may resu lt in additional costs o f up to S246.000 annually because 
-i t  allows Medicaid-only applicants or recip ients to receive r e t r o a c t iv e  
-Medicaid benefits i f  th e ir case:
-o was o rg in a lly  denied or terminated due to the lack o f v e r if ic a t io n s , 
-and
-o they submit a l l  m issing v e r fica tion s  within th ir ty  calendar days 
-o f the date o f the denial notice or termination date.
-The period  o f  r e tro a c t iv ity  w il l  not exceed 30 days, since retroactive 
-Medical Assistance may only be authorized back to the o r ig in a l date ,  of 
-termination or denial. Based on information contained in the Department's 
-2290 closing report, i t  is  projected that approximately 70 cases po ten tia lly  
-'w i l l  be e l ig ib le  fo r  th is re troactive  coverage each month. As shown below, 
-th is could resu lt in  additional Medicaid expenditures o f up to S246.000 
-annually.
-$246,000 * = $180,000 $66,000
-Total Annual Cost cost o f cost o f 
-fam ilies e ld erly  
-L children L disabled
-$180,000 60 x $250 X 12
-Cost o f fam ilies Cases/mo. Avg. cost/ no. o f 
-and children consisting case/'month months
-o f fam ilies 
-L children
-x 12
-S66.000 10 x $550
-Cost o f e ld erly  Cases/mo. Avg. cost/ no. o f 
-and disabled consisting case/month months
-o f e ld erly  
-and disabled
-l:t (
-106 CMR: 503.200 is amended by striking the entire Section and inserting the 
-following as 503.200.
-503.200: Citizenship and Alienage 
-(A) Requirements
-To be eligible for Medical Assistance, an applicant or recipient 
-must be one of the following:
-(1) A citizen of the United States: i.e., any individual born in 
-the United States or its territories; born of a parent who 
-is a U.S. citizen; or naturalized; or
-(2) An individual who is not a citizen but who:
-a. has been lawfully admitted for permanent residence; or
-' b; is permanently residing in the United Spates under color 
-of law.
-Aliens lawfully admitted for a temporary purpose, such as stu­
-dents,. visitors and diplomats, are not eligible.
-(B) Verification of Citizenship ✓
-The verification of citizenship is mandatory. Citizenship shall 
-• be verified by one of the following:
-(1) birth certificate;
-(2) baptismal record;
-(3) United States passport;
-(4) hospital birth record;
-(5) voter registration;
-(6) court records;
-(7) naturalization certificates;
-(8) U.S. Citizen Identity Card 
-(INS Form 1-179); or
-(9) U.S. Citizen Resident's Card 
-(INS Form 1-197).
-178
-MEDICAL ASSISTANCE 
-BASIC ELIGIBILITY REQUIREMENTS Chapter 503
-_______(2 of 3) Page 503.200
-Rev. 11/85
-(c) Verification of Alien Status
-The status of an alien must be verified.
-(1) The status of a person lawfully admitted for permanent resi­
-dence is verified by:
-a. An "Alien Registration Receipt Card" commonly referred 
-to as a "Green Card" (INS Form 1-151 or INS Form 1-551 
-(Blue printing superimposed over a white background)),
-b. A "Re-entry Permit" used for travel purposes by persons 
-who have been issued the INS-1-151 or the INS-I-551;
-c. An official document tincluding a receipt showing a 
-request for replacement) from INS verifying that the 
-alien has applied for a replacement 1-151 or I-55i in 
-the event of loss or theft; or
-d. Any other official document from INS that indicates 
-permanent residence status.
-(2-) Verification of the status of a person permanently residing 
-under color of law can be made by producing an Arrival 
-Departure Record (Form 1-94) with one of the following nota­
-tions :
-a. "Refugee-Conditional Entry" (pursuant to Section 203(a)
-(7) of the Immigration and Nationality Act (INA);
-b. "Refugee-Paroled" (pursuant to Section 207 (c) of the 
-INA, in effect after March 31, 1980);
-c "Paroled-For Indefinite Period" (pursuant to Section 212
-(d) (5) of the INA (A Form 1-94 endorsed to show paroie 
-for a specified period is not acceptable with the sole 
-exception of those individuals indicated in (e., f., 9*» 
-and (3) d. below);
-d. "Political Asylum Granted" (pursuant to Section 208 or 
-the INA);
-e. "Cuban/Haitian Entrant" (status pending) or the initials 
-"00E" or the words "Outstanding Order of Exclusion";
-f. "Citizen of Cuba" either entered in USA or paroled 
-after April 20,. 1980; or
-g. "Citizen of Haiti" granted "Voluntary Departure status 
-or paroled. (This person must have been in INS pro­
-ceedings as of June 19, 1980).
-179
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans by S.L. 749 
-MEDICAL ASSISTANCE
-BASIC ELIGIBILITY REQUIREMENTS Chapter 503
-Rev. n/R5______ (3 of 3) Page 503.200
-(3) Additional verification(s) of the status of a person per­
-manently residing uder color of law includes but is not 
-limited to the following:
-a. Documentation from INS (including a receipt showing a 
-request for replacement) verifying that the alien has 
-applied for a replacement 1-94, in the event of loss or 
-theft;
-b. Documentation from INS verifying a grant of indefinite 
-voluntary departure or an indefinite stay of depor­
-tation;
-c. Documentation of continuous residence since June 30,
-1948 such as rent receipts, library cards, bank- . 
-accounts, insurance policies, church membership, or 
-affidavit of a third person;
-d. Documentation that there has been contact with INS and 
-INS is not currently contemplating enforcement of the 
-deportation proceedings against the persons listed 
-below:
-. an alien whose non-immigrant visa has expired;
-. an undocumented alien who has notified INS of his/her 
-presence;
-. an alien who has a pending request with INS for indef­
-inite voluntary departure, deferred action status or 
-stay of deportation;
-. a non-Cuban/Haitian entrant whose 1-94 is endorsed to 
-show parole for a specified period;
-. a Cuban/Haitian who entered the USA prior to 10/10/80;
-. an individual whose application for political asylum 
-is currently pending with INS or an Immigration Juage.
-Regulatory Authority: General Laws C. 18, s. 10
-'  IS O
-U i  i i 2 rn Jit :Ear±riiE£iiE 1540
-< -V *v ¡ o
-; s! ~l —, .;=r , -)S ~. j 01
-^t\,  f<1 M# •<  - 7/ j
-REGULATION FILING AND. PUBLICATION
-1. R E G U L A T I O N  C H A P T E R  N U M B E R  A N D  HEADING: 106 CMR: ■ B04.320. 504.400. 504~<1^ —  
-504.420, 504.430, and 50^.440 - Medical. Assistance - Categorical Requirements ( S . L . 7 4 T
-2. N A M E  O F  A G E N C Y : npnartmpnt of Public Welfare,
-3. R E A D A B L E  L A N G U A G E  S U M M A R Y :  State the general purposes and requirements ot this regulation 
-as well as the persons, organizations and businesses affected.
-A TEUE CC?Y ATTEST.
-- - -
-See attached ] " 0  ' '
-■ MICHAEL JOSEPH CCN N TJ.' 
-SECRETARY OF OT 'T
-i
-P-te-W ^ cle;ix
-4. ' A G E N C Y  C O N T A C T  F O R  A D D I T I O N A L  INFORMATION: Policy and Procedure Unit.----
-Address- ’ 130 Trenont St., Boston, MA 02111_________ _ Telephone -----574-0403----- ----
-5. S T A T U A T O R Y  A U T H O R I T Y :  ----- r-°HPra1 !awc..C— 13 S . IQ ------------------------- -----
-The Regulations Division will complete the following 6. and 7.
-6. PUBLICATION: Massachusetts Register Number-- Supplemental .491— Date-- LL5/85------------
-Code of Massachusetts Regulation Volume---- 1----- Page ---------------------
-7. EFFECTIVE DATE: _______ 127^/85----- ----------------------------------- ■
-8 FISCAL E FFECT S T A T E M E N T  Section 5: Estimate the fiscal effect of this regulation including that 
-^ p u b l i c  A I p A a c «  ««or. for th. fix« and second year, and a pro««,on over rhe fu-st f,ve.year
-period, or a statement of no fiscal effect:
-See attached
-181
-October 30. 1985
-Fiscal Impact Statement
-The changes in the verification requirements for Medicaid-only, as set forth 
-in the attached letter, will have minimal fiscal implications, which are 
-explained below.
-The change may result in additional costs of up to S246.000 annually because 
-it allows Medicaid-only applicants or recipients to receive retroactive 
-Medicaid benefits if their case:
-o was orginally denied or terminated due to the lack of verifications; 
-and
-o they submit all missing verfications within thirty calendar days 
-of the date of the denial notice or termination date.
-The period of .retroactivity will not exceed 30 days, since retroactive 
-Medical Assistance may only be authorized back to the original date of 
-termination or denial. Based on information contained in the Department's 
-2290 closing report, it is projected that approximately 70 cases potentially 
-will be eligible for this retroactive coverage each month. As shown below” 
-this could result in additional M.edicaid expenditures of up to S296.000 
-annually.
-S246.000" * = S180.000 566,000
-Total Annual Cost cost of cost of 
-f amilies elderly 
-& children & disabled
-5180,000 60 X S250 X 12
-Cost of families Cases/mo. Avg. cost/ no. of 
-and children consisting case/month months
-of families 
-L children
-S66,000 10 x 5550 X 12
-Cost of elderly Cases/mo. Avg. cost/ no. of 
-and disabled consisting case/month months
-of elderly 
-and disabled
-' I S 2
-106 CMR: 504.320 is amended by striking the entire Section and inserting the 
-following as 504.320.
-504.320: Living Arrangement
-A de’pendent child must live with a relative responsible for his or 
-her day to day care and control in a place of residence maintained as 
-a home. The child is considered to be living with the relative so 
-long as the relative has physical possession of the child, except for 
-temporary absences as described in paragraph (1) of this Section, 
-even if the child is under the jurisdiction of 'the court (for example, 
-receiving probation services or protective supervision) or legal 
-custody is held by an agency.
-(A) Requi rements
-(1) The child and the relative are considered to be living 
-together in the home even though either the child or the
-’ relative is temporarily absent from the home so long as- 
-the relative continues to excercise responsibility for the 
-day to day care and control of the child. Absences may 
-include attendance at educational institutions or spe­
-cialized schools, hospitalization, employment, visits, and 
-similar, situations of a temporary nature. A child who 
-spends time with a second parent as a result of a shared 
-custody agreement .is not excluded from eligibility under 
-this requirement. Regardless of a shared custody arrange­
-ment, only one of the child's natural or adoptive parents 
-may be the eligible grantee-relative for that child at any 
-one time.
-(2) The child is not considered to be living with the relative 
-if the relative does not have physical possession of the 
-child or if the child has been voluntarily placed
-under M.G.L. c.119 §23(A) or is in the care or custody of 
-a public or licensed private agency pursuant to any tem­
-porary or final court order under M.G.L. c.119.
-(3) The child will be considered to be living with the relative 
-through the end of-the month in which the child is removed 
-from or leaves the home of the relative. If the child, 
-while still under the jursidiction of a court or the care 
-or custody of an agency as described in this Section, 
-returns to the home of the relative and it is exDected, 
-subject to verification, that the child will remain in the 
-home for more than thirty consecutive days, the child is 
-considered to be living with the relative.
-(4) The child will be considered to be living with the relative 
-through the end of the calendar month in which the child 
-was admitted to a long-term care medical facility (e.g. 
-pediatric nursing home or psychiatric hospital). The child 
-is not considered to be living with the relative in the 
-subsequent months in which (s)he is receiving long-term 
-care.
-l s x
-106 OMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. MEDICAL ASSISTANCE 
-CATEGORICAL REQUIREMENTS Chapter 504 
-(2 of 2) Page 504.320Rev. 11/85
-(B) Verification
-The living arrangement of the child and the grantee relative 
-shall be verified only when the worker receives information that 
-is contradictory to or inconsistent with1 that contained in the 
-case record.
-If verification is necessary, living arrangement is verified by 
-school records showing the address of the child and the name o 
-the relative who is responsible for the child. If this infor- 
-' nation is not available, living arrangement is verified by any 
-one of the fol1owing:
-(1) hospital or clinical records;
-(2) Public Housing Authority records;
-(3) court support orders;
-(4) signed physician's statement;
-(5) juvenile court records;
-(6) Department of Social Services or Department of Youth 
-Services records;
-(7) voluntary social service agency records;
-(8) Head Start Program records; or
-(9) Day Care Center records.
-184
-106 CMR: 504 400, 504.410, 504.420, and 504.430 are amended by the entire
-Sections and inserting the following as 504.400, 504.410, 504.420, and
-504.430.
-504.400: Deprivation
-Except as noted in 504.120(B), as a condition of eligibility for 
-MA/AFDC, the dependent child must be deprived of the care or support 
-of at least one parent through death, continued absence, physical or 
-mental incapacity or through the unemployment of the parent who is the 
-principal earner, as defined by Section 504.440, regardless of whether 
-the parents are or ever were married to each other. If the depriva­
-tion factor is not met, the parent(s) may be ineligible. However, any 
-members of the household under 21 years of age (including the parents) 
-may be eligible for MA-Under 21.
-Deprivation can be established only with regard to the child's 
-natural or adoptive parent. A stepparent may elect to be included in 
-the assistance unit as a needy spouse of the natural or aaoptive 
-parent without regard to the deprivation factor. If the stepparent 
-is included in the assistance unit, his/her income and assets must be 
-counted.
-504.410: Death
-(A) Requirements
-A child may be considered deprived of care or support on the 
-basis of the death of either parent.
-(B) Verification
-Death shall be verified at application or when necessary to 
-establish death as the deprivation factor. The preferred 
-source of verification of death is the death certificate. If 
-this is not available, death is verified by one of the 
-following:
-(1) a signed statement from the funeral director;
-(2) Veterans Administration (VA) records;
-(3) hospital records;
-(4) records of other medical or long-term care institutions;
-• (5) military service records;
-(6) police records;
-(7) Social Security Survivor's claim records; or
-(8) a newspaper death notice that clearly identifies the 
-i ndi vi dual.
-185
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans . by S -L.
-MEDICAL ASSISTANCE 
-CATEGORICAL REQUIREMENTS Chapter 504 
-Rev. 11/85_______ (1 Of 4)
-Paae 504.420
-504.420: Continued Absence 
-(A) Requirements
-(1) The continued absence of a parent constitutes deprivation 
-when the absence interrupts or terminates the parent's func­
-tioning as a provider of maintenance, physical care or 
-guidance of the child, and the known or indefinite duration 
-of the absence prevents the parent's performance of this 
-function. An absence is of a continued nature if it has 
-lasted, or can be expected to last, for a period of at leaSL 
-twenty days.
-(2) A child is also considered to be deprived of parental sup­
-port by reason of continued absence when: (a) the parent 
-has been convicted of an offense and is under sentence oi 
-the court; (b) the parent" is complying with the sentence 
-that requires unpaid public work or community service during 
-working hours; and (c) the parent is permitted by the court 
-to live at home while serving the sentence.
-(3) A child is considered not to be deprived of parental support 
-by reason of continued absence if the parent's absence is 
-occasioned solely by the performance of active duty in the 
-uniformed services of the United States. The uniformed ser­
-vices are the following: Army, Navy, Air Force, Marine 
-Corps, Coast Guard, National Oceanic and Atmospheric 
-Administration, and the Public Health Service of uhe United 
-States.
-If the parent who is absent due to active duty in the uni­
-formed services was living with the family prior to the 
-current absence, it shall be assumed that the current 
-absence is due solely to active duty in the uniformed ser­
-vices. If the absent parent has served in a succession of 
-aeographic locations with no interruption in service, .̂he 
-living arrangement that existed prior to the start. of the 
-absence will”be used to determine whether the absence is due 
-solely to active duty in the uniformed services.
-The applicant or recipient may rebut this presumption by 
-presentina verification that divorce, annulment, or separa­
-tion proceedings have been started or documentation of aban­
-donment of the chiId(ren) from the appropriate branch of the 
-uniformed services.
-A parent who is either Absent Without Leave (AWOL) from the 
-uniformed services or incarcerated by the uniformed services 
-is not considered to be absent due solely to active duty in 
-the uniformed services and may be considered an absent 
-parent.
-ISO
-106 CMR: DEPARTMENT OF PUBLIC WELFARE____________________
-Trans. 0y 5.L. 749
-MEDICAL ASSISTANCE
-CATEGORICAL REQUIREMENTS Chapter 504
-Rev. 11/85 (2 of 4)______Page 504.420
-(B) Verification
-The continued nature of the absence of the parent, the reason for 
-the absence, and the fact that the absence has lasted or clearly 
-can be expected to last for a period of at least twenty days 
-must all be verified.
-(1) The continued nature of the absence of the parent
-must De verified at application or*hen establishing con­
-tinued absence as a deprivation factor; at subsequent rede- 
-terminations; and whenever the Department has reason to 
-question the continued absence of the parent. Acceptable 
-verification is a current signed and dated statement from 
-the applicant or recipient-Stating the date the parent left 
-the home and that (s)he continues to be absent from the 
-home.
-(2) The reason for the absence must be verified at application 
-* or when establishing continued absence as a deprivation
-factor. If the reason for the absence is unchanged, it does 
-- not have to be reverified. Any of the following sources, as 
-appropriate, may be used to verify the reason for the 
-absence.
-a. In cases of incarceration, deportation, institutionali­
-zation, divorce, legal separation, annulment, orders for 
-separate support, or where a complaint for divorce or 
-separate support has been filed, official records are 
-verification of the reason for the absence. Aqceptable 
-official records include those from a court, correc­
-tional institution, hospital, or the Immigration and 
-Naturalization Service.
-b. In cases of spousal or child abuse in which the abused 
-spouse and children have left the home, documentation of 
-the initiation of court action is acceptable verifica-
-• tion of the reason for the absence.
-c. In all other cases, the reason for the absence is 
-verified by evidence of the parent's residence outside 
-the home or by written statements by persons having a 
-professional relationship with the applicant or recipient 
-that support his or her claim about the absence.
-d. If none of the above verifications are available, the 
-reason for the absence is established and verified by 
-the applicant's or recipient's signed and dated state­
-ment that the parent has left the home.
-■ 187
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Tran’s, by S.L. 749 
-MEDICAL ASSISTANCE 
-CATEGORICAL REQUIREMENTS Chapter 504 
-(3 of 4) Page 504.420
-Rev. 11/85_________
-(3) If the reason for the absence can be verified by one of the 
-sources listed in (2) a., b., or c. above, it may be expected 
-to last for a period of at least twenty days. If none of 
-those verifications is available, an absence of less than 
-twenty days is verified when it has lasted twenty days. If 
-such an absence does prove to be continued, the deprivation 
-requirement is met on the first day of the absence and 
-MA/AFDC may be provided retroactively in accordance with 
-Section 502.130(A): Application Activities and Section 
-502.160: Date of Eligibility.
-(4) In cases where continued absence is due to a parent s per­
-forming court ordered public service, documentation from the 
-court or probation office is necessary to verify (a) that 
-the parent has been convicted of an offense and has -been 
-sentenced to unpaid public work or community service, (bv 
-that the parent is allowed to live at home, and (c) the 
-duration of the sentence. Also, documentation from the 
-agency is necessary to verify that the parent is currently 
-performing the service*
-(5) To determine if an absence is due solely to active duty in . 
-the. uniformed services, it must be- determined whether the
-' absent parent was or was not living with the family prior to 
-the current absence. Any of the following verifications is 
-acceptable provided the address of each parent at the time 
-of the start of the absence is verified.
-a. a signed statement from a landlord unrelated uO vhe 
-applicant or recipient or the absent parent;
-b. church or religious institution records;
-c. uniformed service records;
-d. utility company records;
-e. voter registration records;
-f. motor vehicle license or r e g istrati on;
-g. employment records; or
-h. hospital or clinical records.
-■* 1 SS
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-. L .  749
-MEDICAL ASSISTANCE 
-CATEGORICAL REQUIREMENTS Chapter 504 
-Rev. 11/85 (4 of 4) Page 504.420
-If the above verifications show that the family and the 
-absent parent were living together prior to the current 
-absence, the current absence shall be considered to be due 
-solely to active duty in the uniformed services and the 
-child(ren) shall not be considered to be deprived of paren­
-tal support. The applicant or recipient may rebut this pre­
-sumption by providing one of the verifications listed 
-below:
-a. Divorce documents;
-b. Legal separation documents; 
-c Annulment documents;
-d. Orders for separate support;
-e. Complaint for divorce or separate support;
-f. Uniformed service records tjiat verify the absent 
-parent's incarceration or AWOL status; or
-g. documentation of abandonment of the child(ren) from the 
-appropriate branch of the uniformed services.
-<-1
-ISO
-mfi c m : DEPARTMENT OF PUBLIC WELFARE.
-Trans, by 3.L. 749
-MEDICAL ASSISTANCE 
-CATEGORICAL REQUIREMENTS Chapter 504 
-Paae 504.430
-Rev. 11/85
-504.430j Physical or Mental Incapacity
-(A) Requirements
-A child is considered deprived of care or support if either 
-parent, both of whom are living in the hpme, has a physical 
-or mental handicap, illness, or impairment that substantially 
-reduces or eliminates the parent's ability to support or care o 
-the child. The condition must have existed, or be expected *.o 
-exist, for a period of at least thirty days.
-If an incapacity has existed, or is expected to exist, for a 
-period of six months, and when otherwise indicated, the app icant 
-or recipient must inquire about and, where appropriate, apply 
-Social Security Disability Insurance (RSDI).
-(B) Verification
-Incapacity shall be verified at application and at redeter- _ 
-urination or upon the expiration of the medical statement o. inca­
-pacity, whichever is earlier.
-Verification of incapacity is mandatory and shall be one of the 
-following:
-(1) evidence of eligibility for Social Security Disability 
-Benefits (RSDI) or Supplemental Security Income (SSI) disa­
-bility benefits;-
-(2) approval by the State Medical Review Team (SMRT); or
-(3) the written statement of a Competent Medical Authority as 
-defined in subsection 501.500(J), dated within forty-five 
-days of the date of application or the date the reaeter- 
-mination form is received in the local office. The state­
-ment must indicate the expected duration of the incapacity.
-190
-106 CMR: 504.440 is amended by striking the first paragraph and inserting the 
-following in its place.
-A dependent child is considered deprived of care or support if the 
-naturalPo? adoptive parent who is the principal earner is unemployed, 
-b o r d e r  for the principal earner to be considered unemployed for elv 
-gibility purposes! (s)he shall: be unemployed or underemployed; have 
-a work history; have applied for unemployment compensation, if app 
-cable; and have not refused a bona fide offer of emp oyment or 
-training for employment without good cause within thirty days.
-106 CMR: 504.440 is amended by striking 
-in its place.
-(2) Verifications
-Verification of unemployment o'r underemployment is mandatory 
-at application, at redetermination or when necessary to establis 
-the deprivation factor.
-The applicant's or recipient's declaration containing the 
-necessary information about employment status shall be suf­
-ficient verification.
-Verification of underemployment showing the number of hours 
-employed is mandatory and shall be by pay stubs or by a 
-written statement from the employer or former employer.
-106 CMR: 504.440 is amended by striking (C) (2) and inserting the following 
-in its place.
-(2) Verification
-Work history shall be verified at application or when 
-necessary to establish the deprivation >actor.
-Work history shall be verified by pay stubs, W-2 forms, a
-written statement from a former employer(s), documents from
-an employment agency, or business records from seh- 
-employment.
-The Department shall verify participation in the Community 
-Work Experience Program or ET or its predecessor.
-191
-504.440 i s  f u r t h e r  amended by s t r i k i n g  (D) and (E) and i n s e r t i n g  
-106 CMR:
-the fo l low in g  as  (D) and (E ) .
-(0) Unemployment Compensation
-(1) Requirements
-The principal earner must here applied for any unemployment 
-Compensation to xhich (s)he may be entitled.
-(2) Verification
-Ad p Iication for Unemployment Compensation shall be v^ fled 
-«  application or when establishing unemployment as the 
-deprivation factor. Verification is mandatory an snail be
-o b t a i n e c T b ^ t h e  applicant/recipient or^through c o l l a t e r a l  
-"contact by the worker.
-Bona Fide Offer of Employment and Good Cause
-(£)
-(1) Requirements
-The principal earner-may not- have refused a bona fide offer
-thirty day periodprior to tne t i t s l 
-Assistance eligibility.
-(2) Verifi cations
-food cause shall be verified at application and when necessary 
-?o estaïllsn the deprivation factor in accordance «i.h tne 
-provisions of subsection 307.180(B).
-Regulatory Authority: General Laws C. 18, s. 10
-! 92 1541
-»«¿-4 ■
-U - U - rr: r?TT:=
-> )
-I _ w  *V 'i r \  ¡.a d  I  CovY A : 'I c io
-• * | i  j L T v i
-•y 5--------- 0  of #t=
-‘¿ f T
-%V$7 /.? - MICHAEL JOSEPH CONNOLLV 
-c. \  vv  * j SECRETARY OF 37,"TE
-[OATE A '  CLET( ___
-REGULATION FILING AND
-1. REGULATION CHAPTER NUMBER AANNmD  HHrE A' nJT1NNGU- .--m--f-i- -O--M-R--: ----5--0-5--.1--0-0--,- --5-0-5--.-1-1--0-,- - 505.120̂ ----
-„ « r W  n n  ‘505.160; 505.170, 505.200, 505.210-, 505.220 - Medical A s s i s t a n c e  - F in a n c i£  
-505.130, 50b. 15Uj------------------------- ■— - Requirements  (S.L.749 )
-2. NAME OF AGENCY: ______Department nf PuhU’f Welfare---------------- ---------------- ’
-3 .READABLE LANGUAGE SUMMARY: State the general purposes and requirements ot this regulation 
-well as the persons, organizations and businesses atfected.
-This  S t a t e  L e t t e r  t r a n s m i t s  changes to  -the Medical A s s i s t a n c e  Program V e r i f i c a t i o n  
-p r o ces s -  \
-__ _______ TMmrM.M^Tnw, P o l i c v  and Dr o c e d ' j r e  Uni t
-4. AGENCY CONTACT FOR AD D ITIO NAL INFORMAxION. -------------- -----------------------------
-Addressc:. 180 Trenont St.. Boston, HA 02111____________. Telephone -----57£-0£03----
-5. STATU ATORY AU TH O RITY: _ C o n o » ’ ?  1 I r  1 R g . 1 0
-The Regulations Division will complete the following 6. and <.
-6. PUBLICATION: Massachusetts Resister Number Supplemental «»>7__p.t «_m sIai.
-Code of Massachusetts Regulation Volume rage
-7. E F F E C T I V E  D A T E :  ------- 12/* ^ - --------------------
-8 -
-period, or a statement of no fiscal effect:
-See attached
-October 30, 1985
-Fiscal Impact Statement
-The changes in the verification requirements for Medicaid-only, as set forth 
-in the attached letter, will have minimal fiscal implications, which are 
-explained below.
-The change may result in additional costs of up to $246,000 annually because 
-it allows Medicaid-only applicants or recipients to receive retroactive 
-Medicaid benefits if their case:
-o was orginally denied or terminated due to the lack of verifications- 
-and
-o they submit all missing verfdcations within thirty calendar days 
-of the date of the denial notice or termination date.
-The period of retroactivity will not exceed 30 days, since -retroactive 
-Medical Assistance may only be authorized back to the original date of 
-termination or denial. Based on information contained in the Department's 
-2290 closing report, it is projected that approximately 70 cases potentially 
-will be eligible for this retroactive coverage each month. As shown below, 
-this could result in additional Medicaid expenditures of up to $246,000 
-annually.
-$246,000 k = $180,000 $66,000
-Total Annual Cost cost of cost of 
-families elderly 
-& children L disabled
-S180.000 60 X $2p0 X 12
-Cost of families Cases/mo. Avg. cost/ no. of 
-and children consisting case/month months
-of families 
-& children
-S66.000 10 x $550 X 12
-Cost of elderly Cases/mo. Avg. cost/ no. of 
-and disabled consisting case/month months
-of elderly 
-and disabled
-106 CMR: 505.100 is amended by striking the entire Section and inserting the 
-following as 505.100.
-505.100:. Countable and Noncountable Assets —
-Countable assets are all assets that are considered for eligibility 
-determination. Noncountable assets are all assets that are exempt from 
-consideration. All assets are considered countable unless inac­
-cessible in accordance with Section 505.150 or unless exempted herein 
-Assets must be distinguished from income as defined in Section 505.¿UU.
-106 CMR: 505.110 is amended by adding the following sentence at the end of 
-the Section.
-SSI asset standards are used in determining the eligibility of an 
-individual or couple applying for Medical Assistance under the 
-Pickle Amendment.
-Trans, by S.L. 749
-MEDICAL ASSISTANCE 
-FINANCIAL REQUIREMENTS
-If the transfer was not in accordance with the provisions of 
-Section 505.120(B), the Department must demonstrate that the 
-app1i cant or reci Dlent had the intent of obtaining or maintaining 
-eligibility for Medical Assistance at the time of the trans.er.
-Elidibi1ity for Medical Assistance shall be denied or terminated 
-when the Department determines that the intent to obtain or main­
-tain eligibility for Medical Assistance existed at the time of 
-the transfer.
-In determining intent, the worker shall review all of the cir­
-cumstances surrounding the transfer. This_deterimination shall 
-include consideration of any of the following factors which may 
-be relevant to those circumstances:
-(1) whether the applicant/recipient had knowledge of the Medical 
-Assistance asset eligibility .requirements, including these 
-transfer of asset regulations;
-(2) whether given the applicant/recipient1s age, health, other 
-assets-and income,, and life expectancy, (s)he retained sur­
-firent assets at the time of the transfer to proviae for 
-his/her foreseeable needs for support and medical care,
-(3) whether the applicant/recipient was coerced or misled in any 
-way into making the transfer;
-(4) what the type, source and disposition of the trans*erred 
-asset were;
-(5) whether the applicant/recipient reported the transfer or it 
-was discovered through other means;
-(6) whether there was another reasonable purpose for uhe 
-transfer.
-(D) Eligibility Reinstatement
-An individual who is found ineligible or has become i n e l i g i b l e  
-because of a transfer of countable assets shall become e l i g i b l e  
-when:
-(1) (s )he incurs medical bills, for which (s)he is liable, equal
-to the countable value of the transferred asset and for 
-which government or insurance payments are not available, 
-provided that these bills may not also be used as incurred 
-medical expenses fbr the purpose of meeting any spenddown 
-liability; or
-( 2 ) twenty-four (24) months have elapsed since the month of the 
-transfer.
-196
-106 CMR: 505.120 is amended by striking the entire Section and inserting the 
-following in its place.
-505.120: • Transfer of Assets
-(A) Requi rements
-In determining assets available to an individual applying for or 
-receiving Medical Assistance, any asset, or interest in an asset, 
-owned by a member of the filing unit shall be considered 
-available if the individual assigned or transferred such asset or : 
-interest at less than fair market value in the preceding twenty- 
-four months for the purpose of obtaining or maintaining eligibi­
-lity for Medical Assistance, except as provided in this section, j 
-The value of such an asset or interest in the asset shall be the ; 
-equity value of the asset or interest in the asset at the time of 
-the transfer, less the amount of compensation received, if any.
-When funds are transferred from a bank account, of which the 
-applicant or recipient is a joint owner, the amount of the 
-applicant or recipient's ownership interest shall be determined 
-in accordance with Section 505.160(B). If, after the provisions 
-of Section 505.160(B) have been applied, it- is determined that \
-funds owned by the applicant or recipient were transferred with 
-his/her consent or knowledge, such transfer shall be deemed a 
-transfer by the applicant or recipient, regardless of who 
-actually transferred the funds, and the uncompensated value of 
-the amount transferred shall be considered under the provisions 
-of Section 505.120 (B) through (F). \
-(B) Exclusions i
-The Department shall document but not deny or terminate i
-assistance in the following situations: j
-(1) The filing unit's total countable assets, including the 
-equity value of the property transferred, is less than the ; 
-allowable asset limit. The value of the property at the
-time of the transfer is used in the calculation.
-(2) The applicant or recipient received adequate consideration
-for the value of the property at the time of the transfer. 
-Adequate consideration exists if: \
-a. the applicant or recipient received fair market value 
-for the asset;
-b. the transfer was made to satisfy a legally enforceable 
-debt;
-c. the transfer was made to reimburse someone other than a 
-legally responsible person for care or benefits provided 
-on the understanding that reimDursement would be made by 
-the applicant or recipient;
-d. funds were transferred to a separate and identifiable 
-burial account in accordance with subsection 505.170 (N).
-197
-106 CMR: 505.130 is amended by striking the second paragraph. There is no 
-replacement for this paragraph.
-106 CMR: 505.150 is amended by adding the following the-(B) (3) b.
-If the applicant or recipient is unable to obtain such a statement, he 
-may submit an affidavit stating that he does not have the co-holder s 
-consent.
-106 CMR: 505.160 is amended by striking the entire Section and inserting the 
-following as 505.160
-505.160: Counta~ble Assets
-Countable assets are all assets that must be included in the 
-determination of the total value of assets.
-Assets that shall be taken into consideration in determining total 
-countable assets include, but are not limited to, the following.
-(A) Cash
-(1) Requi rements
-Cash is currency, checks, or bank drafts in the possession 
-of, or available to, the filing unit.
-(2) Veri fication
-The amount of cash shall be counted at application, at rede­
-termination, and when a change is reported.
-The applicant's or recipient's declaration on the applica­
-tion or redetermination form stating the amount of cash 
-available to the filing unit shall be sufficient evidence.
-(B) Bank Deposits
-(1) Reoui rements
-Bank deposits are deposits in a bank, savings and loan insti 
-tution, or credit union or other financial institution.
-Bank deposits may be in the form of savings, checking or 
-trust accounts, term certificates or other types of 
-accounts.
-1 98
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 749 
-MEDICAL ASSISTANCE 
-FINANCIAL REQUIREMENTS Chapter 505 
-________(2 of 10) Page____ 505.160Rev. 11/85_______
-Funds in a bank account shall be considered available only 
-to the extent that the applicant or recipient has both 
-ownership of and access to such funds. The determination 
-of ownership of and access to the funds shall be determined 
-in accordance with Sections 505.140 and 505.150.
-(2) Verification of Account Balances
-Verification of the current balance of each account is man­
-datory at application, at redetermination, and at times of 
-reported change.
-The amount on deposit shall be verified by bank books or 
-bank statements that show the bank balance within forty- 
-five days of the date of application or the date the rede- 
-termination form is received in the local office.
-If at redetermiiiation the recipient states either orally or 
-in writing a balance of twenty-five dollars or less in an 
-account, other than a checking account, verification shall 
-not be required provided a balance of twenty-five dollars 
-or less was verified for the same account at the last eli­
-gibility determination and the account balance, in com­
-bination with other countable assets, would not affect 
-continued eligibility. The recipient's oral declaration 
-shall be recorded in the case record.
-If lack of either access to, or ownership of, funds in an 
-account is verified, the funds shat! not be considered a 
-countable asset.
-(C) Individual Retirement Accounts, Keooh Plans and Pension Funds 
-(1) Requi rements
-An Individual Retirement Account (IRA) is a tax deductible 
-savings account that sets aside money for retirement.
-Funds in an IRA are counted as an asset in their entirety 
-less the amount of penalty for early withdrawal.
-A Keogh Plan is a retirement plan established by a self" 
-employed individual. A Keogh Plan may be established for 
-the self-employed individual alone or for the self-employed 
-individual and his or her employees. If the Keogh Plan was 
-established for the self-employed individual alone, the 
-funds in the Plan are counted as an asset in their entirety 
-less the amount of penalty for early withdrawal. If the 
-Keogh Plan was established for employees who are not mem­
-bers of the filing unit as well as for the self-emDioyed 
-individual, the funds are not counted as an asset.
-1 < ) 9
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy S . L .  74$ 
-MEDICAL ASSISTANCE 
-FINANCIAL REQUIREMENTS Chapter 505 
-Rev. 11/85_________ (4 of 10) Page 505.160
-(2) Verification
-Verification of the current value of each security is man­
-datory at application, redetermination, and when a change 
-is reported. The number of securities owned shall be 
-substantiated by the written statement of the applicant or 
-recipient.
-Any one of the following shall be sufficient verfication of 
-the value of the security:
-a. a statement from the individual, corporation, licensed 
-stockbroker, bank or government agency that issued the 
-security;
-~b. a clipping from a current daily newspaper showing the 
-date and closing bid prfce;'
-c. a statement from any bank or other financial services 
-institution able to verify the current value of a par­
-ticular security; or
-d. documentation from a current financial publication.
-A claim that a particular security has no market value 
-shall be verified by one of the verifications listed above. 
-A claim that a security is inaccessible shall be -verified 
-in accordance with Section 505.150.
-(F) Cash Surrender Value of Life Insurance Policies
-(1) Requirements
-The cash surrender value of a life insurance policy is the 
-amount, if any, that the issuing company has agreed to pay 
-the owner of the policy upon its cancellation.
-a. AFDC-Related Filing Units
-The total cash surrender value of a 11 life insurance 
-policies owned by a member of an AFTTC-related filing 
-unit is a countable asset unless exempted for funeral 
-and burial expenses in accordance with subsection 
-505.170(N ).
-b. SSI-Related Filing Units
-If the total face value of all countable life insurance 
-policies owned by a filing unit member exceeds SI,500, 
-the total cash surrender value of al1 policies held by 
-that person is countable.
-' 200
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans”! oy S . O  ' ¡ ^  
-MEDICAL ASSISTANCE
-FINANCIAL REQUIREMENTS Chapter 505
-Rev. 11/85_________ (3 of 10) Paae 505.160
-Pension funds are retirement plans, established by 
-employers to provide benefit payments to their employees 
-upon retirement or disability. Pension funds that are 
-being set aside by an individual's current employer shall 
-not be countable as an asset. Pension funds from an indi­
-vidual's former employer shall be countable in their 
-entirety less any penalties for withdrawal provided such 
-funds are accessible. (See Section 505.150: Inaccessible 
-Assets. )
-(2) Verification
-Verification of the current value of the IRA, Keogh Plan or 
-pension fund is mandatory at application,, redetermination 
-and when a change is reported.
-The amount of the funds available to the applicant or recip­
-ient shall be verified by a written statement from the 
-financial institution or employer dated within forty-five 
-(45) days of the application date or the date the reoeter- 
-mination form is received in the local office.
-(D) Personal Needs. Allowance (PNA) Account 
-(1) Requirements
-A Personal Needs Allowance (PNA) Account is an account 
-administered by a long-term care facility on behalf of a 
-recipient.
--(2) Verification
-Verification of the current balance of the PNA account is 
-mandatory at application, reoetermination, and at times of 
-reported change.
-The amount in the PNA account shall be verified by a writ­
-ten statement from the bank or facility where the account 
-is maintained, dated within forty-five days of the applica­
-tion date or the date the reaetermination form is received 
-in the local office.
-(E ) Securities
-(1) Requirements
-Securities are stocks, bonds, options, futures contracts, 
-debentures, mutual ,and money market funas, shares, govern­
-ment, bank, corporate or promissory notes, and other finan 
-cial instruments. Tradeable securities are valued at the 
-most recent closing bid Drice, and nontradeable securities 
-are valued at current equity value. A security for which 
-there is no market or which is inaccessible in accordance 
-with Section 505.150 is noncountable.
-201
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 749 
-MEDICAL ASSISTANCE
-FINANCIAL REQUIREMENTS Chapter 505 '
-Rev. 11/85_________ ________ (5 of 10) Page 505.160
-The face value of burial insurance and the face value 
-of life insurance policies not having a cash surrender 
-value (e.g. term insurance) shall not be taken into 
-account in determining the total face value of life 
-insurance policies. Burial insurance is insurance 
-whose terms specifically provide that the proceeds can 
-be used only to pay the burial expenses of the insured.
-An individual may adjust the cash surrender value of life 
-insurance to meet the asset limitation. The Department shall 
-consider the cash surrender value amount an inaccessible asset 
-during the adjustment period.
-(2) Verifications
-The verification of the face value and cash surrender value 
-of all countable life insurance policies is mandatory at 
-application and when a change has occurred. Cash surrender 
-value must also be reverified at least once a year.
-The face value and cash surrender value shall be verified 
-by the Table of Loan and Cash Surrender Value amounts 
-located on the actual policy, or a written statement from 
-the issuing company or its representative. If the total 
-cash surrender value of all countable policies owned by the 
-filing unit, combined with the value of all other countable 
-assets, is within S150 of the asset limit, or if the policy 
-is paid up or has been in effect longer than the number of 
-years covered by the table, the cash surrender value must be 
-verified by a written statement from the issuing company or 
-agent.
-(G) Vehicles
-(1) Requirements
-AFDC and SSI Related
-One vehicle per filing unit shall be exempt from having its 
-equity value counted as an asset, proviaed it is used pri­
-marily for transportation purposes. The equity value of 
-all vehicles owned by the filing unit including vehicles 
-that are used primarily for recreational purposes such as 
-snowmobiles, boats, trailers, jeeps, vans and motorcycles 
-shall be countable. The exempt vehicle shall be the one 
-selected by the filing unit.
-202
-106 CMR: DEPARTMENT OF PUBLIC WELFARE___________________ L _
-749
-MEDICAL ASSISTANCE
-FINANCIAL REQUIREMENTS * Chapter 505
-______________________________ (6 of 10) Paoe 505.160
-SSI Related
-In an SSI-related filing unit, the value of nonexempt 
-vehicles is noncountable for three months provided the 
-applicant/recipient signs an agreement with the Department 
-to dispose of the vehicle(s) at fair market value.
-An additional three month extension may be granted if good 
-cause is found for the failure to dispose of the property 
-within the initial three month period. Good cause exists 
-when the disposition was prevented by the occurrence of an 
-event beyond the control of the applicant/recipient and the 
-individual was making a bona fide effort to dispose of the 
-property during the initial three month period.
-The proceeds from the sale of the vehicle after payment of 
-loans or other encumbrances are considered a countable asset 
-in the month received and in subsequent months. The 
-equity value of a vehicle that has not been sold after 
-three months from the date of thé written agreement (or six 
-months from the date of the written agreement if an exten­
-sion has been granted) shall be a countable asset, and eli­
-gibility shall be redetermined.
-(2) Verification
-The equity value and fair market value of all countable 
-vehicles shall be verified at application and when another 
-vehicle is acquired. Equity value and fair market value 
-shall also be verified at redetermination if the Department 
-has reason to believe that the value has increased or 
-changed so that, combined with other assets, the value 
-affects or may affect continued eligibility.
-a. Equity Value
-Equity value is determined by subtracting the balance 
-of any loans, liens, or legal encumbrances from the 
-fair market value of the vehicle.
-The balance of an outstanding loan shall be verified by 
-the payment book or a statement from the bank, finance 
-company, or lender showing the payment schedule and the 
-outstanding balance.
-b. Fair Market Value
-Fair market value is the price for which the vehicle 
-will sell on the open market.
-The fair market value shall be verified by one of the 
-following and in the following order of preference:
-■ 20 r>
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 749
-MEDICAL ASSISTANCE
-FINANCIAL REQUIREMENTS Chapter 505
-Rev. n/P,5 (7 of 10) Page 505.160
-1. the wholesale value (for cars and trucks) and 
-finance value (for recreational vehicles) tables 
-in the most recent vehicle valuation book that is 
-used by the Department; or
-2. the low value in an older car valuation book (for 
-cars and trucks); if the car or truck is too old to 
-be listed in an older car valuation book, it shall 
-be assigned a value of S250; or
-3. the written appraisal of a licensed automobile 
-dealer who deals with classic, custom-made or an­
-tique vehicles, if the vehicle is considered a 
-classic, custom-made, or antique; or
-4. for recreational-vehicles the projected loan value 
-as quoted by a bank or other lending institution; 
-documents showing the value of the vehicle for 
-insurance purposes; or a written estimate of the 
-cash value of the vehicle from a licensed
-■ recreational vehicle dealer.
-If the fair market value, as determined in items 1 through 
-4 above, in combination with other assets, exceeds the 
-Medical Assistance asset limitation, the Department shall 
-notify the household of the method by which the value was 
-determined and the procedures to rebut the valuation.
-If a vehicle is specially equipped with apparatus for the 
-handicapped, has other optional equipment, or has low 
-mileage, these factors shall not increase the value of the 
-vehi cle.
-The applicant or recipient may rebut the valuation assigned 
-by the Department by submitting evidence such as the writ­
-ten estimate of a licensed automobile dealer; at least two 
-current newspaper advertisements showing the amount for 
-which similar vehicles are being sold; or a more recent 
-and/or different vehicle valuation book.
-c. Ownership
-When joint ownership by two or more persons is claimed, 
-verification of ownership of the vehicle shall be man­
-datory at application and when a change regarding joint 
-ownership of vehicles is reported.
-Ownership and distribution of ownership shall be deter­
-mined and verified in accordance with Section 505.140.
-\ 204
-106 CMR: DEPARTMENT QF PUBLIC WELFARE
-Trans. by S.L. 749
-MEDICAL ASSISTANCE
-FINANCIAL REQUIREMENTS Chapter 505
-Rev. 11/85 (8 of 10)____ Page____ 505.160
-(H) Real Estate Other Than the Principal Place of Residence
-(1) Requirements
-AFDC-Related
-The equity value of all real estate owned by a member(s) of 
-the filing unit is a countable asset unless it is the prin­
-cipal place of residence of the filing unit.
-The equity value of real estate that is not the principal 
-place of residence is noncountable for nine months from the 
-date of application or acquisition, whichever is later, 
-provided the applicant/recipient is making a good faith 
-effort to dispose of the property at or about fair market 
-value.
-Proceeds from the liquidation after payment of loans, 
-liens, or other encumbrances are considered a countable 
-asset in the month received and in subsequent months. The 
-equity value of real estate that'has not been liquidated 
-after nine months from the date of application or acauisi- 
-■ tion shall be a countable asset, and eligibility shall be 
-redetermi ned.
-SSI Related
-All real estate owned by members of the filing unit other 
-than the principal place of residence, and business or non­
-business property as provided in Section 505.170(K) is a 
-countable asset. The value of such real -estate is noncount­
-able for six months provided the individual signs an 
-agreement with the Department to dispose of the property at 
-fair market value.
-A three month extension may be granted if good cause is found 
-for the failure to dispose of the real property within the 
-six month period. Good cause exists when the disposition was 
-prevented by the occurrence of an event beyond the appli­
-cant 1 s/recipient1 s control and the applicant/recipient was 
-making a bona fide effort to dispose of the property during 
-the six month period.
-The proceeds from the liquidation after payment of loans, 
-liens, or other encumbrances, are considered a countable 
-asset in the month received and in subsequent months. The 
-equity value of real estate that has not been liquidated 
-after six months from the date of the written agreement (or 
-nine months after the date of the written agreement if an 
-extension has been granted) shall be a countable asset, and 
-eligibility shall be redetermined.
-205
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 749 
-MEDICAL ASSISTANCE
-FINANCIAL REQUIREMENTS Chapter 505
-(9 of 10) Page 505^160
-Rev. 11/8.5_________
-If a recipient fails to report acquisition of a piece of real 
-estate within ten days of taking title to -the real estate and 
-the equity value of the real estate, when added to all other 
-countable assets exceeds the MA asset standard, the Department 
-has the right to recover overpayments in accordance with Section 
-502.820.
-(2) Verifications
-The fair market value and equity value of all countable 
-real estate owned by the filing unit must be verified at 
-application and at times of reported change when it affects 
-or may affect eligibility.
-Fair market value shall be verified by a copy of the most 
-recent tax bill or the property tax assessment that was 
-most recently issued by the taxing jurisdiction provided 
-this assessment is not:
-° a special purpose assessment;
-° based on a fixed rate per acre method; or
-° based on an assessment ratio or providing only a range.
-In the event that a current property tax assessment is not 
-available or the applicant/recipient wishes to rebut the fair 
-market value determined by the Department, a comparable 
-market analysis or a written appraisal of the value of the 
-property from a knowledgeable source shall establish the fair 
-market value. A knowledgeable source shall be a licensed 
-real estate agent or broker, a'real estate appraiser, bank, 
-savings and loan association and similar lending organization 
-or an official of the local real property tax jurisdiction. 
-The applicant/recipient shall be informed in writing of pro­
-cedures to rebut the Department's fair market value deter­
-mination.
-If the lender is an organization, the verification of 
-encumbrances or legally enforceable obligations on the prop- 
-erty shall De a copy of loan instruments, or other binding 
-documents which evidence the outstanding balance of the 
-loan. If the lender is an individual, the amount of the 
-encumbrances or obligations shall be verified by a copy of 
-the loan instrument and a signed statement from_the lenaer 
-setting forth the payment schedule and outstanding balance 
-of the loan or other documents which evidence the 
-outstanding balance of the loan.
-The applicant's or recipient's good faith effort to dispose 
-of real property other than the home must be verified at 
-application and at redetermination by evidence such as 
-advertisements or documentation of the listing with 
-licensed real estate agents or brokers.
-206
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 749
-MEDICAL ASSISTANCE 
-FINANCIAL REQUIREMENTS ' Chapter 505 
-Rev. 11/85____________________ _______________________ (10 of 10 Paae 505.160
-(I) Retroactive SSI and RSDI Benefit Paynients- 
-(1) Requirements
-A retroactive SSI and/or RSDI benefit payment is noncount- 
-able for six months after the month of receipt provided 
-the payment is deposited in a separately identifiable 
-account. Any amount of the benefit payment still retained 
-on the first day of the seventh calendar month after the 
-month of receipt becomes a countable asset.
-(2) Verification
-Verification of the amount of the benefit and the date of 
-receipt is mandatory. Tbe preferred source of verification 
-is the notification letter from the Social Security 
-Administration. The amount on deposit shall be verified by a 
-bank book or bank statement that shows that the benefit 
-payment is not commingled with other funds.
-' OAwe \ VJ ?t
-106 CMR: 505.170 is amended by striking the entire Section and inserting the 
-following as 505.170.
-505.1 7-0: Noncountable Assets
-Noncountable assets are those assets exempted from consideration
-in the determination of the total value of assets.
-In addition to the noncountable assets listed in Sections 505.150
-and 505.160, the following assets are noncountable for purposes of
-Medical Assistance eligibility:
-(A The home, used as the principal place of residence, of the filing 
-unit and any land appertaining thereto;
-(B) The assets of any member of the household who is an AFDC, RRP or 
-SSI recipient;
-(C) Household belongings such as furniture, appliances, decorations, 
-linens, and cookware;
-(D) . Personal belongings, such as jewelry, books, and toys;
-(E) Home produce grown or preserved by the filing unit;
-(F) The value of food stamps;,
-(G) Lands held in. trust for Native Americans as well as property 
-purchased from payments made under Public Laws 92-254, 93-134, 
-94-540 and 94-114 or from the interest income from these 
-payments;
-(H) Stock held in a regional or village corporation for a native of 
-Alaska pursuant to the Alaska Native Claims Settlement Act;
-(I) Proceeds from any source reserved for the replacement or repair 
-of an asset that is lost, damaged or stolen and any interest 
-earned on such proceeds, or the value of the in-kind replacement 
-item. Such proceeds or in-kind replacements are excluded from 
-assets for a period of nine months, beginning with the first day 
-of the calendar month following the month of receipt. An addi­
-tional nine month extension may be granted when good cause 
-exists;
-(J) In an SSI-related filing unit, proceeds from the sale of a home 
-used as the principal place of residence, provided the proceeds 
-are used to purchase another home to be used as the principal 
-place of residence. Such proceeds are excluded from countable 
-assets for three months, beginning with the first day of the 
-calendar month following the month of receipt;
-(K) In an SSI-related filing unit, business and non-business property 
-essential to self-support; and property excluded under an 
-SSA-approved plan for self-support;
-" 2 0 , S
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans, by S.L. 749
-MEDICAL ASSISTANCE
-11/85 f i n a n c i a l r e q u i r e m e n t sRev. Chapter 505 
-(2 of 3) Page 505.170
-(L) In an SSI-related filing unit, HUD settlement payments that can 
-be verified as having been made under Section 236 of the National
-Housing Act provided these payments are conserved in a separate 
-account; F c
-(M) Any loan or grant including, but not limited to, scholarships the 
-terms of which preclude its use for current maintenance;
-(N) The total amount of any grant or loan to an undergraduate student
-iisstteerreed db^yr tthhee  UU.PSr. P?CoSmemSi-smsaidoen e°rr  oifn sEudruecda tuinodne;r an^ Program admin­
-( 0 ) Any burial space for the applicant, recipient or family member- a
-heS5raiely iident1/r1able amount not t0 exceed two thousand five’ 
-hundred dollars (S2,500) for each member of a filing unit
-express y reserved for funeral "and burial expenses; the cash
-s u m m e r  ,alue of burial insurance, so called; prepaid irrevo-
-foi fuiirll an 2 T adt?; and irrevocable tru*t accounts designated 
-• d bur1al expenses. Appreciated value or interest
-account0shan ra?d 3Kd left t0 accumulate °n any such contract or 
-Sh*21 be noncountable-. Use of any of these assets
-lnteresb accrued for other than funeral or burial 
-1 H°f 2 mernber of the filing unit shall make the asset
-the approprute p̂ ^  °f
-The applicant or recipient has the right to establish or chanoe
-tti?ffiiaabhllel 9bhuarti-a0!?  a°fc cofuUnntd S no°tW netod  ebyx ceheidm  5or2 50h0e,r  ta0n d a its epshaarlalt e,b e itdheen- 
-duty of the Department to inform him/her of the riaht to 
-establish such a fund.
-U  i^dpprnod1 account is in existence at the time of application, 
-a" • d!f d t0 beJ n exl5tence for up to three months prior to 
-10 i provided_that the account is separately iden-
-i yKaeSlgnated for burial expenses, and no
-t?i vwei dcrno verageh aVies  rbe6qenu esmtaedde; durin9 the period for which retroac­
-(P)
-a^+"SInr?la^ed filin9 unit, assistance received unaer the
-FFeeddeerraalf ssttaattuuttle  ibeCtc au°sfe  1o97f/  a °cr at°athsetrr opahses iwshtiacnhc e isp rodveicdleadr eu natoe r bea 
-assssiisstt°aanncrel,S aaSntdH rtthiey  tihnet erPersets ideeanrtn edo f ont het heU niatsesdi stSatnactee s shaSlulc h Hp
-noncountable for nine months from the date of receipt’ An adai-
-tional.mne month extension may be granted when good ¿ause
-“A I b )
-209
-106 CMR: DEPARTMENT OF PUBLIC WELFARE
-Trans. Dy S.L. 749
-MEDICAL ASSISTANCE
-FINANCIAL REQUIREMENTS Chapter 505
-Rev, 11/85 _______________________ (3 of 3) Page 505.170
-(Q) In an SSI-related filing unit, the value of assistance to 
-children under the National School Lunch Act;
-(R) In an SSI-related filing unit, incentive allowances received 
-under the Job Training Partnership Act;
-(S) In an SSI-related filing unit, payments to volunteers under the 
-Domestic Volunteer Service Act of 1973;
-(T) In an SSI-related filing unit, the value of federally donated 
-foods distributed pursuant to section 32 of Public Law 74-320 or 
-section 416 of the Agriculture Acts of 1949; and
-(U) In~an SSI-related filing unit,.the value of assistance paid for a 
-dwelling unit under the United States Housing Act of 1937, the 
-National Housing Act, section 101 of the Housing and Urban 
-Development Act of 1965, or Title V of the Housing Act of 1949.
-210
-106 CMR: 505.200 is amended by striking the first paragraph and inserting the 
-following in its place.
-Income is all monies received by the filing unit including- 
-recurrent payments, payments in-kind, or lump sum payments.
-106 CMR: 505.210 is amended by striking (A) and inserting the following 
-as 505.210 (A).
-(A) Income from Employment
-(1) Requi rements
-All income from employment including wages, salaries, tips, 
-fees, commissions, severance pay, or other compensation, 
-such as income-in-kind, is countable unless specifically 
-excluded.
-(2) Verifications
-The verification of income from employment is mandatory at 
-application or redetermination and when a change in income 
-•is reported, and shall be one of the following:
-a written statement signed by an employer; 
-pay envelopes; or 
-pay stubs.
-Documentation shall be current and shall include income 
-information from the four (4) consecutive weeks prior to the 
-application or redetermination date. The verification must 
-show the gross wages, deductions and number of hours worked 
-if needed to verify child care or underemployment.
-106 CMR: 505.210 is further amended by changing the word individual in 
-the first line of the last paragraph to applicant or recipient.
-211
-505.220 is amended by striking the first paragraph and inserting 
-106 CMR:
-the following in its place.
-servi ce'i^unearned^ "
-505 230. unearned income, includinq the following,
-505 220 is amended by striking the first paragraph of (B) (2) 
-106 CMR: and inserting the following in its place.
-of the amount and frequency of contributions and The verification 
-is mandatory. The preferred sources of verificationsupport payments 
-are:
-505.220 is further amended by striking (F) (1) 1.. through (F) (l) 
-106 CMR:
-and inserting the following.
-1. proceeds reserved.for the replacement or repair of an j 
-asset that is lost, damaged or stolen and any 
-interest earned on such proceeds subject to the pro- | 
-visions of subsection 505.170(1);
-• &
-2. proceeds from the sale of a 'home used as the 
-principal place of residence subject to the 
-provisions of subsection 505.170(J);
-3. proceeds from the sale of real estate other than j 
-a home subject to the provisions of subsection 
-505.160(H);
-4. proceeds from the sale of nonexempt vehicles subject J 
-to the provisions of subsection 505.160(G).
-Regulatory Authority: General Laws C. 18, s. 10
+This regulation is expected to have no significant fiscal impact.
+•\ G i
+830 CMR: DEPARTMENT OF REVENUE
+830 CMR 62C.00: S T A T E  TA X ADMINISTRATION
+830 CMR 62C.00 is amended by adding the following section:
+62C.67: Display of Certificates of Registration
+(1) General. M. G . L .  c.  62C, s. 67 states that certificates of 
+registration issued by the Commissioner of Revenue must be displayed 
+conspicuously by the holder thereof. A certificate of registration issued 
+to a vendor or an operator by the Commissioner of Revenue must be 
+displayed in the manner specified in 830 CMR 62C.67.
+(2) Definitions. As used in 830 CMR 62C.67, the following words shall 
+have the following meanings:
+Certificate of registration, registration, certificate, the document 
+evidencing the registration required by M. G. L .  c.  64G, s. 6; M. G. L .  
+c. 64H, s . 7; and M. G. L .  c.  641, s. 9, and issued by the Commissioner 
+in accordance with M. G. L .  c.  62C, s. 67.
+Commissioner, the Commissioner of Revenue.
+Customer relations counter, includes but is not limited to, a counter 
+where a customer or an occupant may pay bills from credit charges, 
+submit complaints or have personal checks approved.
+Displayed conspicuously, conspicuously displayed, posted or otherwise 
+displayed in a prominent place at the vendor's or the operator’s place of 
+business so that the vendor's customers or the operator’s occupants are 
+able to see and read it.
+Operator, any person operating a hotel, motel, or lodging house in the 
+Commonwealth, including, but not limited to, the owner or proprietor of 
+such premises, lessee, sublessee, mortgagee in possession, licensee or 
+any other person otherwise operating such hotel, motel, or lodging 
+house. See M. G. L .  c.  64G, s . 1(d).
+Vendor, a retailer or other person selling tangible personal property of a 
+kind the gross receipts from the retail sale of which are required to be 
+included in the measure of the tax imposed by M. G . L  c. 64H or 641. See 
+M. G. L .  c.  64H, s . 1(18); c . 64I, s . 1.
+(3) Proper D isp lay. Every  vendor and every operator must obtain a 
+certificate of registration from the Commissioner for each place of 
+business. Each certificate of registration must be displayed  
+conspicuously by the vendor or the operator at the place of business for 
+which the certificate is obtained. Each certificate must be posted or 
+otherwise displayed in the following manner.
+(a) Place of business - no cash reg ister. If a place of business for 
+which a certificate of registration is obtained does not have a cash 
+reg ister, the certificate of registration must be conspicuously 
+displayed at the customer relations counter; and if the place of 
+business does not have a customer relations counter, the certificate of 
+registration must be conspicuously displayed at the business entrance 
+which is used by most of the vendor's customers or the operator’s
+1
+-.I 62
+830 CMR: DEPARTMENT OF REVENUE
+62C.67: continued
+occupants, so that the customers or the occupants are able to see and 
+read the certificate upon entering the place of business.
+(b) Place of business - single cash register.
+1. If a place of business for which a certificate of registration is 
+obtained has a single cash register and the cash register is visible  
+to the vendor's customers or the operator's occupants and the 
+customers or the occupants typically approach the cash register, 
+the certificate of registration must be attached to the cash register 
+so that the vendor’s customers or the operator's occupants are 
+able to see and read the certificate or otherwise conspicuously 
+displayed in the vicinity of the cash register.
+2. If the single cash register is not visible to the vendor's 
+customers or the operator’s occupants or if the customers or the 
+occupants do not typically approach the cash register (as,  for 
+example, when the customer typically pays a w aitress/w aiter; or 
+when an operator does not have a cash register at the front desk) ,  
+the certificate of registration must be conspicuously displayed at 
+the business entrance which is used by most of the vendor's 
+customers or the operator's occupants so that the vendor's 
+customers or the operator's occupants are able to see and read the 
+certificate upon entering the place of busirress.
+(c) Place of Business - multiple cash reg isters .
+1. If a place of business for which a certificate of registration is 
+obtained has more than one cash reg ister, the certificate of 
+registration may not be attached to any cash register but must be 
+conspicuously displayed at the customer relations counter.
+2. If a place of business with more than one cash register does 
+not have a customer relations counter, the certificate of 
+registration must be conspicuously displayed at the business 
+entrance which is used by most of the vendor's customers or the 
+operator's occupants so that the vendor's customers or the 
+operator's occupants are able to see and read the certificate upon 
+entering the place of business.
+(d) Place of Business - Non-Public. A certificate of registration 
+obtained for a place of business which is non-public must be kept on 
+file at the place of business so that the vendor's customers are able to 
+see and read it upon request; and a copy of the certificate must be 
+kept on file at he vendor's tax department or other office where the 
+vendor's tax records are kept. A non-public place of business 
+includes but is not limited to a non-public business office from which 
+sales subject to the sales tax are made but which customers typically  
+do not enter (for example, a corporate sales department).
+Example: Ellipso Corporation sells computer equipment at three retail 
+outlets in Massachusetts. Ellipso must obtain for each of these places 
+of business a certificate which must be displayed conspicuously as 
+required by this regulation, 830 CMR 62C.67. Sales to large 
+suppliers are often negotiated over the telephone by the sales 
+department at Ellipso's main office rather than at a retail store. 
+Ellipso must obtain a certificate of registration for the main office 
+since it serves as a place of business. The certificate must be kept 
+on file at the sales department office so that the vendor's customers 
+are able to see and read it upon request and a copy must be kept on
+2
+830 CMR: DEPARTMENT OF REVENUE
+62C.67: continued
+file at Ellipso's tax department office or other office where the 
+vendor s tax records are kept.
+(e) Vending Machines. Generally, a vendor who operates vending 
+machines is required to obtain only one certificate of registration for 
+each place of business from which it operates vending machines 
+regardless of the number of vending machines operated at the place of 
+business. However, if a vendor operates a vending machine or 
+machines which require a sales and use tax certificate of registration 
+and a vending machine or machines which require a meals and all 
+beverages sales tax certificate of registration at the same place of 
+business one of each type of certificate of registration will be 
+required for the place of business.
+1. If a vendor operates only one vending machine per type of 
+certificate of registration at a place of business the certificate of 
+registration must be attached to the vending machine for which it 
+was obtained so that the vending machine customers are able to see 
+and read the certificate.
+2. If a vendor operates more than one vending machine at a place 
+of business under a single certificate of registration, the 
+certificate must not be attached to any vending machine but must 
+be conspicuously displayed at the business entrance used by most 
+of the vending machine vendor’s customers so that the vending 
+machine vendor's customers are able to see and read the certificate  
+upon entering the place of business. This rule does not apply to 
+vending machine operators within the meaning of M. G. L .  c. 64C.
+(f) C arts, stands, trucks and other merchandising devices. A
+vendor who does business from a cart, stand, truck  or other 
+merchandising device must attach his certificate of registration to 
+such cart, stand, truck or other merchandising device in a prominent 
+place so that the vendor's customers are able to see and read the 
+certificate.
+(g) Sales and/or Use Tax Vendor Out-of-State. A Massachusetts 
+certificate of registration issued to an out-of-state vendor who is 
+without a place of business in M assachusetts, must be kept on file at 
+the vendor's place of business where Massachusetts orders are 
+customarily taken, or if no such office ex ists, at the vendor's main 
+place of business so that the vendor's customers are able to see and 
+read the certificate upon request. A copy of the certificate must be 
+kept on file at the vendor's tax department office or other office 
+where the vendor's tax records are kept.
+(4) Improper D isp lay. A certificate of registration located so that the 
+vendor's customers or the operator's occupants cannot see and read it, 
+is not properly displayed except that this rule does not apply to 
+certificates maintained pursuant to 830 CMR 62C .67(3)(d) or (g) .  For 
+example, a certificate of registration located in a vendor's or an 
+operator's private office is not properly displayed unless the certificate  
+is maintained pursuant to 830 CMR 62C .67(3)(d) or (g) ; a certificate of 
+registration located high on a wall so that customers or occupants cannot 
+read it is not properly displayed.
+(5) Failure to Display Properly Certificates of Registration. If the 
+Commissioner determines that a certificate of registration is not
+3
+A ' G 4
+830 CMR: DEPARTMENT OF REVENUE
+62C.67: continued
+displayed conspicuously at a place of business or by a vendor or an 
+operator the Commissioner may suspend or revoke the vendor's or the 
+operator's registration. The Commissioner will notify the vendor or the 
+operator in writing, at his place of business as shown on the records of 
+the Commissioner, of the Commissioner's decision to revoke or suspend 
+the vendor's or the operator’s certificate of registration. See M. G. L .  
+c. 62C, s. 68. Any person aggrieved by suspension or revocation of 
+registration may appeal therefrom to the Appellate Tax Board and may 
+petition the Board for a stay of the suspension or revocation Pending a 
+hearing on the merits. See M. G.L .  c. 62C, s. 68.
+(6) Penalties. The following are in addition to any other penalties 
+established by law.
+(a) A vendor or an operator whose registration has been suspended 
+or revoked under this regulation must pay to the Commissioner a fee 
+of twenty dollars for the reissuance of a registratiom. The  
+Commissioner will not issue a new registration after suspension or 
+revocation of a registration unless he is satisfied that the former 
+registration holder will comply with this regulation, 830 CMR 62C.67, 
+M. G. L .  c.  62C, s ,  68;
+(b) A vendor or an operator who conducts business in Massachusetts 
+for which a registration is required and who is not in possession of 
+such registration may be punished by a fine of not less than two 
+hundred dollars and not more than five hundred dollars and may be 
+restrained from doing business in Massachusetts. M. G. L .  c. 62C, 
+s. 76;
+(c) No person may do business in Massachusetts as a vendor or an 
+operator unless a certificate of registration has been issued to him for 
+each place of business. M. G. L .  c. 64G, s. 6; M. G. L .  c. 64H, s. 7;
+(d) No* person engaged in business as a vendor may sell tangible 
+personal property for storage, use or other consumption in 
+Massachusetts unless a certificate of registration has been issued to 
+him. M. G. L .  c. 641, s. 9.
+REGULATO RY A U TH O RITY
+830 CMR 62C.67: M. G . L .  c.  14, s.  6(1);
+M. G. L .  c.  62C, s . 3.
+4
+The Commonwealth of Massachusetts
+Office of the Secretary of State 
+Michael Joseph Connolly, Secretary
+WEEKLY NOTICES OF FORTHCOMING REGULATORY PROCEEDINGS 
+Published weekly by the Secretary of State to comply with the requirements
+of M. G. L. Chapter 30A, Sections 2,3 & 3A.
+.. ö f d f y
+MICHAEL JOSEPH CONNOLLY, 
+. Secretary of State
+Date Published : 12/6/85
+CONTENTS PAGE
+PUBLIC HEALTH, DEPARTMENT OF Public Comment ^
+PUBLIC WELFARE, DEPARTMENT OF Public Comment g7
+REVENUE, DEPARTMENT OF December 20, 1985 gg
+State House. Boston. MA 02133 (617) 727-2800
+GG
+COMMONWEALTH OF MASSACHUSETTS 
+DEPARTMENT OF PUBLIC HEALTH
+NOTICE OF PUBLIC COMMENT PERIOD ON PROPOSED REGULATIONS
+List of Interchangeable Drug Products
+Notice is hereby given pursuant to M.G.L. c.30A, §3, that the 
+Department of Public Health will hold a public comment period to 
+receive written testimony on proposed regulations relating to the 
+implementation of the interchangeable drug law. These regulations 
+are authorized by M.G.L.- c,17> c.13, c.112, §12D and c.470 of the
+Acts of 1976. The proposed regulations amend 105 CMR 720.000:
+LIST_ OF INTERCHANGEABLE DRUG PRODUCTS. These regulations update 
+the list of interchangeable drug products which are subject to the 
+interchange requirement set forth in M.G.L. c.112, §12D. The 
+public comment period will commence on December 2, 1985, and end at 
+5:00 p.m., December 23, 1985. All written submissions shall be to 
+the Department of Public Health, Attention: Katherine B. Neeley, 
+Division of Food and Drugs, 305 South Street, Jamaica Plain, MA 
+02130. Copies of the proposed regulations may be obtained upon 
+request from Ms. Neeley, 727-2670.
+Bailus Walker, Jr., Ph.D., M.P.H 
+Commissioner
+Department of Public Health
+f 67
+COMMONWEALTH OF MASSACHUSETTS 
+DEPARTMENT OF PUBLIC WELFARl  
+m o ttre  OF PROPOSED AMENDMENT OF REuULAi*ONS
+The D e p a r tm e n t  p r o p o s e s  t o  am end i t s  r e g u l a t i o n s  u" d e 3 t h T h e  D e p a r tm e n t  
+_x  G I P i s  s  10 a n d  p u r s u a n t  t o  S.L . c .  ¿ u a , s . ,
+describes*t h e * s u b s t a n c e  o f  th e  p ro p o s e d  a c t io n s  a s  am end m en ts .0  
+r e g u l a t i o n s  r e g a r d i n g :
+The Food Stamp Program:
+Revised Food Stamp p o l i c y  concern ing household com position  c l a r i f i e s  the  
+d e f i n i t i o n  o f  a food stamp household and th e  c o n d it io n s  under which in -  
+« v ï d i a i s  may be se p a r a te  from or must be t o g e th e r  with o th e rs  w ith  whom
+they  l i v e .
+These amendments w i l l  become e f f e c t i v e  2 / 1 /8 6 .
+All persons desiring to  subm U ^data, " I J ^ ^ ^ J S ^ f ^ o c e d S r r i l n i t / “ 6
+DepartmentCo f ° P u b l ic  W elfare , 180 Tremont S t r e e t ,  B o s to n ,  M assachusetts  
+ozili, on or b e fo re  1 2 /2 3 /8 5 ------------------------- -------------------------
+All persons d e s ir in g  to  review  per■son
+from1 t h ^ l n f  ormati on O ffie 'e , Department o f  P ub lic  W elfare , 180 Tremont 
+S t r e e t ,  Boston, M assachusetts  O Z l l l .
+The Department may a d o p t ^  r e v is e d  A l t e r n a t i v e s  which
+in to  account r e le v a n t  comments^ana any otner 
+come to  th e  Department's a t t e n t i o n .
+By Order o f  the  Department o f  P u b lic  Welfare 
+CHARLES M. ATKINS, COMMISSIONER
+* GS
+THE COMMONWEALTH OF MASSACHUSETTS 
+DEPARTMENT OF REVENUE
+NOTICE OF PUBLIC HEARING
+Pursuant to the provisions of General Laws Chapter 14, 
+Section 6(1), Chapter 30A, Section 2, ana Chapter 62C, 
+S e t i i . c n  3 the Commissioner will hold a public hearing 
+on the following proposed non-resident income tax regulation.
+830 CMR 2.00: Non-Resident Income Tax
+Scheduled Hearing Date:
+Friday, December 20, -19 85 at; 10:00 A.M.
+Conference Room, Room 806 
+Leverett Saltonstall Building 
+100 Cambridge Street 
+Boston, Massachusetts 02204
+Subject Matter:
+The regulation explains the income
+individuals, estates and trusts. It describes the typ 
+of income that is taxable to a non-resident and the
+eenxteimtplteido.n s Tahned  redgeudluacttiioonn s alstoo  ewxhpilcahi ns a thneo nf"o^rm^u®lags  uUsseedd  
+to apportion a non-resident's income to Massachusetts, 
+and sets out. the filing requirements for non-resident 
+individuals, estates and trusts.
+Information:
+Ctohpe ieRsu lionfg s tahned  pRreogpuolasteido nsr egBuulraetaiuo,n  Romoamy  7b0e3 , ^1O00^ cClammbb rriiddggee 
+Street, Boston, Massachusetts 02204. Written commen 
+in advance of the hearing are welcome and should be sen 
+to the Rulings and Regulations Bureau, attention John Amato^ 
+Counsel. All persons desiring to be heard on this matt 
+should appear at the designated time and place.
+G 9
+STATE REGISTER OF HISTORIC PLACES
+WEEK OF: November 22 - November 28, 1985
+For further information call the Massachusetts Historical Commission (727-8470)
+ACTIONS TAKEN UNDER 950CMR 71.00
+Town/Property/'Agency Finding Date
+Boston
+African- Meeting House Adverse Effect 11/13/85
+NPS
+Wellesley
+Wellesley Extension Relief Sewer Adverse effect 11/12/85
+Archaeological Site 
+EPA
+Scituate
+Edward Foster Road Bridge Conditional 11/20/85
+MDPW no adverse effect
+•
+ADDITIONAL LISTINGS UNDER 950CMR 7 1 . 0 0
+Number of
+Town/Name/Address Designation Date Properties
+Boston
+J. W. MCCORMACK BUILDING 
+and Courthouse Building DOE 11/08/85 2
+Post Office Square
+Northampton 
+8-22 GRAVES AVENUE NR 11/07/85 8
+8-22 Graves Avenue
+Worcester - (Worcester MRA) 
+RICHMOND, WILLARD APARTMENT NR 11/07/85 1
+BLOCK
+43 Austin Street
+Worcester - (Worcester MRA) 
+RUSSELL, THE NR 11/07/85 1
+49 Austin Street
