@@ -1,0 +1,3 @@
+# 1996 Chapter 0459. An Act Validating Certain Actions Taken At The Annual Town Meeting Of The Town Of Halifax.
+
+Chapter 459. AN ACT VALIDATING CERTAIN ACTIONS TAKEN AT THE ANNUAL TOWN MEETING OF THE TOWN OF HALIFAX. Be it enacted, etc., as follows: SECTION 1. Notwithstanding the provisions of any general or special law to the contrary, all acts and proceedings of the town of Halifax at its annual town meeting held on May thirteenth, nineteen hundred and ninety-six and all actions taken pursuant thereto are hereby ratified, validated and confirmed to the same extent as if the warrant for such meeting had been published and posted as required by law. SECTION 2. This act shall take effect upon its passage. Approved January 6, 1997.
