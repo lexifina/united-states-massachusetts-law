@@ -1,0 +1,3 @@
+# 1996 Chapter 0092. An Act Further Regulating State Police Training Class Appointments.
+
+Chapter 92. AN ACT FURTHER REGULATING STATE POLICE TRAINING CLASS APPOINTMENTS. Whereas, The deferred operation of this act would tend to defeat its purpose, which is to immediately regulate state police training class appointments, therefore it is hereby declared to be an emergency law, necessary for the immediate preservation of the public convenience. Be it enacted, etc., as follows: Chapter 166 of the acts of 1995 is hereby amended by striking out, in line 9, the words "one hundred and eighty" and inserting in place thereof the words:- three hundred and sixty. Approved May 20, 1996.
