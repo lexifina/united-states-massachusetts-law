@@ -1,0 +1,3 @@
+# 1996 Chapter 0456. An Act Providing For Probationary Period For Certain Westborough Firefighters.
+
+Chapter 456. AN ACT PROVIDING FOR A PROBATIONARY PERIOD FOR CERTAIN WESTBOROUGH FIREFIGHTERS. Be it enacted, etc., as follows: SECTION 1. Notwithstanding the provisions of section forty-two of chapter forty-eight of the General Laws, members of the Westborough fire department who are members of the collective bargaining unit shall serve a probationary period as provided for in the collective bargaining agreement. During such probationary period such firefighters shall be employees-at-will. SECTION 2. This act shall take effect upon its passage. Approved January 2, 1997.
