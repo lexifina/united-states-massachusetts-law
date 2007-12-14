@@ -1,0 +1,37 @@
+### RESOLVE PROVIDING FOR AN INVESTIGATION AND STUDY BY A SPECIAL COMMISSION RELATIVE TO EXAMINING HYGIENIC PROCEDURES RELATIVE TO BAND INSTRUMENTS.
+
+Resolved , That a special commission, to consist of 3 members of the senate, 1 of whom is to be appointed by the senate minority leader, 3 members of the house of representatives, 1 of whom is to be appointed by the house minority leader, the commissioner of public health or his designee and 4 persons to be appointed by the governor, 1 of whom shall be a Massachusetts band music educator, 1 of whom shall be a school nurse, 1 of whom shall be a representative of a band equipment manufacturer or provider and 1 of whom shall be a representative of the consumer community, for the purpose of making an investigation and study relative to the hygienic procedures pertaining to band instruments and the prevention of the spread of contagious diseases through the use of such instruments in schools and to minimize the risks of cross-contamination when instruments are transferred from 1 musician to another. Said commission shall report to the general court the results of its investigation and study, and its recommendations, if any, together with drafts of legislation necessary to carry its recommendations into effect by filing the same with the clerks of the house of representatives and the senate who shall forward the same to the joint committee on public health on or before August 1, 2008.
+
+Approved December 14, 2007.
+
+#### Go Directly to a Session Law
+
+Chapter
+
+Type Act Resolve
+
+Year 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997
+
+### Most Popular Session Laws
+
+Year | Chapter | Chapter Name
+
+2026 | Ch. 101 | AN ACT AUTHORIZING THE TOWN OF SCITUATE TO ISSUE 4 ADDITIONAL LICENSES FOR THE SALE OF ALL ALCOHOLIC BEVERAGES TO BE DRUNK ON THE PREMISES
+
+2026 | Ch. 101 | AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2026 TO PROVIDE FOR SUPPLEMENTING CERTAIN EXISTING APPROPRIATIONS AND FOR CERTAIN OTHER ACTIVITIES AND PROJECTS
+
+2024 | Ch. 343 | AN ACT ENHANCING THE MARKET REVIEW PROCESS
+
+2026 | Ch. 137 | AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2027 FOR THE MAINTENANCE OF THE DEPARTMENTS, BOARDS, COMMISSIONS, INSTITUTIONS, AND CERTAIN ACTIVITIES OF THE COMMONWEALTH, FOR INTEREST, SINKING FUND, AND SERIAL BOND REQUIREMENTS, AND FOR CERTAIN PERMANENT IMPROVEMENTS
+
+2026 | Ch. 163 | AN ACT PROMOTING RULE OF LAW, OVERSIGHT, TRUST AND EQUAL CONSTITUTIONAL TREATMENT
+
+2024 | Ch. 135 | AN ACT MODERNIZING FIREARM LAWS
+
+2026 | Ch. 188 | AN ACT PRIORITIZING PATIENT ACCESS TO CARE
+
+2026 | Ch. 180 | AN ACT TO IMPROVE MASSACHUSETTS HOME CARE
+
+2024 | Ch. 150 | AN ACT RELATIVE TO THE AFFORDABLE HOMES ACT
+
+2024 | Ch. 238 | AN ACT RELATIVE TO STRENGTHENING MASSACHUSETTS’ ECONOMIC LEADERSHIP
