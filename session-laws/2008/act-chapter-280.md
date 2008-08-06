@@ -1,0 +1,39 @@
+### AN ACT RELATIVE TO COUNTY HIGHWAYS IN THE TOWN OF GRANVILLE.
+
+Be it enacted by the Senate and House of Representatives in General Court assembled, and by the authority of the same as follows:
+
+SECTION 1. Notwithstanding any general or special law to the contrary, all rights, title and interest in real property located in the town of Granville and held by the former Hampden county for county road purposes on the date that the county was abolished including, without limitation, land or interests therein acquired for the purpose of draining the roads or having the surface of the adjoining land slope from the boundary of the location of the roads, and all fixtures and improvements used for roadway purposes and located thereon or appurtenant thereto, shall be conveyed or otherwise transferred to the town of Granville to be held for public way purposes under the care, custody, management and control of the board or officers having charge of public ways in the town; provided, however, that this section shall not apply to the highways presently numbered route 57 and route 189 in the town of Granville. SECTION 2. Notwithstanding any general or special law to the contrary, the register of the Hampden county registry of deeds or the successor council of government to Hampden county shall, within 10 days of receipt of a written request by the board of selectmen of the town of Granville, provide copies of records, instruments and plans filed or recorded with the registry of deeds or council relating to the real property referred to in section 1, certified by the register or chief administrative officer of the council to be true copies of the records, instruments and plans. The town clerk of the town of Granville shall be the custodian of the certified copies.
+
+Approved August 6, 2008
+
+#### Go Directly to a Session Law
+
+Chapter
+
+Type Act Resolve
+
+Year 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997
+
+### Most Popular Session Laws
+
+Year | Chapter | Chapter Name
+
+2026 | Ch. 101 | AN ACT AUTHORIZING THE TOWN OF SCITUATE TO ISSUE 4 ADDITIONAL LICENSES FOR THE SALE OF ALL ALCOHOLIC BEVERAGES TO BE DRUNK ON THE PREMISES
+
+2026 | Ch. 101 | AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2026 TO PROVIDE FOR SUPPLEMENTING CERTAIN EXISTING APPROPRIATIONS AND FOR CERTAIN OTHER ACTIVITIES AND PROJECTS
+
+2026 | Ch. 137 | AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2027 FOR THE MAINTENANCE OF THE DEPARTMENTS, BOARDS, COMMISSIONS, INSTITUTIONS, AND CERTAIN ACTIVITIES OF THE COMMONWEALTH, FOR INTEREST, SINKING FUND, AND SERIAL BOND REQUIREMENTS, AND FOR CERTAIN PERMANENT IMPROVEMENTS
+
+2024 | Ch. 343 | AN ACT ENHANCING THE MARKET REVIEW PROCESS
+
+2026 | Ch. 163 | AN ACT PROMOTING RULE OF LAW, OVERSIGHT, TRUST AND EQUAL CONSTITUTIONAL TREATMENT
+
+2024 | Ch. 135 | AN ACT MODERNIZING FIREARM LAWS
+
+2024 | Ch. 150 | AN ACT RELATIVE TO THE AFFORDABLE HOMES ACT
+
+2026 | Ch. 188 | AN ACT PRIORITIZING PATIENT ACCESS TO CARE
+
+2026 | Ch. 180 | AN ACT TO IMPROVE MASSACHUSETTS HOME CARE
+
+2024 | Ch. 238 | AN ACT RELATIVE TO STRENGTHENING MASSACHUSETTS’ ECONOMIC LEADERSHIP
