@@ -1,0 +1,37 @@
+### AN ACT RELATIVE TO CERTAIN LOANS BY THE FEDERAL HOME LOAN BANK
+
+Be it enacted by the Senate and House of Representatives in General Court assembled, and by the authority of the same, as follows: SECTION 1. Section 19G of chapter 175 of the General Laws, as appearing in the 2022 Official Edition, is hereby amended by striking out, in line 53, the figure “180L” and inserting in place thereof the following figure:- 180L3/4. SECTION 2. Subsection (j) of section 19K of said chapter 175, as so appearing, is hereby amended by striking out, in line 137, the figure “180L” and inserting in place thereof the following figure:- 180L3/4. SECTION 3. Said subsection (j) of said section 19K of said chapter 175, as so appearing, is hereby further amended by striking out, in line 160, the figure “180L” and inserting in place thereof the following figure:- 180L3/4. SECTION 4. Section 180A of said chapter 175, as so appearing, is hereby amended by striking out, in line 2, the figure “180L1/2” and inserting in place thereof the following figure:- 180L3/4. SECTION 5. Said section 180A of said chapter 175, as so appearing, is hereby further amended by inserting after the definition of “Domiciliary state” the following definition:- “Federal home loan bank”, an institution chartered under the Federal Home Loan Bank Act of 1932, 12 U.S.C. 1421, et seq. SECTION 6. Said section 180A of said chapter 175, as so appearing, is hereby further amended by striking out, in line 89, the figure “180L1/2” and inserting in place thereof the following figure:- 180L3/4. SECTION 7. Said chapter 175 is hereby further amended by inserting after section 180L1/2 the following section:- Section 180L3/4. (a) Notwithstanding any other provision of this section or sections 180A to 180L1/2, inclusive, no person shall be stayed, enjoined or prohibited for more than 10 days from exercising or enforcing a right or cause of action under a pledge, security, credit, collateral, loan, advance, reimbursement or guarantee agreement or arrangement or any similar agreement, arrangement or other credit enhancement to which a federal home loan bank is a party. (b) Notwithstanding any other provision of this section or sections 180A to 180L1/2, inclusive, no receiver, rehabilitator, liquidator or other person shall avoid a transfer of, or obligation to transfer, money or any other property arising under or in connection with any pledge, security, credit, collateral, loan, advance, reimbursement or guarantee agreement or arrangement or any similar agreement, arrangement or other credit enhancement to which a federal home loan bank is a party that is made, incurred or assumed before or after the commencement of a delinquency proceeding under this chapter; provided, however, that a transfer may be avoided under chapter 109A if the transfer was made with actual intent to hinder, delay or defraud the insurer, a receiver appointed for the insurer or existing or future creditors. (c) A federal home loan bank exercising its rights relative to collateral pledged by an insurer-member shall, within 7 days of receiving a redemption request made by the insurer-member, repurchase any of the insurer-member's outstanding capital stock in excess of the amount the insurer-member must hold as a minimum investment. The federal home loan bank shall repurchase the excess outstanding capital stock only to the extent that it determines in good faith that the repurchase is: (i) permissible under federal laws and regulations and the federal home loan bank's capital plan; and (ii) consistent with the capital stock practices currently applicable to the federal home loan bank's entire membership. (d) (1) Not more than 10 days after the date of appointment of a receiver, rehabilitator or liquidator in a proceeding under this section and sections 180A to 180L1/2, inclusive, involving an insurer-member of a federal home loan bank, the federal home loan bank shall provide to the receiver, rehabilitator or liquidator a process and timeline for: (i) the release of collateral held by the federal home loan bank that exceeds the amount required to support the secured obligations of the insurer-member and remaining after repayment of loans, as determined under applicable agreements between the federal home loan bank and the insurer-member; (ii) the release of collateral of the insurer-member remaining in the federal home loan bank's possession following repayment in full of all outstanding secured obligations of the insurer-member; (iii) the payment of fees owed by the insurer-member and the operation, maintenance, closure or disposition of deposits and other accounts of the insurer-member, as mutually agreed upon by the receiver, rehabilitator or liquidator and the federal home loan bank; and (iv) the redemption or repurchase of federal home loan bank stock or excess stock of any class that the insurer-member is required to own under agreements between the federal home loan bank and the insurer-member. (2) Upon the request of a receiver, rehabilitator or liquidator appointed in a proceeding under this section and sections 180A to 180L1/2, inclusive, involving a federal home loan bank insurer-member, the federal home loan bank shall provide to the receiver, rehabilitator or liquidator available options for the insurer-member to renew or restructure a loan. In determining which options are available, the federal home loan bank may consider market conditions, the terms of any loans outstanding to the insurer-member, the applicable policies of the federal home loan bank and federal laws and regulations applicable to federal home loan banks. (e) For the purposes of this section, "insurer-member" shall mean a member of a federal home loan bank that is an insurer. SECTION 8. Section 20 of chapter 176G of the General Laws, as appearing in the 2022 Official Edition, is hereby amended by striking out, in line 6, the figure “180L” and inserting in place thereof the following figure:- 180L3/4.
+
+Approved, January 10, 2025.
+
+#### Go Directly to a Session Law
+
+Chapter
+
+Type Act Resolve
+
+Year 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997
+
+### Most Popular Session Laws
+
+Year | Chapter | Chapter Name
+
+2026 | Ch. 101 | AN ACT AUTHORIZING THE TOWN OF SCITUATE TO ISSUE 4 ADDITIONAL LICENSES FOR THE SALE OF ALL ALCOHOLIC BEVERAGES TO BE DRUNK ON THE PREMISES
+
+2026 | Ch. 101 | AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2026 TO PROVIDE FOR SUPPLEMENTING CERTAIN EXISTING APPROPRIATIONS AND FOR CERTAIN OTHER ACTIVITIES AND PROJECTS
+
+2024 | Ch. 343 | AN ACT ENHANCING THE MARKET REVIEW PROCESS
+
+2026 | Ch. 137 | AN ACT MAKING APPROPRIATIONS FOR THE FISCAL YEAR 2027 FOR THE MAINTENANCE OF THE DEPARTMENTS, BOARDS, COMMISSIONS, INSTITUTIONS, AND CERTAIN ACTIVITIES OF THE COMMONWEALTH, FOR INTEREST, SINKING FUND, AND SERIAL BOND REQUIREMENTS, AND FOR CERTAIN PERMANENT IMPROVEMENTS
+
+2026 | Ch. 163 | AN ACT PROMOTING RULE OF LAW, OVERSIGHT, TRUST AND EQUAL CONSTITUTIONAL TREATMENT
+
+2024 | Ch. 135 | AN ACT MODERNIZING FIREARM LAWS
+
+2024 | Ch. 150 | AN ACT RELATIVE TO THE AFFORDABLE HOMES ACT
+
+2026 | Ch. 180 | AN ACT TO IMPROVE MASSACHUSETTS HOME CARE
+
+2026 | Ch. 188 | AN ACT PRIORITIZING PATIENT ACCESS TO CARE
+
+2024 | Ch. 238 | AN ACT RELATIVE TO STRENGTHENING MASSACHUSETTS’ ECONOMIC LEADERSHIP
