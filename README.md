@@ -291,7 +291,7 @@ The Constitution of the Commonwealth of Massachusetts and chapters of the Genera
 | `gl-chapter-0214/` | General Laws, Chapter 214: EQUITY JURISDICTION | 28 | One current online version retrieved 2026-11-13; the official pages give no current-text date |
 | `gl-chapter-0252/` | General Laws, Chapter 252: IMPROVEMENT OF LOW LAND AND SWAMPS | 33 | One current online version retrieved 2026-11-13; the official pages give no current-text date |
 
-That is all the law this repository holds today. This is a first build: most chapters of the General Laws, the session laws and regulations are not in it, and it has no amendment history yet.
+That is all the law this repository holds today. Since 2026-11-30 it also holds session laws (`session-laws/`), regulations (`administrative-code/`) and the Massachusetts Register (`register/`); see corpus.json for how much of the General Laws is held. The General Laws have no amendment history yet.
 
 ## Where the text comes from
 
